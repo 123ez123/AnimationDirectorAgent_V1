@@ -1,0 +1,32 @@
+{"case_id": "mechanism_eea102032193", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2685407919343561}
+{"case_id": "mechanism_eea102032193", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0018258329946547747}
+{"case_id": "mechanism_eea102032193", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3213035829830915}
+{"case_id": "mechanism_eea102032193", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0009347919840365648}
+{"case_id": "mechanism_eea102032193", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.3141236661467701}
+{"case_id": "mechanism_eea102032193", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.2617093750741333}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0025629999581724405}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "MODEL_ERROR", "duration_sec": 0.25803391612134874}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0024543749168515205}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.32493091584183276}
+{"case_id": "mechanism_eea102032193", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3872260828502476}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:2", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0022681669797748327}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:2", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3344209580682218}
+{"case_id": "mechanism_eea102032193", "stage": "QC", "key": "QC:S01:2", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_eea102032193", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3873436660505831}
+----------------------------------------------------------------------
+Ran 1 test in 2.960s
+
+OK

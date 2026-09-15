@@ -1,0 +1,143 @@
+{
+  "understanding": {
+    "summary": "两名桥头人物因察觉危险的时间差，险些被一只无意伤人的巨龟踏步卷入桥毁事故；阿岚先发现、先行动，带着反应稍迟的阿启撤上石台，但脱险尚未让恐惧解除。",
+    "story_goal_and_conflict": [
+      "人物的即时目标是离开受压吊桥、退到左后方石台；核心冲突是巨爪与桥体失稳的速度，快于两人理解危险和调整重心的速度。",
+      "石背龟的目标是跨越峡谷，起初没有注意人类；危险来自尺度差与无意踩压，不能改写为蓄意攻击。",
+      "结尾的变化是石背龟终于察觉绳索震动并停步，两人暂时避开断桥，仍无法立即确认安全；剧本没有交代进一步逃离或和解。"
+    ],
+    "relationships_and_subtext": [
+      "阿岚与阿启是共同遇险者，剧本未确定其亲疏或既往关系。阿岚因先获得危险信息而临时主导，命令与抓袖共同体现救人意图。",
+      "阿岚显性情绪从警觉变为呼吸卡住的惊惧，随后转为急迫行动；‘退回去！’的潜台词是来不及解释，必须现在跟着撤。恐惧没有因她能行动而消失。",
+      "阿启起初关注脚下，掌握的信息少于阿岚；晚半拍回收重心体现注意力转移和身体响应的滞后，不能据此认定他胆怯、愚笨或不信任阿岚。他由被拉动转为主动撑岩自稳。",
+      "石背龟在力量上占绝对优势，在感知上却迟到；最终停步源于察觉震动，不能擅自赋予歉意、愤怒或救援意图。"
+    ],
+    "emotion_curve": [
+      "潜在不安：巨龟抬爪，绳索先绷紧，危险尚未被两人共同认识。",
+      "认知骤升：阿岚循绳抬眼、随后抬头，巨爪遮天令她呼吸卡住；阿启仍在看脚下。",
+      "紧迫爆发：阿岚发令并抓袖后撤，阿启的重心调整晚半拍。",
+      "危险峰值：桥板在两人面前折裂，碎木坠落，撤离窗口关闭。",
+      "余势未消：阿岚上石台后仍冲出一小步，阿启撑住岩面，身体先于情绪稳定。",
+      "悬而未解的缓降：巨龟停住下一步，两人喘息仍盯着巨爪，保留惊魂未定的停顿。"
+    ],
+    "beats": [
+      "危险预兆：绳索绷紧先于人物完整识别危险。",
+      "信息揭示：阿岚沿绳索发现遮天巨爪，阿启尚未共享这一认识。",
+      "行动转折：‘退回去！’把惊惧转为撤离，抓左袖使两人的动作形成牵引关系。",
+      "危险兑现：前爪压低桥端，桥板在撤退中的两人面前折裂，碎木坠谷。",
+      "撤离收尾：跨上石台后的惯性小步与撑岩动作完成身体止稳。",
+      "感知反转与停顿：一直未注意人的石背龟才察觉震动而停步；两人没有立即移开目光。本段没有明确喜剧点，不把反应差处理成笑料。"
+    ],
+    "camera_opportunities": [
+      "客观观察有助于建立桥头、远端巨龟和左后方石台的关系，使后续撤离方向可理解；此处仅标记叙事需要，不确定机位或镜头数。",
+      "阿岚循绳寻找来源到巨爪遮天，适合考虑有限的主观或半主观体验，让观众随她获得危险信息，而不提前全知揭示所有后果。",
+      "阿启仍看脚下与阿岚已经察觉之间的差异，可通过共同空间中的注意方向被观众发现，不必机械安排单独反应镜头。",
+      "桥板折裂的观看重点是危险逼近与退路是否成功，空间可读性优先于炫技。",
+      "结尾适合保留安静观察的机会，让喘息和不肯离开巨爪的目光承载余悸，不急于替人物宣布安全。"
+    ],
+    "continuity_risks": [
+      "起始站位固定：阿岚在桥头左侧，阿启在她右后方，石背龟在远端；后撤目标为左后方石台。画面左右与场景左右需在后续空间确认中对应，不能随意镜像。",
+      "剧本没有明确被压低的是哪一桥端，也未给出巨龟、桥端和石台的精确尺度与高差；应保留疑点，资产确认后再落实接触点和路径。",
+      "动作因果顺序必须保持：绳索绷紧、阿岚眼神寻找、头部跟上、巨爪遮天、呼吸卡住、发令、桥端受压与抓袖撤退、桥板折裂、石台止稳、巨龟察觉并停步。",
+      "阿岚抓的是阿启左袖；阿岚使用哪只手未明。阿启随后用另一只手撑岩，后续需明确两人手部占用、牵拉方向及松手时点，避免袖口或支撑手漂移。",
+      "折裂发生在两人面前，不能让两人无依据跨越已断的桥面；阿岚跨上石台后的额外小步必须有容身空间，阿启所在位置必须够得到岩面。",
+      "桥板破损、绳索张力、前爪位置和落木方向需要延续；巨龟结尾停住下一步不等于自动抬走当前受力前爪或修复桥体。",
+      "剧本未写受伤、湿透、换装或新增道具，不应擅自添加；‘船工’身份不等于现场存在船只。结尾保留喘息和必要环境、动作声，不使用BGM。"
+    ]
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_alan",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供阿岚已有设定图或多角度图；若没有，请明确说明没有。需确认年龄感、体型、服装轮廓及可活动范围。目前未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "character_aqi",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供船工阿启已有设定图或多角度图；若没有，请明确说明没有。左袖必须支持抓握，需确认与阿岚的身高差及手臂活动条件；不因船工身份额外索取船只。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "creature_stoneback_turtle",
+        "category": "creature",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供石背龟整体及前爪参考；若没有，请明确说明没有。需确认石背识别特征、体量、前爪接触结构及与峡谷吊桥的尺度关系。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "scene_canyon_bridge_ledge",
+        "category": "scene",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供峡谷、吊桥两端及左后方石台的场景总览或方向母图；若没有，请明确说明没有。重点是桥头通路、石台面积与高差、可撑扶岩面、光线方向及远端巨龟位置。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_suspension_bridge",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供吊桥绳索、桥板、锚点结构及已有破损状态参考；若包含在场景资产中可共用，不必另做。若没有，请明确说明没有。需支持绷紧、桥端下压、桥板折裂的连续变化。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "blocking_canyon_escape",
+        "category": "blocking",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "如有站位图、机位图或Blender Clay Render，请提供；没有可直接说明。需澄清被压桥端、前爪接触点、左后方撤离路径及撑岩位置；用户尚未声明会提供此项，不单因缺少专门机位图阻塞。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "如有风格参考、Style Bible或风格LoRA说明，请提供；没有可直接说明。商业动画式强表演是表演方向，不代表已确定线条、材质、色调或光照风格。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      }
+    ]
+  }
+}

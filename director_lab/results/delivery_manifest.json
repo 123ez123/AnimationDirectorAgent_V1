@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-09-13T06:22:04.318693+00:00",
+  "archive": "/Users/ez/动画提示词agent/AnimationDirectorAgent_AutoQualityLoop.zip",
+  "sha256": "b133e537021c64bf5f0303ceebd7e86c9bb6cc902183f4f38a45b5e353f7454f",
+  "file_count": 255,
+  "zip_integrity": "PASS",
+  "fresh_extracted_project_init": "PASS",
+  "no_private_workspace_or_credentials": true,
+  "original_archives_not_overwritten": true
+}

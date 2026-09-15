@@ -1,0 +1,108 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.6,
+    "expression_subtext": 4.7,
+    "cinematography": 4.6,
+    "timing": 4.3,
+    "human_feel": 4.6,
+    "continuity": 4.7
+  },
+  "ai_smell": 0,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小熊/action_chain",
+        "/segments/0/director_plan/performance/小熊/weight_and_body"
+      ],
+      "reason": "S01中放入、退爪、盖响冻结、双爪抱稳、压耳依次受避免出声的目标驱动；前掌承重、膝微屈及肩肘内收使紧张落实到身体。扣分在于持续踮脚15秒且不调整支撑，对幼熊体态的承重可信度提出较高要求，文本尚未完全消除长时间定姿感。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小熊/gaze_and_head",
+        "/segments/0/director_plan/performance/小熊/expression_change"
+      ],
+      "reason": "盖响后目光钉住盖沿，抱稳压耳后才向未知空间探看，无回应后眉眼松开、嘴角微翘，清楚呈现从怕被听见到误判安全的隐藏意图。局部扣分是压耳完成后才启动探看，情绪通道分阶段排列稍显整齐，但没有破坏心理因果。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/composition",
+        "/segments/0/director_plan/shots/1/movement"
+      ],
+      "reason": "首镜同时交代脚掌、手部、罐底和台面，使够高处与突然冻结可读；次镜把脸和罐子留在同一静止画面，允许观众随角色等待并接收末尾声响。扣分在于近景须同时容纳完整罐体、双爪与脸耳，表情尺度和滑落可见度之间仍有构图执行压力。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/timing",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/audio/sfx"
+      ],
+      "reason": "首次声响后的短暂冻结、抱罐补救及数秒静听形成压力，迟来的呼气带来释放，第二声在结尾截断安全判断；6秒与9秒两镜由表演任务划分。扣分在于13.5秒嘴角已开始上扬，至15秒轻响相隔1.5秒，且滑落提前0.6秒可见，可能削弱原文刚得意便被打断的突然性。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小熊/silent_reaction",
+        "/segments/0/director_plan/performance/小熊/gaze_and_head",
+        "/segments/0/director_plan/performance/小熊/weight_and_body",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "全段虽无台词，小熊仍持续接收声音与沉默的信息；抱罐是在出声后徒劳地控制局面，延迟呼气来自等待无回应，得意来自信息不足下的自我判断。静止期间有明确注意对象，并未用随机手势或抖动填充，因此AI Smell为0。轻微不足是耳、眼、头与放松的阶段安排较整齐，实际表演能否保持有机连贯尚未获成片验证。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/continuity/start/props",
+        "/segments/0/director_plan/continuity/end/props",
+        "/segments/0/director_plan/continuity/changes/0",
+        "/segments/0/director_plan/continuity/changes/9",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "联合核对唯一段落的起止状态：四块饼干数量守恒，新放入饼干与末尾滑动饼干区分明确，盖子闭合后不再动，双爪接触与压耳动作跨切点连续。扣分在于原斜靠饼干在未受碰动且罐体固定的条件下，直到14.4秒才失去支撑，其延迟滑落的物理铺垫较弱；不构成已证实的状态矛盾。"
+    }
+  ],
+  "failures": [],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/performance/小熊/action_chain",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/audio/dialogue"
+      ],
+      "reason": "动作保留原文放饼干、盖响、僵住、先抱罐再压耳、误判安全及饼干再次碰响的顺序；未添加台词、具体听者或被发现的后续，声音落点结束符合原剧情边界。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing",
+        "/segments/0/director_plan/shots/1/movement"
+      ],
+      "reason": "较远首镜用于呈现够高处及补救的身体因果，抱稳后切近读取压耳和倾听；第二镜不追随视线展示画外，也不推近滑落饼干，使信息限制与角色的安全误判一致。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/timing"
+      ],
+      "reason": "两个静镜分别承担动作建立和等待转折，镜头时长随动作与静听需要分配；没有为了增加机位、运动或微动作种类而插入额外展示，可见安排以剧情任务为依据。"
+    }
+  ]
+}

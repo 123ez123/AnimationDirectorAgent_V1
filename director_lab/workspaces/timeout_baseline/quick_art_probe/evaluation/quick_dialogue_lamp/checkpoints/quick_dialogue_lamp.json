@@ -1,0 +1,277 @@
+{
+  "format_version": 2,
+  "binding": {
+    "case_hash": "05eadf215b7babb3faf1520b9837b6688edac0ca32ae097a1db5e0811fbd000e",
+    "snapshot_hash": "a37a4ed9f5d2adde1b2da4ada5ae1134c0470a095a963510cc6f50814f6280de",
+    "judge_policy_hash": "b8901b2890d16cc2d6ed6edfa2a24ec8d7fd001e75c1ef47e32eba6cd0b88345",
+    "executor_identity": "28666fad3c62ace5e4e15ac1df915bb51db2e5ff27b35d479e1ff8c296465bec",
+    "director_instruction_hash": "58e867acd7eacf2eb99cb5a979f356f8a8a3de1f3b8bf208112f253a29bdbf53"
+  },
+  "events": [
+    {
+      "stage": "SCRIPT_ANALYSIS",
+      "key": "SCRIPT_ANALYSIS:create",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:32:41.339788+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.28823004104197025,
+      "finished_at": "2026-09-14T13:32:41.630211+00:00"
+    },
+    {
+      "stage": "SCRIPT_ANALYSIS",
+      "key": "SCRIPT_ANALYSIS:prepare",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:32:41.633445+00:00",
+      "timeout_sec": 180,
+      "status": "COMPLETE",
+      "duration_sec": 90.3453543339856,
+      "finished_at": "2026-09-14T13:34:11.979353+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:project",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:34:11.982334+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.38600325025618076,
+      "finished_at": "2026-09-14T13:34:12.369095+00:00"
+    },
+    {
+      "stage": "SEGMENTATION",
+      "key": "SEGMENTATION:map:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:34:12.370647+00:00",
+      "timeout_sec": 240,
+      "status": "COMPLETE",
+      "duration_sec": 80.32349816616625,
+      "finished_at": "2026-09-14T13:35:32.694209+00:00"
+    },
+    {
+      "stage": "SEGMENTATION",
+      "key": "SEGMENTATION:validate:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:35:32.695416+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.35286495788022876,
+      "finished_at": "2026-09-14T13:35:33.049277+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:S01",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:35:33.050170+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.2677734587341547,
+      "finished_at": "2026-09-14T13:35:33.318451+00:00"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:S01:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:35:33.328951+00:00",
+      "timeout_sec": 720,
+      "status": "COMPLETE",
+      "duration_sec": 234.00847020884976,
+      "finished_at": "2026-09-14T13:39:27.336972+00:00"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:submit:S01:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:39:27.337745+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.3826757911592722,
+      "finished_at": "2026-09-14T13:39:27.721476+00:00"
+    },
+    {
+      "stage": "QC",
+      "key": "QC:S01:1",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:39:27.722769+00:00",
+      "timeout_sec": 60,
+      "status": "COMPLETE",
+      "duration_sec": 0.41692258324474096,
+      "finished_at": "2026-09-14T13:39:28.140169+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:advance:S01",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:39:28.141492+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.5108848749659956,
+      "finished_at": "2026-09-14T13:39:28.652910+00:00"
+    },
+    {
+      "stage": "CINEMATOGRAPHY_JUDGE",
+      "key": "CINEMATOGRAPHY_JUDGE:review",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:39:28.657086+00:00",
+      "timeout_sec": 360,
+      "status": "ERROR",
+      "duration_sec": 126.2354758749716,
+      "finished_at": "2026-09-14T13:41:34.890072+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+    },
+    {
+      "stage": "PERFORMANCE_JUDGE",
+      "key": "PERFORMANCE_JUDGE:review",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:39:28.657676+00:00",
+      "timeout_sec": 360,
+      "status": "ERROR",
+      "duration_sec": 129.67040716670454,
+      "finished_at": "2026-09-14T13:41:38.325677+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+    },
+    {
+      "stage": "HUMAN_FEEL_JUDGE",
+      "key": "HUMAN_FEEL_JUDGE:review",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-14T13:39:28.658243+00:00",
+      "timeout_sec": 360,
+      "status": "ERROR",
+      "duration_sec": 124.16873712511733,
+      "finished_at": "2026-09-14T13:41:32.824518+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+    },
+    {
+      "stage": "HUMAN_FEEL_JUDGE",
+      "key": "HUMAN_FEEL_JUDGE:review",
+      "attempt": 2,
+      "retry_index": 1,
+      "started_at": "2026-09-14T13:41:32.825483+00:00",
+      "timeout_sec": 360,
+      "status": "COMPLETE",
+      "duration_sec": 116.28323245793581,
+      "finished_at": "2026-09-14T13:43:29.108539+00:00"
+    },
+    {
+      "stage": "CINEMATOGRAPHY_JUDGE",
+      "key": "CINEMATOGRAPHY_JUDGE:review",
+      "attempt": 2,
+      "retry_index": 1,
+      "started_at": "2026-09-14T13:41:34.890628+00:00",
+      "timeout_sec": 360,
+      "status": "COMPLETE",
+      "duration_sec": 115.67272683326155,
+      "finished_at": "2026-09-14T13:43:30.563014+00:00"
+    },
+    {
+      "stage": "PERFORMANCE_JUDGE",
+      "key": "PERFORMANCE_JUDGE:review",
+      "attempt": 2,
+      "retry_index": 1,
+      "started_at": "2026-09-14T13:41:38.326478+00:00",
+      "timeout_sec": 360,
+      "status": "ERROR",
+      "duration_sec": 109.10601908294484,
+      "finished_at": "2026-09-14T13:43:27.432669+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+    },
+    {
+      "stage": "PERFORMANCE_JUDGE",
+      "key": "PERFORMANCE_JUDGE:review",
+      "attempt": 3,
+      "retry_index": 2,
+      "started_at": "2026-09-14T13:43:27.433841+00:00",
+      "timeout_sec": 360,
+      "status": "ERROR",
+      "duration_sec": 126.14524058392271,
+      "finished_at": "2026-09-14T13:45:33.579404+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+    }
+  ],
+  "outputs": {
+    "SCRIPT_ANALYSIS:prepare": {
+      "file": "stage_outputs/quick_dialogue_lamp/SCRIPT_ANALYSIS_prepare.json",
+      "sha256": "0918f53fb202927c49e1eff44d478de0b2ee11ff0f6e6971d366938fbab5f200"
+    },
+    "SEGMENTATION:map:0": {
+      "file": "stage_outputs/quick_dialogue_lamp/SEGMENTATION_map_0.json",
+      "sha256": "14667b86a5a21778fd37d8d388e470c076babf7923c032b3f8249609ada2c49b"
+    },
+    "DIRECTOR_PLAN:S01:0": {
+      "file": "stage_outputs/quick_dialogue_lamp/DIRECTOR_PLAN_S01_0.json",
+      "sha256": "67abd92d9b4152ec05c55a36a2f74ed5b66caba912b9f3d57dd79b8fd3a8290f"
+    },
+    "HUMAN_FEEL_JUDGE:review": {
+      "file": "stage_outputs/quick_dialogue_lamp/HUMAN_FEEL_JUDGE_review.json",
+      "sha256": "25fa92d4fe2b4b7145bb8b6df10354f8935dc3201d8b276de64c5ad1bc939b81"
+    },
+    "CINEMATOGRAPHY_JUDGE:review": {
+      "file": "stage_outputs/quick_dialogue_lamp/CINEMATOGRAPHY_JUDGE_review.json",
+      "sha256": "aa24f664858c9b2ff2991f06bbfc77c1db4a8a2b69c0573dbb5ee7e0c132910a"
+    }
+  },
+  "attempts": {
+    "SCRIPT_ANALYSIS:create": 1,
+    "SCRIPT_ANALYSIS:prepare": 1,
+    "ASSET_GATE:project": 1,
+    "SEGMENTATION:map:0": 1,
+    "SEGMENTATION:validate:0": 1,
+    "ASSET_GATE:S01": 1,
+    "DIRECTOR_PLAN:S01:0": 1,
+    "DIRECTOR_PLAN:submit:S01:0": 1,
+    "QC:S01:1": 1,
+    "ASSET_GATE:advance:S01": 1,
+    "CINEMATOGRAPHY_JUDGE:review": 2,
+    "PERFORMANCE_JUDGE:review": 3,
+    "HUMAN_FEEL_JUDGE:review": 2
+  },
+  "infra_failures": {
+    "HUMAN_FEEL_JUDGE:review": 1,
+    "CINEMATOGRAPHY_JUDGE:review": 1,
+    "PERFORMANCE_JUDGE:review": 3
+  },
+  "last_failures": {
+    "HUMAN_FEEL_JUDGE:review": "MODEL_ERROR",
+    "CINEMATOGRAPHY_JUDGE:review": "MODEL_ERROR",
+    "PERFORMANCE_JUDGE:review": "MODEL_ERROR"
+  },
+  "quality_revisions": {},
+  "execution_policy": {
+    "schema_version": 1,
+    "stage_timeouts_sec": {
+      "SCRIPT_ANALYSIS": 180,
+      "ASSET_GATE": 30,
+      "SEGMENTATION": 240,
+      "DIRECTOR_PLAN": 720,
+      "QC": 60,
+      "PERFORMANCE_JUDGE": 360,
+      "CINEMATOGRAPHY_JUDGE": 360,
+      "HUMAN_FEEL_JUDGE": 360,
+      "AGGREGATION": 30,
+      "SCREENWRITING": 180
+    },
+    "infra_retries_max": 2,
+    "baseline_case_workers": 3,
+    "skill_engineer_enabled": false,
+    "note": "仅执行层预算。首次调用加最多2次基础设施重试；跨resume累计，不得重置。导演/Judge规范和艺术阈值不改。"
+  },
+  "own_errors": {}
+}

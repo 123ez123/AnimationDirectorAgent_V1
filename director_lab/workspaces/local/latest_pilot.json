@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-09-13T06:19:28.714095+00:00",
+  "pilot_dir": "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/pilots/live_c5b6f273018b",
+  "version": "v1_0_engineered",
+  "status": "ERROR",
+  "error": "角色调用超时；进程组已终止，没有评分",
+  "metrics": null,
+  "model_calls": 3,
+  "counts_as_release_round": false,
+  "production_confirmation_used": false,
+  "original_modules_changed": false
+}

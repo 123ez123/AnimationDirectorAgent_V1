@@ -1,0 +1,113 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.5,
+    "expression_subtext": 4.6,
+    "cinematography": 4.4,
+    "timing": 4.3,
+    "human_feel": 4.4,
+    "continuity": 4.6
+  },
+  "ai_smell": 0,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小熊/action_chain",
+        "/segments/0/director_plan/performance/小熊/weight_and_body",
+        "/segments/0/director_plan/shots/0/framing"
+      ],
+      "reason": "放入、退爪、盖响冻结、双爪下移抱稳、随后压耳形成清楚因果；前掌承重、肩肘内收与罐底不离台面使紧张具有身体代价，首镜全身构图支持观众读取这些关系。扣分在于持续踮脚十五秒而等待段仅保留微弱呼吸，承重压力如何继续体现在身体上仍稍欠具体。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小熊/gaze_and_head",
+        "/segments/0/director_plan/performance/小熊/expression_change",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "目光先钉盖沿，抱稳压耳后才向未知空间移动，迟来的呼气与单侧嘴角微翘把怕被听见及误判安全连起来，不依赖台词解释。扣分在于13.5秒得意刚露至15秒结束之间，尚未完成的表情如何维持而不显冻结，缺少更明确的连续变化。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/camera",
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing",
+        "/segments/0/director_plan/shots/1/foreground",
+        "/segments/0/director_plan/shots/1/movement"
+      ],
+      "reason": "首镜用脚掌、台面高度与右上方罐子建立够取困难，盖响时固定画面让骤停成为重点；抱稳后沿同侧切近，关注耳朵、视线和等待，既不展示未知听者，也不推近饼干预告结果。第二镜把脸与罐内变化留在同框，信息与情绪目标明确。扣分在于首镜胸口高度微仰与高台前缘存在罐口操作遮挡风险，第二镜同时容纳脸耳、完整罐盖罐身及双爪的近景也较拥挤；文字指定可读，但尚缺具体侧向错位或尺寸验证。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/timing",
+        "/segments/0/director_plan/audio/sfx"
+      ],
+      "reason": "3.2秒脆响后先冻结再补救，压耳跨6秒切点持续，9.2至12.8秒留给静听，形成压力、等待、释放和再次轻响的节奏，两个镜头时长由动作阶段决定。扣分在于得意出现后到声响尚有1.5秒，末尾又在碰响发生的15秒立即结束，可能削弱刚露得意便被打断的紧密感；终点声音的可听长度也未明确。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小熊/silent_reaction",
+        "/segments/0/director_plan/performance/小熊/gaze_and_head",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "不安通过控制动作、延后转眼和等待无回应持续存在，安静阶段仍有倾听目标，放松来自角色接收不到警报后的判断。未发现随机微动作、平均切镜、全知插镜或无动机运镜，AI Smell为0。扣分在于末尾斜靠饼干在长时间稳定之后恰逢得意才失去支撑，虽符合原剧本事件，具体物理过程仍偏依赖巧合。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/continuity/start/props",
+        "/segments/0/director_plan/continuity/end/props",
+        "/segments/0/director_plan/continuity/changes/0",
+        "/segments/0/director_plan/continuity/changes/9",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/shots/1/camera"
+      ],
+      "reason": "起始罐内三块加手持一块，结束四块均入罐，新增饼干靠左与原有右侧滑落饼干分别追踪；盖子闭合、双爪抱稳及压耳进度跨镜有明确动作来源，同侧靠近保持小熊左、罐子右。单段内状态整体闭合，无相邻段可供核验。扣分在于原有饼干已斜靠右内壁，随后滑落又碰同侧罐壁的接触点变化未具体说明，声源可信度仍需几何落实。"
+    }
+  ],
+  "failures": [],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/audio/dialogue"
+      ],
+      "reason": "完整保留放饼干、盖响、僵住、先抱罐后压耳、误判安全、饼干滑落轻响的顺序；没有增加台词、具体听者或轻响后的情节。托盖及退爪是完成既有动作的合理细化。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/composition",
+        "/segments/0/director_plan/shots/1/movement"
+      ],
+      "reason": "先展示脚下支撑和够取高度，再于抱稳后的压耳动作中切近，注意力从操作风险转向是否被听见；后镜静置且不追随画外视线，使未知回应持续成为角色与观众共同等待的信息。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/shots/1/cut_reason"
+      ],
+      "reason": "两镜均以固定观察承载身体骤停、静听与得意变化，末尾同框完成声响反转，没有为增加角度或运动种类插入镜头；实际镜头选择有具体叙事用途。以上判断针对导演方案，不代表成片已验证。"
+    }
+  ]
+}

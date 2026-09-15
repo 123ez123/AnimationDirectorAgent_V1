@@ -1,0 +1,15 @@
+{
+  "reviewer": "实际看图的审核者",
+  "inspected_paths": [
+    "替换为 asset-info 中的图片绝对路径"
+  ],
+  "visual_identity": [
+    "实际观察到的身份特征"
+  ],
+  "spatial_clues": [],
+  "performance_clues": [],
+  "continuity_anchors": [
+    "实际观察到的稳定特征"
+  ],
+  "uncertainties": []
+}

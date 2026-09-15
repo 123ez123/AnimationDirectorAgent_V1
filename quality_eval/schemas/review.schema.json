@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "review_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "segment_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "plan_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "plan_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "stage": {
+      "enum": [
+        "DIRECTOR_PLAN",
+        "ANIMATIC",
+        "GENERATED_VIDEO"
+      ]
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer_kind": {
+      "enum": [
+        "UNASSIGNED",
+        "HUMAN",
+        "DIRECTOR_SELF_REVIEW",
+        "SYNTHETIC_TEST"
+      ]
+    },
+    "artifact_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "artifact_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "criterion_id": {
+            "enum": [
+              "Q01",
+              "Q02",
+              "Q03",
+              "Q04",
+              "Q05",
+              "Q06",
+              "Q07",
+              "Q08",
+              "Q09",
+              "Q10",
+              "Q11",
+              "Q12",
+              "Q13",
+              "Q14",
+              "Q15"
+            ]
+          },
+          "status": {
+            "enum": [
+              "UNREVIEWED",
+              "SCORED",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "score": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 4
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 0
+          },
+          "revision_request": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "criterion_id",
+          "status",
+          "score",
+          "evidence",
+          "evidence_refs",
+          "revision_request"
+        ]
+      },
+      "minItems": 15
+    },
+    "verdict": {
+      "enum": [
+        "PENDING",
+        "NEEDS_REVISION",
+        "ACCEPTABLE",
+        "EXCELLENT"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "review_id",
+    "case_id",
+    "project_id",
+    "segment_id",
+    "plan_revision",
+    "plan_hash",
+    "stage",
+    "reviewer",
+    "reviewer_kind",
+    "artifact_path",
+    "artifact_sha256",
+    "checks",
+    "verdict",
+    "created_at",
+    "notes"
+  ]
+}

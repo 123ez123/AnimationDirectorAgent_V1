@@ -1,0 +1,127 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 3.8,
+    "expression_subtext": 4.4,
+    "cinematography": 4.3,
+    "timing": 3.8,
+    "human_feel": 4.1,
+    "continuity": 4.5
+  },
+  "ai_smell": 1,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小猫/action_chain",
+        "/segments/0/director_plan/performance/小猫/weight_and_body",
+        "/segments/0/director_plan/performance/小狗/weight_and_body",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "小狗接触杯身、平移减速、停稳松指，以及小猫先落回再转正、松手后落座，均有可信接触和重心过程。但B在3.8秒已提至原位上方并持续悬着，6.8秒再次要求手停住，却未交代此前仍在进行的运动，削弱了关键反应的身体可读性。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小猫/gaze_and_head",
+        "/segments/0/director_plan/performance/小猫/expression_change",
+        "/segments/0/director_plan/performance/小狗/expression_change",
+        "/segments/0/director_plan/subtext"
+      ],
+      "reason": "小猫先看杯底、未完成抿嘴、放回时略松下颌，把接收信息与改变选择连接起来；小狗不笑、不点头，保留挪杯的多义性。扣分在于部分眼睑和唇部变化幅度极小，双人中景下能否读清仍需画面验证。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/composition",
+        "/segments/0/director_plan/shots/1/cut_reason"
+      ],
+      "reason": "首镜交代两次摆放、重复拿起和现有椅子，次镜将杯子移动、眼神接收、放回转正及落座连续保留，切镜具有信息作用。较近镜仍同时容纳站姿头部、双方表情及桌面，3厘米位移和微表情的实际辨识度尚未得到成片证实，因此不评满分。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/timing",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "15秒内摆放、挪杯、落回转正和落座具有完整时间承载，坐稳后留下2.2秒沉默，反应也未同步发生。但3.8秒起已悬持B，6.8秒才标记悬停重点，两个阶段缺少动作状态差异，导致压力转折更依赖时间标注而非可见变化。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小狗/action_chain",
+        "/segments/0/director_plan/performance/小狗/silent_reaction",
+        "/segments/0/director_plan/performance/小猫/silent_reaction",
+        "/segments/0/director_plan/timing/4"
+      ],
+      "reason": "小狗持续看见事件但不干预，移杯后不索取回应；小猫坐下后也不寻求对视，沉默具有双方各自的行为逻辑。局部机械感来自已经悬着的手再次按时点执行停止，属于可指认但未主导整段的模式，AI Smell计1。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/continuity/start/props",
+        "/segments/0/director_plan/continuity/end/props",
+        "/segments/0/director_plan/continuity/changes",
+        "/segments/0/director_plan/shots/0/camera",
+        "/segments/0/director_plan/shots/1/camera"
+      ],
+      "reason": "单段起止状态与逐次变化能够对应：A不再移动，B由同一只手拿起并回到原位，杯子向北移动3厘米且杯柄不转，两镜保持东侧机位和左右关系。扣分在于中途手部停止缺少对应的先前运动状态；这影响动作连续性精度，但未造成道具位置或轴线跳变。"
+    }
+  ],
+  "failures": [
+    {
+      "type": "timing_unmotivated",
+      "cause_code": "movement_phases_not_driven_by_intent",
+      "modules": [
+        "modules/04_PERFORMANCE_DIRECTING.md"
+      ],
+      "refs": [
+        "/segments/0/director_plan/performance/小猫/action_chain",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/timing/2"
+      ],
+      "cause": "3.8秒B已提至原落点上方6厘米，随后指令持续维持悬持，未安排继续抬升或撤回动作；6.8秒却把手停止作为看见挪杯后的关键变化。静止到静止缺少可见差异，使该局部反应节点的身体因果不足；眼神接收及随后放回仍保住整体选择变化。"
+    }
+  ],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/performance/小狗/silent_reaction"
+      ],
+      "reason": "保留摆好两只杯垫、重新拿起一只、小狗挪杯、小猫接收后放回转正并坐下的事件顺序，没有添加对白或把结尾确认为和解。悬停的动作区分存在局部执行问题，但未改写剧情事实。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/composition",
+        "/segments/0/director_plan/shots/1/cut_reason"
+      ],
+      "reason": "先建立物件数量和相对空间，再靠近观察同框的挪杯与反应；关键因果之间不切镜，结尾也不以特写宣布关系结论，摄影选择具有具体戏剧动机。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/performance/小狗/action_chain",
+        "/segments/0/director_plan/performance/小猫/silent_reaction"
+      ],
+      "reason": "两镜均固定，角色的延迟分别对应看见B升起和杯子移动，没有强行配置运镜、对视或额外手势。现有动作服务当下信息接收，而非满足技巧数量。"
+    }
+  ]
+}

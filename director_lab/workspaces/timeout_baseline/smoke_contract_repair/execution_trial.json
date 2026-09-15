@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-09-13T11:48:02.858836+00:00",
+  "purpose": "补齐原冻结连续性输出合同后真实smoke复验；非Skill修改",
+  "prior_trial_retained": true,
+  "prior_quality_self_correction_not_reset": true,
+  "original_script_assets_segmentation_reused": true
+}

@@ -1,0 +1,106 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.5,
+    "expression_subtext": 4.5,
+    "cinematography": 4.4,
+    "timing": 4.1,
+    "human_feel": 4.5,
+    "continuity": 4.4
+  },
+  "ai_smell": 0,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/action_chain",
+        "/segments/0/director_plan/performance/小鹿/weight_and_body",
+        "/segments/0/director_plan/performance/小浣熊/action_chain"
+      ],
+      "reason": "S01中关灯动作被请求打断，停手有腕部余势和肘部稳定，撤手也有身体传递；小浣熊压纸跨越两句对白持续存在，使动作服务挽留目标。局部不足是小鹿2秒已距按钮约一厘米，却继续接近至3秒之后才停，剩余行程与持续时间的对应略显勉强。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/gaze_and_head",
+        "/segments/0/director_plan/performance/小鹿/expression_change",
+        "/segments/0/director_plan/performance/小浣熊/silent_reaction"
+      ],
+      "reason": "小鹿不回看请求者，先看纸边再撤手，使让步保留决定权；小浣熊不追视、不提前庆祝，体现请求的克制。眉眼和下颌变化均有信息触发。扣分在于纸边之后连续安排眉间松开、下颌卸力，情绪读法略趋明确，原剧本中让步的含蓄空间有所收窄。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing"
+      ],
+      "reason": "首镜共同展示开关、两只手和纸边，让观众可以追踪决定权与请求；小鹿移眼之后才切近，信息揭示遵循人物注意。第二镜保留等待者的局部反应，避免把关系拆成轮流说话。局部限制是较紧近景同时要求脸、开关、自由纸角和另一人物肩脸可读，画面承载较多，空间安排尚未充分证明这些细节能同时清楚呈现。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/timing"
+      ],
+      "reason": "请求、停手、纸边变化、注意、撤手和限定回应顺序完整；小浣熊听完才卸力，形成有因果的释放。主要扣分是请求结束后悬置3.6秒，移眼后又用约1.5秒才启动撤手，短小事件的犹豫被分得较细，文本存在节奏偏郑重的风险，但没有切断行动因果。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/silent_reaction",
+        "/segments/0/director_plan/performance/小浣熊/silent_reaction",
+        "/segments/0/director_plan/performance/小浣熊/action_chain"
+      ],
+      "reason": "整案仅含S01，人物行为从准备结束到有限让步保持一致。小鹿以未落下的手持续经历请求，小浣熊以压纸和等待侧脸回应持续承担目标；纸边动时不追拍、撤手时不庆祝，都有具体关系依据。AI Smell为0：未发现随机微动作、同步反应或按台词轮流启动的机械模式。未给满分是停顿与松弛阶段划分较整齐，自然连贯性仍需表演实现；此结论仅针对文本方案。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/continuity/start",
+        "/segments/0/director_plan/continuity/changes",
+        "/segments/0/director_plan/continuity/end",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "起始未压纸、随后右手压住右后区域、结束仍压纸可追踪；自由角掀起再落下，台灯始终亮着，同侧切镜保持人物左右关系。没有相邻段需要推定。局部扣分是变化表将小鹿2秒时手的位置直接记为开关上方约一厘米，并沿用至撤手，而表演链写此后继续接近，动态过程与状态记录存在小幅精度差异，不构成关键状态跳变。"
+    }
+  ],
+  "failures": [],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/audio/dialogue"
+      ],
+      "reason": "保留两句原台词及关灯意图、请求、停手不看他、先注意纸边再收手回应的顺序；终点仍亮灯，未添加实际关灯或画稿背景事件。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "共同构图展示请求与决定之间的空间关系；切近发生在小鹿已经注意纸边之后，用于观察选择和回应，而非抢先提示物件或跟随说话人切换。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/performance/小浣熊/action_chain"
+      ],
+      "reason": "两镜固定且撤手后不追手重构图，压纸动作不逐字加压，等待期间也不追加拍纸；实际安排允许静止承担关系，没有以运动、手势或特殊视角数量充当设计依据。"
+    }
+  ]
+}

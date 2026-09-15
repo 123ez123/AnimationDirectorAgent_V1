@@ -1,0 +1,4 @@
+独立进程 CLI 完整流程通过；确认前拒绝生成，合成确认后输出含 BGM 硬禁止。
+独立进程 CLI 完整流程通过；确认前拒绝生成，合成确认后输出含 BGM 硬禁止。
+安装后规范目录：/private/var/folders/w9/blw6pskd25sgk341kqyy_1cm0000gn/T/animation-director-wheel-check-j2jvotv5/venv/lib/python3.10/site-packages/agent_core/resources
+全新环境 wheel 安装验证通过，临时项目和环境已自动清理。

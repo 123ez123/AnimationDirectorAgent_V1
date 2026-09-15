@@ -1,0 +1,137 @@
+{
+  "understanding": {
+    "summary": "打烊后的面包店里，阿团因纸袋意外裂开而骤然紧张；他一边护住最后一块面包，一边确认小失误是否被人看见，最后在面包安全落回柜台后松了一口气。",
+    "story_goal_and_conflict": [
+      "显性目标是完成最后一块面包的装袋；纸袋底部突然裂缝，使日常收尾变成避免面包掉落的小危机。",
+      "潜在冲突是保住面包与掩饰失误同时发生：阿团已托住袋底，却仍要偷看门口。剧本未说明面包归属或他具体怕谁看见，不补设顾客、店长或处罚。",
+      "结局是暂时解除危险：面包回到柜台，阿团放松；纸袋并未被修好，装袋任务也未明确完成。"
+    ],
+    "relationships_and_subtext": [
+      "阿团是唯一出场角色，无现实对话或已确立的角色间权力关系；门口代表可能出现的旁观目光，门外没人使这份戒备落空。",
+      "阿团表面在处理破袋，潜台词可理解为‘先别掉下来，也别让人看见我出糗’；这是由屏息和偷看推得的表演理解，不是新增背景事实。",
+      "他对面包的轻拿轻放体现谨慎与珍惜；紧张集中于一次小失误，不宜扩大为偷窃或重大危险。"
+    ],
+    "emotion_curve": [
+      "日常收尾的平稳 → 袋底裂开的突发紧张。",
+      "屏息并托底：先把危险暂时控制住，身体仍绷着。",
+      "偷看门口：注意力从面包短暂转向是否有人看见，形成带尴尬感的悬停。",
+      "门外没人：外界压力解除，但仍需把面包安全放回。",
+      "面包落回柜台后长出一口气：身体终于松下来，形成轻微喜剧余韵。"
+    ],
+    "beats": [
+      "阿团把最后一块面包放进纸袋，建立普通的打烊收尾。",
+      "袋底忽然裂开小缝，打断原本顺利的动作，揭示面包可能掉落的风险。",
+      "阿团先屏住呼吸，再用手掌托住袋底，完成即时补救。",
+      "他偷偷看向门口，门外没人；危险中的顾面子构成喜剧点，也给出一个短暂停顿。",
+      "他将面包轻轻放回柜台，随后长出一口气，让实际安全先于情绪释放。"
+    ],
+    "camera_opportunities": [
+      "装袋与裂缝适合客观观察，让观众理解风险来自纸袋本身；是否需要强调裂缝，待道具外观确认后判断。",
+      "偷看门口存在贴近阿团主观戒备的机会；观众可随他的注意力确认门外无人，不提前赋予摄影机额外知情权。",
+      "面包放稳后的释然适合保留观察与停顿，让小危机的余波自然结束；以上仅为叙事机会，不确定具体机位、切点或镜头数量。"
+    ],
+    "continuity_risks": [
+      "柜台、阿团与门口的相对位置及可见范围尚未确定，后续需确保偷看的视线能合理到达门口，不擅自假定门在画面哪侧。",
+      "必须保持同一块面包的状态链：进入纸袋、受托底保护、被取出并回到柜台；剧本没有面包落地或损坏。",
+      "袋底裂缝从出现后持续存在，不得自行愈合，也不扩大成剧本未写的彻底破袋。",
+      "托底的手与取出面包的手如何衔接尚待设计，不能在查看门口时无依据撤去支撑。",
+      "保持屏息、托底、偷看、确认无人、放回面包、呼气的因果顺序；门外无人不等于面包已经安全。",
+      "时间始终为打烊后，同一面包店内连续发生；灯光、服装与柜台物件需稳定，无依据增加人物、场景切换或污渍。"
+    ]
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_atuan",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有的阿团角色设定或多角度图；没有可直接说明。需确认体型、年龄感、服装轮廓与手掌结构，以支撑托袋和取面包的表演。尚未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "scene_bakery_after_closing",
+        "category": "scene",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有的面包店总览、方向图或母场景图；没有可直接说明。重点确认柜台、门口、主要通道、背景锚点与打烊后光线。尚未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_paper_bag",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有纸袋参考；没有可直接说明。袋底结构、材质与相对面包的尺寸会直接影响裂缝和托底动作。尚未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "state_bag_bottom_split",
+        "category": "special_state",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请确认是否有纸袋底部小裂缝的状态参考，可与纸袋资产合并提供；没有可直接说明。该项记录破损状态，不表示角色受伤或换装。尚未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_last_bread",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有的面包参考；没有可直接说明。需确认种类、形状及与纸袋、手掌的尺度关系。尚未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "blocking_counter_entrance",
+        "category": "blocking",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "若已有机位图、Blocking图或Blender Clay Render，请提供；没有可直接说明。用户尚未声明会提供，此项不单独阻塞；若提供，将作为站位、轴线和视线的空间依据。尚未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "style_project",
+        "category": "style",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "若已有风格参考、Style Bible或风格LoRA说明，请提供；没有可直接说明。冻结规范中的商业动画强表演取向不等于已确认具体美术外观。尚未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      }
+    ]
+  }
+}

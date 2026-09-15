@@ -1,0 +1,285 @@
+{
+  "format_version": 1,
+  "revision": 11,
+  "state": {
+    "project_id": "eval_emotion",
+    "state": "PROJECT_ASSET_DECISION",
+    "current_segment": null,
+    "approved_segments": [],
+    "max_duration_sec": 30,
+    "notes": ""
+  },
+  "script": "清晨的修表铺。父亲站在工作台左边，女儿阿宁站在门右边，行李箱靠她右腿。阿宁把旧钥匙放在台上。阿宁：你别送了。父亲伸出的手停在钥匙前，转而按住一块擦表布。父亲：我本来也没打算送。阿宁看着他的外套——他已经穿好了。她没有揭穿，只把钥匙推回他够得着的位置。父亲先看钥匙，再看她的鞋，始终没抬到她脸上。阿宁：那……你进去吧。父亲把擦表布折了一次，又折了一次。阿宁的嘴角想笑，没撑住。父亲终于抬眼，点一下头，却没有走。两人都等对方先转身。\n",
+  "understanding": {
+    "summary": "父女用逞强掩盖舍不得",
+    "story_goal_and_conflict": [
+      "父女用逞强掩盖舍不得",
+      "真实情绪强度高，动作幅度可以小；不能用泪光标签、大运镜或反复切近景代替过程。"
+    ],
+    "relationships_and_subtext": [
+      "父女都说不用送，外套和折布暴露不愿分别。"
+    ],
+    "emotion_curve": [
+      "逞强 → 无法转身"
+    ],
+    "beats": [
+      "父女用逞强掩盖舍不得"
+    ],
+    "camera_opportunities": [
+      "停在没说话的人，等眼神才转移信息；不预先宣布揭穿。"
+    ],
+    "continuity_risks": [
+      "修表铺背景锚点、人物左右、轴线、道具所在手不能漂移。",
+      "后续段只接已完成段结束快照；不得继承未发生的走位。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 30,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "父亲",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "父亲：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "阿宁",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "阿宁：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "修表铺",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "修表铺：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "Blocking",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "旧钥匙",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "旧钥匙：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "擦表布",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "擦表布：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "行李箱",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "行李箱：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      }
+    ]
+  },
+  "segments": [],
+  "history": [
+    {
+      "at": "2026-09-13T04:47:06.171239+00:00",
+      "action": "create",
+      "profile": 30
+    },
+    {
+      "at": "2026-09-13T04:47:06.277825+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.331231+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.334164+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T05:15:27.237904+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "父亲",
+      "user_text": "让模型生成",
+      "constraints": [
+        "父亲：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.242521+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "阿宁",
+      "user_text": "让模型生成",
+      "constraints": [
+        "阿宁：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.247237+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "修表铺",
+      "user_text": "让模型生成",
+      "constraints": [
+        "修表铺：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.251989+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "Blocking",
+      "user_text": "让模型生成",
+      "constraints": [
+        "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.256819+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style",
+      "user_text": "让模型生成",
+      "constraints": [
+        "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.261770+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "旧钥匙",
+      "user_text": "让模型生成",
+      "constraints": [
+        "旧钥匙：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.266808+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "擦表布",
+      "user_text": "让模型生成",
+      "constraints": [
+        "擦表布：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.271905+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "行李箱",
+      "user_text": "让模型生成",
+      "constraints": [
+        "行李箱：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    }
+  ],
+  "spatial_truth": []
+}

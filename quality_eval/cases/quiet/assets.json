@@ -1,0 +1,95 @@
+{
+  "assets": [
+    {
+      "asset_id": "阿遥",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "林叔",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "厨房",
+      "category": "scene",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "Blocking",
+      "category": "blocking",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "style",
+      "category": "style",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "杯子",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "空椅子",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    }
+  ]
+}

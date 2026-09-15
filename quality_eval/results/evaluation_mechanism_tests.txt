@@ -1,0 +1,55 @@
+test_automatic_diagnostics_do_not_modify_original_plan (test_cases.TestCases) ... ok
+test_average_safe_camera_control_flags_two_risks (test_cases.TestCases) ... ok
+test_danger_pov_has_eye_position_and_information_constraints (test_cases.TestCases) ... ok
+test_emotion_label_control_flag (test_cases.TestCases) ... ok
+test_five_cases_current_segments_run_real_runtime_with_synthetic_user_input (test_cases.TestCases) ... ok
+test_long_dialogue_has_8_beats_without_future_detailed_plans (test_cases.TestCases) ... ok
+test_precompiled_plan_cannot_pretend_to_understand_provided_images (test_cases.TestCases) ... ok
+test_quiet_no_pov_or_dutch_quota (test_cases.TestCases) ... ok
+test_real_candidate_rejects_synthetic_approval (test_cases.TestCases) ... ok
+test_real_candidate_stops_at_project_asset_decision (test_cases.TestCases) ... ok
+test_synchronous_control_flag_is_risk_not_artistic_score (test_cases.TestCases) ... ok
+test_unmotivated_angle_and_wrong_continuity_fail_core_qc (test_cases.TestCases) ... ok
+test_actual_unreviewed_candidate_cannot_be_counted_complete (test_cli_and_sources.TestSourcesAndCLI) ... ok
+test_cli_prepare_stops_and_generate_denied (test_cli_and_sources.TestSourcesAndCLI) ... ok
+test_quality_schema_definitions_valid (test_cli_and_sources.TestSourcesAndCLI) ... ok
+test_rubric_contains_all_15_items_without_quotas_and_source_files_exist (test_cli_and_sources.TestSourcesAndCLI) ... ok
+test_summary_does_not_count_synthetic_workflow_as_real (test_cli_and_sources.TestSourcesAndCLI) ... ok
+test_camera_quota_candidate_rejected (test_failure_corpus.TestCorpus) ... ok
+test_candidate_does_not_install_or_change_core_rule (test_failure_corpus.TestCorpus) ... ok
+test_cannot_turn_synthetic_origin_into_real_failure (test_failure_corpus.TestCorpus) ... ok
+test_empty_actual_corpus_stays_empty (test_failure_corpus.TestCorpus) ... ok
+test_event_tampering_detected (test_failure_corpus.TestCorpus) ... ok
+test_manual_change_and_revised_plan_append_without_losing_original (test_failure_corpus.TestCorpus) ... ok
+test_only_qc_metadata_change_not_substantive_revision (test_failure_corpus.TestCorpus) ... ok
+test_rule_validation_cannot_use_synthetic_workflow_as_real_quality_evidence (test_failure_corpus.TestCorpus) ... ok
+test_same_plan_cannot_be_attached_as_revision (test_failure_corpus.TestCorpus) ... ok
+test_snapshot_contains_input_original_plan_and_module_mapping (test_failure_corpus.TestCorpus) ... ok
+test_synthetic_failures_are_not_real_feedback (test_failure_corpus.TestCorpus) ... ok
+test_truncating_complete_last_event_detected (test_failure_corpus.TestCorpus) ... ok
+test_undecided_failure_cannot_auto_promote (test_failure_corpus.TestCorpus) ... ok
+test_unsafe_failure_id_rejected (test_failure_corpus.TestCorpus) ... ok
+test_all_92_existing_files_unchanged (test_freeze.TestFreeze) ... ok
+test_full_rollback_to_new_directory (test_freeze.TestFreeze) ... ok
+test_rollback_never_overwrites_existing_directory (test_freeze.TestFreeze) ... ok
+test_animatic_image_bound_to_content_hash (test_review.TestReview) ... ok
+test_assigning_a_human_does_not_mean_evaluation_completed (test_review.TestReview) ... ok
+test_blank_is_unreviewed_not_passed (test_review.TestReview) ... ok
+test_duplicate_item_cannot_replace_missing_item (test_review.TestReview) ... ok
+test_human_review_evidence_required (test_review.TestReview) ... ok
+test_invalid_reference_rejected (test_review.TestReview) ... ok
+test_na_camera_techniques_not_penalized (test_review.TestReview) ... ok
+test_na_must_have_reason (test_review.TestReview) ... ok
+test_no_actual_artifact_no_video_quality_claim (test_review.TestReview) ... ok
+test_overall_judgment_cannot_be_na (test_review.TestReview) ... ok
+test_review_records_cannot_be_overwritten (test_review.TestReview) ... ok
+test_saved_human_problem_enters_failure_corpus (test_review.TestReview) ... ok
+test_self_review_cannot_claim_human_pass (test_review.TestReview) ... ok
+test_stale_review_rejected_after_revised_plan (test_review.TestReview) ... ok
+test_text_cannot_be_video_artifact (test_review.TestReview) ... ok
+test_completed_failure_gets_new_unapproved_run_without_changing_parent (test_revision.TestRevision) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 11.317s
+
+OK

@@ -1,0 +1,30 @@
+{
+  "assets": [
+    {
+      "asset_id": "hero",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "dock",
+      "category": "scene",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    }
+  ]
+}

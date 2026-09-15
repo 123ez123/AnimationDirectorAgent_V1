@@ -1,0 +1,254 @@
+{
+  "segment_id": "S01",
+  "dramatic_goal": "从平静转为警惕",
+  "emotion_curve": [
+    "平静",
+    "警惕"
+  ],
+  "subtext": {
+    "小林": "想靠近确认，却压住害怕。"
+  },
+  "performance": {
+    "小林": {
+      "goal": "确认声源",
+      "subtext": "嘴上不说害怕，手指抓紧衣角。",
+      "emotion_curve": [
+        "平静",
+        "警惕"
+      ],
+      "action_chain": "眼神预备 → hold 半拍 → 头转动 → 轻微 overshoot → 肩膀 settle",
+      "weight_and_body": "重心先僵住，再向脚跟压下；手指收紧后松一点",
+      "gaze_and_head": "眼睛先向木箱，头随后转；躯干保持迟疑",
+      "expression_change": "平静 → 眉尾抬起 → 眼神停住 → 嘴角僵住",
+      "silent_reaction": "持续听声，指尖抓衣角又松开，不等待台词才动",
+      "reaction_delay_sec": 0.4
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "C1",
+      "start_sec": 0,
+      "end_sec": 4.800000000000001,
+      "purpose": "先让观众察觉角色警惕，再发现信息",
+      "subjectivity": "semi_subjective",
+      "emotional_alignment": "站在小林的戒备一边",
+      "viewer_experience": "先感受迟疑，后确认声源",
+      "framing": "近景",
+      "camera": "肩侧平视",
+      "composition": "小林位于左三分之一，右侧留负空间",
+      "movement": "安静停留",
+      "foreground": "护栏轻微遮挡画面下缘",
+      "action": "眼睛先停住，头晚半拍转动；指尖抓住雨衣；身体稳住",
+      "cut_reason": "等眼神停住后再揭示木箱",
+      "motivation": "由小林不敢靠近的心理控制信息揭示速度"
+    },
+    {
+      "shot_id": "C2",
+      "start_sec": 4.800000000000001,
+      "end_sec": 12,
+      "purpose": "先让观众察觉角色警惕，再发现信息",
+      "subjectivity": "semi_subjective",
+      "emotional_alignment": "站在小林的戒备一边",
+      "viewer_experience": "先感受迟疑，后确认声源",
+      "framing": "中景",
+      "camera": "小林肩后半主观 OTS",
+      "composition": "小林位于左三分之一，右侧留负空间",
+      "movement": "轻微随头转动后停住",
+      "foreground": "护栏轻微遮挡画面下缘",
+      "action": "眼睛先停住，头晚半拍转动；指尖抓住雨衣；身体稳住",
+      "cut_reason": "等眼神停住后再揭示木箱",
+      "motivation": "由小林不敢靠近的心理控制信息揭示速度"
+    }
+  ],
+  "continuity": {
+    "start": {
+      "characters": {
+        "小林": {
+          "position": "码头左侧",
+          "costume": "黄色雨衣",
+          "gaze": "木箱方向"
+        }
+      },
+      "scene": {
+        "box": "右后方",
+        "rail": "背景水平延伸"
+      },
+      "props": {},
+      "axis": "小林到木箱轴线，摄影机留在靠海一侧",
+      "lighting": "阴天柔光，从左上方照入"
+    },
+    "end": {
+      "characters": {
+        "小林": {
+          "position": "码头左侧",
+          "costume": "黄色雨衣",
+          "gaze": "木箱方向"
+        }
+      },
+      "scene": {
+        "box": "右后方",
+        "rail": "背景水平延伸"
+      },
+      "props": {},
+      "axis": "小林到木箱轴线，摄影机留在靠海一侧",
+      "lighting": "阴天柔光，从左上方照入"
+    },
+    "changes": [],
+    "entry_changes": [],
+    "scene_lock": [
+      "木箱保持右后方；护栏保持背景水平；摄影机不越轴。"
+    ],
+    "constraints": [
+      "服装保持黄色雨衣；不得交换站位或新增人物。"
+    ]
+  },
+  "timing": [
+    "眼神 anticipation；头转前 hold 0.4 秒；转头 action 后轻微 overshoot；肩膀 settle；reaction 延后。"
+  ],
+  "audio": {
+    "dialogue": [],
+    "ambience": [
+      "海风"
+    ],
+    "sfx": [
+      "木箱后轻响"
+    ],
+    "bgm": "FORBIDDEN"
+  },
+  "director_reason": "根据剧本的戒备情绪和原项目的信息延迟揭示、人味及分层动作方法设计。",
+  "qc_passed": false,
+  "qc_review": {
+    "reviewer": "合成测试审核记录",
+    "checks": {
+      "A01": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:7：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "A02": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:8：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "A03": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:9：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "A04": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:10：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "A05": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:11：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "A06": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:12：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "A07": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:13：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "B01": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:17：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "B02": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:18：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "B03": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:19：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "B04": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:20：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "B05": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:21：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "B06": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:22：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "C01": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:26：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "C02": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:27：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "C03": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:28：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "C04": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:29：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "C05": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:30：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "C06": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:31：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "C07": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:32：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "D01": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:36：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "D02": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:37：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "D03": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:38：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "E01": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:42：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "E02": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:43：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "E03": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:44：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "E04": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:45：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "E05": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:46：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "E06": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:47：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "E07": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:48：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "F01": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:52：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      },
+      "F02": {
+        "passed": true,
+        "evidence": "对应 modules/09_QC_CHECKLIST.md:53：测试方案以分层动作、非说话时抓衣角、0.4 秒迟疑、40/60 时间比例、有限视角 OTS、连续快照及禁止音乐覆盖本项；这是测试数据。"
+      }
+    }
+  },
+  "user_decisions": []
+}

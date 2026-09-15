@@ -1,0 +1,123 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.1,
+    "expression_subtext": 4.5,
+    "cinematography": 4.4,
+    "timing": 4.1,
+    "human_feel": 4.3,
+    "continuity": 4.6
+  },
+  "ai_smell": 1,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小猫/action_chain",
+        "/segments/0/director_plan/performance/小猫/weight_and_body",
+        "/segments/0/director_plan/performance/小狗/action_chain"
+      ],
+      "reason": "抓握、杯底滑移、落桌后转正及落座回稳均有明确接触关系，小狗延迟注意且不阻拦，能够传达克制。扣分在于B自3.8秒已留在原位上方，6.8秒再次规定手停住，却未交代此前仍在进行的手部运动，使核心停止动作的可见性不足。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小猫/gaze_and_head",
+        "/segments/0/director_plan/performance/小猫/expression_change",
+        "/segments/0/director_plan/performance/小狗/expression_change"
+      ],
+      "reason": "小猫先看杯底、随后头部略转，未完成的抿嘴与下颌松开对应选择改变；小狗嘴角不变，避免把挪杯解释为明确挽留。细节连续且有触发，但眼睑和嘴唇的微小变化在容纳站姿的双人中景中能否清楚辨认尚缺画面验证。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/composition",
+        "/segments/0/director_plan/shots/1/movement"
+      ],
+      "reason": "首镜交代两次摆放、重复拿起及对方未阻止，5秒切近发生在触发动作之前；次镜把杯子、持垫手和双方脸留在同一画面，固定观察让观众自行连接因果，结尾不推进有助保留未解决感。扣分在于同时容纳站立头部、落座后脸部和桌面的构图，可能削弱3厘米挪杯及10度转正的视觉分量，方案尚未给出足够具体的画内尺度保障。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/timing/2",
+        "/segments/0/director_plan/timing/3",
+        "/segments/0/director_plan/timing/4",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "挪杯、眼神接收、手部反应分开安排，落桌后转正再松手，坐稳后留2.2秒沉默，整体15秒可承载。局部问题是触发前已长时间悬持，触发后的悬停与此前状态缺少运动差异，容易把有因果的犹豫演成连续等待时间点。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小狗/silent_reaction",
+        "/segments/0/director_plan/performance/小狗/action_chain",
+        "/segments/0/director_plan/performance/小猫/silent_reaction"
+      ],
+      "reason": "小狗持续关注物件而非角色待机，双方反应不同步，也没有随机手势或和解性确认；小猫将撤回改成整理，关系通过选择而非解释呈现。局部悬持阶段过早稳定，使后续迟到的停止略显按时间执行，这是AI Smell为1的主要依据。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/shots/0/camera",
+        "/segments/0/director_plan/shots/1/camera",
+        "/segments/0/director_plan/continuity/start/props",
+        "/segments/0/director_plan/continuity/changes",
+        "/segments/0/director_plan/continuity/end/props"
+      ],
+      "reason": "两镜均在轴线东侧并保持猫左狗右，B跨切点持握、高度与角度对应；杯子从距北边15厘米移至12厘米，B落回、转正、松手分别记账，起止状态有动作来源。单段内部连续性充分；扣分在于杯子与B的相对方位虽清楚，两只杯垫的东西向落点未完全量化，具体遮挡关系仍需布局确认。"
+    }
+  ],
+  "failures": [
+    {
+      "type": "timing_unmotivated",
+      "cause_code": "movement_phases_not_driven_by_intent",
+      "modules": [
+        "modules/04_PERFORMANCE_DIRECTING.md"
+      ],
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/performance/小猫/action_chain"
+      ],
+      "cause": "3.8秒提起后手已留在原位上方，5秒又承接悬持，直到6.8秒才写手停住，中间没有可辨的持续运动或撤回预备。因此杯子移动难以触发一个新的可见停止，削弱剧本核心的动作中断；眼神接收和随后放回仍保留主要因果，属于局部缺陷。"
+    }
+  ],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/performance/小狗/expression_change"
+      ],
+      "reason": "摆好两只杯垫、重拿一只、挪杯、注意后保留并转正、坐下沉默的事件顺序完整；未添加明确挽留、拒绝或和解结论。悬停表现的局部弱点未改变剧情事实。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/composition",
+        "/segments/0/director_plan/shots/1/cut_reason"
+      ],
+      "reason": "先让观众认识物件数量与相对位置，再在拿起后的停顿切近；关键回应不切镜，双方表情与道具动作可以相互校验，摄影选择直接服务无言因果与态度多义性。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/shots/1/fov"
+      ],
+      "reason": "两镜固定并保留共同清晰范围，不逐次追随摆放，也不在落座时推进或转移焦点；这些选择对应平等观察和自行发现细节的需要，没有以技巧数量替代戏剧设计。"
+    }
+  ]
+}

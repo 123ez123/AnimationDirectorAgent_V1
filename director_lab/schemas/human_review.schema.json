@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "origin",
+    "cohort_id",
+    "reviewer",
+    "source_ref",
+    "reviews",
+    "final_candidate_approval"
+  ],
+  "properties": {
+    "origin": {
+      "const": "HUMAN_MANUAL"
+    },
+    "cohort_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviews": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "blind_id",
+          "packet_sha256",
+          "scores",
+          "ai_smell",
+          "decision",
+          "feedback"
+        ],
+        "properties": {
+          "blind_id": {
+            "type": "string",
+            "pattern": "^H(0[1-9]|10)$"
+          },
+          "packet_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "scores": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "performance",
+              "expression_subtext",
+              "cinematography",
+              "timing",
+              "human_feel",
+              "continuity"
+            ],
+            "properties": {
+              "performance": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 5
+              },
+              "expression_subtext": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 5
+              },
+              "cinematography": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 5
+              },
+              "timing": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 5
+              },
+              "human_feel": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 5
+              },
+              "continuity": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 5
+              }
+            }
+          },
+          "ai_smell": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 5
+          },
+          "decision": {
+            "enum": [
+              "PENDING",
+              "APPROVE",
+              "REJECT"
+            ]
+          },
+          "feedback": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "final_candidate_approval": {
+      "enum": [
+        "PENDING",
+        "APPROVE_RC",
+        "REJECT_RC"
+      ]
+    }
+  }
+}

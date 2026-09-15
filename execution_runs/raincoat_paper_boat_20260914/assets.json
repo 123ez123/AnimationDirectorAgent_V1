@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {"asset_id":"小熊","category":"character","status":"UNKNOWN","path_or_ref":null,"notes":"剧本角色；用户已说明无外部资产，后续登记为模型生成。","user_confirmed_missing":false,"visual_review":null,"image_paths":[],"generation_constraints":[],"critical":true,"image_hashes":{}},
+    {"asset_id":"小兔","category":"character","status":"UNKNOWN","path_or_ref":null,"notes":"剧本角色；用户已说明无外部资产，后续登记为模型生成。","user_confirmed_missing":false,"visual_review":null,"image_paths":[],"generation_constraints":[],"critical":true,"image_hashes":{}},
+    {"asset_id":"楼道窗边","category":"scene","status":"UNKNOWN","path_or_ref":null,"notes":"剧本场景；用户已说明无外部资产，后续登记为模型生成。","user_confirmed_missing":false,"visual_review":null,"image_paths":[],"generation_constraints":[],"critical":true,"image_hashes":{}},
+    {"asset_id":"湿纸船","category":"prop","status":"UNKNOWN","path_or_ref":null,"notes":"关键道具；用户已说明无外部资产，后续登记为模型生成。","user_confirmed_missing":false,"visual_review":null,"image_paths":[],"generation_constraints":[],"critical":true,"image_hashes":{}},
+    {"asset_id":"书包","category":"prop","status":"UNKNOWN","path_or_ref":null,"notes":"小熊试图放入纸船的容器；用户已说明无外部资产，后续登记为模型生成。","user_confirmed_missing":false,"visual_review":null,"image_paths":[],"generation_constraints":[],"critical":true,"image_hashes":{}},
+    {"asset_id":"小兔雨衣","category":"special_state","status":"UNKNOWN","path_or_ref":null,"notes":"小兔后半段用于挡住窗缝风的服装状态；用户已说明无外部资产，后续登记为模型生成。","user_confirmed_missing":false,"visual_review":null,"image_paths":[],"generation_constraints":[],"critical":true,"image_hashes":{}}
+  ]
+}

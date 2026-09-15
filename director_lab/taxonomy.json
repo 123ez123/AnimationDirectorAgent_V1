@@ -1,0 +1,114 @@
+{
+  "speaker_only_motion": {
+    "cause_code": "speech_turn_as_activity_trigger",
+    "modules": [
+      "modules/04_PERFORMANCE_DIRECTING.md",
+      "modules/07_HUMAN_FEEL_RULES.md"
+    ]
+  },
+  "line_action_mapping": {
+    "cause_code": "speech_cue_as_motion_trigger",
+    "modules": [
+      "modules/04_PERFORMANCE_DIRECTING.md"
+    ]
+  },
+  "synchronized_reaction": {
+    "cause_code": "shared_stimulus_without_character_latency",
+    "modules": [
+      "modules/04_PERFORMANCE_DIRECTING.md"
+    ]
+  },
+  "idle_listener": {
+    "cause_code": "listener_goal_not_carried_into_body",
+    "modules": [
+      "modules/04_PERFORMANCE_DIRECTING.md"
+    ]
+  },
+  "emotion_label_only": {
+    "cause_code": "emotion_endpoint_without_transition",
+    "modules": [
+      "modules/04_PERFORMANCE_DIRECTING.md"
+    ]
+  },
+  "missing_subtext": {
+    "cause_code": "literal_dialogue_replaces_relationship",
+    "modules": [
+      "modules/01_SCRIPT_ANALYSIS.md",
+      "modules/04_PERFORMANCE_DIRECTING.md"
+    ]
+  },
+  "unreadable_silhouette": {
+    "cause_code": "pose_occlusion_or_weight_not_staged",
+    "modules": [
+      "modules/04_PERFORMANCE_DIRECTING.md"
+    ]
+  },
+  "timing_unmotivated": {
+    "cause_code": "movement_phases_not_driven_by_intent",
+    "modules": [
+      "modules/04_PERFORMANCE_DIRECTING.md"
+    ]
+  },
+  "average_cuts": {
+    "cause_code": "uniform_duration_replaces_dramatic_pressure",
+    "modules": [
+      "modules/07_HUMAN_FEEL_RULES.md",
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  },
+  "centered_composition": {
+    "cause_code": "safe_framing_replaces_relationship",
+    "modules": [
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  },
+  "eye_level_monotony": {
+    "cause_code": "default_height_replaces_viewpoint",
+    "modules": [
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  },
+  "mechanical_reverse_shots": {
+    "cause_code": "speaker_switch_replaces_attention",
+    "modules": [
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  },
+  "unmotivated_camera": {
+    "cause_code": "technique_selected_before_dramatic_reason",
+    "modules": [
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  },
+  "missing_camera_alignment": {
+    "cause_code": "camera_records_without_character_experience",
+    "modules": [
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  },
+  "omniscient_camera": {
+    "cause_code": "information_precedes_character_access",
+    "modules": [
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  },
+  "no_pause_or_limited_view": {
+    "cause_code": "continuous_display_replaces_lived_attention",
+    "modules": [
+      "modules/07_HUMAN_FEEL_RULES.md"
+    ]
+  },
+  "continuity_error": {
+    "cause_code": "state_or_axis_not_carried_between_actions",
+    "modules": [
+      "modules/06_CONTINUITY_BLOCKING.md"
+    ]
+  },
+  "qc_technique_stacking": {
+    "cause_code": "checklist_compliance_replaces_dramatic_choice",
+    "modules": [
+      "modules/09_QC_CHECKLIST.md",
+      "modules/05_CAMERA_DIRECTING.md"
+    ]
+  }
+}

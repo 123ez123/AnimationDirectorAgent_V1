@@ -1,0 +1,258 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "verdict": {
+      "enum": [
+        "PASS",
+        "FAIL"
+      ]
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "performance": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "expression_subtext": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "cinematography": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "timing": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "human_feel": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "continuity": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "performance",
+        "expression_subtext",
+        "cinematography",
+        "timing",
+        "human_feel",
+        "continuity"
+      ]
+    },
+    "ai_smell": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dimension": {
+            "enum": [
+              "performance",
+              "expression_subtext",
+              "cinematography",
+              "timing",
+              "human_feel",
+              "continuity"
+            ]
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^/"
+            },
+            "minItems": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "dimension",
+          "refs",
+          "reason"
+        ]
+      },
+      "minItems": 6
+    },
+    "failures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "type": {
+            "enum": [
+              "speaker_only_motion",
+              "line_action_mapping",
+              "synchronized_reaction",
+              "idle_listener",
+              "emotion_label_only",
+              "missing_subtext",
+              "unreadable_silhouette",
+              "timing_unmotivated",
+              "average_cuts",
+              "centered_composition",
+              "eye_level_monotony",
+              "mechanical_reverse_shots",
+              "unmotivated_camera",
+              "missing_camera_alignment",
+              "omniscient_camera",
+              "no_pause_or_limited_view",
+              "continuity_error",
+              "qc_technique_stacking"
+            ]
+          },
+          "cause_code": {
+            "enum": [
+              "speech_turn_as_activity_trigger",
+              "speech_cue_as_motion_trigger",
+              "shared_stimulus_without_character_latency",
+              "listener_goal_not_carried_into_body",
+              "emotion_endpoint_without_transition",
+              "literal_dialogue_replaces_relationship",
+              "pose_occlusion_or_weight_not_staged",
+              "movement_phases_not_driven_by_intent",
+              "uniform_duration_replaces_dramatic_pressure",
+              "safe_framing_replaces_relationship",
+              "default_height_replaces_viewpoint",
+              "speaker_switch_replaces_attention",
+              "technique_selected_before_dramatic_reason",
+              "camera_records_without_character_experience",
+              "information_precedes_character_access",
+              "continuous_display_replaces_lived_attention",
+              "state_or_axis_not_carried_between_actions",
+              "checklist_compliance_replaces_dramatic_choice"
+            ]
+          },
+          "modules": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "modules/01_SCRIPT_ANALYSIS.md",
+                "modules/04_PERFORMANCE_DIRECTING.md",
+                "modules/05_CAMERA_DIRECTING.md",
+                "modules/06_CONTINUITY_BLOCKING.md",
+                "modules/07_HUMAN_FEEL_RULES.md",
+                "modules/09_QC_CHECKLIST.md"
+              ]
+            },
+            "minItems": 1
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^/"
+            },
+            "minItems": 1
+          },
+          "cause": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "type",
+          "cause_code",
+          "modules",
+          "refs",
+          "cause"
+        ]
+      },
+      "minItems": 0
+    },
+    "hard_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "story_integrity": {
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "motivated_camera": {
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "no_technique_quotas": {
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        }
+      },
+      "required": [
+        "story_integrity",
+        "motivated_camera",
+        "no_technique_quotas"
+      ]
+    },
+    "hard_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "check": {
+            "enum": [
+              "story_integrity",
+              "motivated_camera",
+              "no_technique_quotas"
+            ]
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^/"
+            },
+            "minItems": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "check",
+          "refs",
+          "reason"
+        ]
+      },
+      "minItems": 3
+    }
+  },
+  "required": [
+    "verdict",
+    "scores",
+    "ai_smell",
+    "evidence",
+    "failures",
+    "hard_checks",
+    "hard_evidence"
+  ]
+}

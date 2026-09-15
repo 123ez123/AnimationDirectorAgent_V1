@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-09-13T06:13:03.009205+00:00",
+  "pilot_dir": "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/pilots/live_77acc68a0250",
+  "version": "v1_0_engineered",
+  "status": "ERROR",
+  "error": "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 22, in <module>\n    elif action=='map':r.map_segments(request['mapping']);r.check_segment_assets()\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 164, in map_segments\n    doc['segments'] = make_segments(mapping, doc['state']['max_duration_sec'], registry, doc['script'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/segment_manager.py\", line 26, in make_segments\n    raise ValueError('段落起止内容必须来自原始剧本，不得凭空增加剧情')\nValueError: 段落起止内容必须来自原始剧本，不得凭空增加剧情\n",
+  "metrics": null,
+  "model_calls": 2,
+  "counts_as_release_round": false,
+  "production_confirmation_used": false,
+  "original_modules_changed": false
+}

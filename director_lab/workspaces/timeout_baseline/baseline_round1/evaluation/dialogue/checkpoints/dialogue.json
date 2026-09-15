@@ -1,0 +1,196 @@
+{
+  "format_version": 2,
+  "binding": {
+    "case_hash": "827d05bc733048cff70cb4a3555bd6b91bdf86631dfd1226a674bfa83843ea90",
+    "snapshot_hash": "a37a4ed9f5d2adde1b2da4ada5ae1134c0470a095a963510cc6f50814f6280de",
+    "judge_policy_hash": "b8901b2890d16cc2d6ed6edfa2a24ec8d7fd001e75c1ef47e32eba6cd0b88345",
+    "executor_identity": "28666fad3c62ace5e4e15ac1df915bb51db2e5ff27b35d479e1ff8c296465bec",
+    "director_instruction_hash": "58e867acd7eacf2eb99cb5a979f356f8a8a3de1f3b8bf208112f253a29bdbf53"
+  },
+  "events": [
+    {
+      "stage": "SCRIPT_ANALYSIS",
+      "key": "SCRIPT_ANALYSIS:create",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:36:13.030190+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.3023727498948574,
+      "finished_at": "2026-09-13T13:36:13.333120+00:00"
+    },
+    {
+      "stage": "SCRIPT_ANALYSIS",
+      "key": "SCRIPT_ANALYSIS:prepare",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:36:13.336652+00:00",
+      "timeout_sec": 180,
+      "status": "COMPLETE",
+      "duration_sec": 155.9496714998968,
+      "finished_at": "2026-09-13T13:38:49.283296+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:project",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:38:49.286300+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.43045599991455674,
+      "finished_at": "2026-09-13T13:38:49.717291+00:00"
+    },
+    {
+      "stage": "SEGMENTATION",
+      "key": "SEGMENTATION:map:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:38:49.718832+00:00",
+      "timeout_sec": 240,
+      "status": "COMPLETE",
+      "duration_sec": 119.97899187495932,
+      "finished_at": "2026-09-13T13:40:49.695473+00:00"
+    },
+    {
+      "stage": "SEGMENTATION",
+      "key": "SEGMENTATION:validate:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:40:49.697743+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.36350591690279543,
+      "finished_at": "2026-09-13T13:40:50.061840+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:S01",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:40:50.062446+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.29378787497989833,
+      "finished_at": "2026-09-13T13:40:50.356591+00:00"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:S01:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:40:50.368405+00:00",
+      "timeout_sec": 720,
+      "status": "COMPLETE",
+      "duration_sec": 259.5490888750646,
+      "finished_at": "2026-09-13T13:45:09.912185+00:00"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:submit:S01:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:45:09.912820+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.4036865411326289,
+      "finished_at": "2026-09-13T13:45:10.317159+00:00"
+    },
+    {
+      "stage": "QC",
+      "key": "QC:S01:1",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:45:10.318232+00:00",
+      "timeout_sec": 60,
+      "status": "COMPLETE",
+      "duration_sec": 0.44393504108302295,
+      "finished_at": "2026-09-13T13:45:10.762551+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:advance:S01",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:45:10.763705+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.5663147091399878,
+      "finished_at": "2026-09-13T13:45:11.330413+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:S02",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:45:11.331141+00:00",
+      "timeout_sec": 30,
+      "status": "COMPLETE",
+      "duration_sec": 0.43644391605630517,
+      "finished_at": "2026-09-13T13:45:11.768019+00:00"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:S02:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T13:45:11.783365+00:00",
+      "timeout_sec": 720,
+      "status": "CANCELLED_BY_USER",
+      "duration_sec": null,
+      "finished_at": "2026-09-13T13:45:45.234707+00:00",
+      "stop_reason": "用户要求停止完整基线"
+    }
+  ],
+  "outputs": {
+    "SCRIPT_ANALYSIS:prepare": {
+      "file": "stage_outputs/dialogue/SCRIPT_ANALYSIS_prepare.json",
+      "sha256": "b92714cc28aeb5e9293ff3a05195c4515e966836ee9f866792cf8fbd38446142"
+    },
+    "SEGMENTATION:map:0": {
+      "file": "stage_outputs/dialogue/SEGMENTATION_map_0.json",
+      "sha256": "f9e8179fa9939e64913698f112500925c8548454202d92fe3efbae54a2665bdb"
+    },
+    "DIRECTOR_PLAN:S01:0": {
+      "file": "stage_outputs/dialogue/DIRECTOR_PLAN_S01_0.json",
+      "sha256": "20f3bd7562576aa1cc1a0d93fd0e5107c27bae79da745289d166101f29ba93a8"
+    }
+  },
+  "attempts": {
+    "SCRIPT_ANALYSIS:create": 1,
+    "SCRIPT_ANALYSIS:prepare": 1,
+    "ASSET_GATE:project": 1,
+    "SEGMENTATION:map:0": 1,
+    "SEGMENTATION:validate:0": 1,
+    "ASSET_GATE:S01": 1,
+    "DIRECTOR_PLAN:S01:0": 1,
+    "DIRECTOR_PLAN:submit:S01:0": 1,
+    "QC:S01:1": 1,
+    "ASSET_GATE:advance:S01": 1,
+    "ASSET_GATE:S02": 1,
+    "DIRECTOR_PLAN:S02:0": 1
+  },
+  "infra_failures": {},
+  "last_failures": {},
+  "quality_revisions": {},
+  "execution_policy": {
+    "schema_version": 1,
+    "stage_timeouts_sec": {
+      "SCRIPT_ANALYSIS": 180,
+      "ASSET_GATE": 30,
+      "SEGMENTATION": 240,
+      "DIRECTOR_PLAN": 720,
+      "QC": 60,
+      "PERFORMANCE_JUDGE": 360,
+      "CINEMATOGRAPHY_JUDGE": 360,
+      "HUMAN_FEEL_JUDGE": 360,
+      "AGGREGATION": 30,
+      "SCREENWRITING": 180
+    },
+    "infra_retries_max": 2,
+    "baseline_case_workers": 3,
+    "skill_engineer_enabled": false,
+    "note": "仅执行层预算。首次调用加最多2次基础设施重试；跨resume累计，不得重置。导演/Judge规范和艺术阈值不改。"
+  },
+  "own_errors": {}
+}

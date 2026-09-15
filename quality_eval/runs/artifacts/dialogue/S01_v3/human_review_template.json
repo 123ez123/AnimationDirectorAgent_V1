@@ -1,0 +1,138 @@
+{
+  "review_id": "review_5fa2441739974f97a1e0fc5bc48cfa25",
+  "case_id": "dialogue",
+  "project_id": "eval_dialogue",
+  "segment_id": "S01",
+  "plan_revision": 3,
+  "plan_hash": "fe1fd4f90980aba024dc5eb9a5860712b9797f013943f052b9325c4e202bb014",
+  "stage": "DIRECTOR_PLAN",
+  "reviewer": null,
+  "reviewer_kind": "UNASSIGNED",
+  "artifact_path": null,
+  "artifact_sha256": null,
+  "checks": [
+    {
+      "criterion_id": "Q01",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q02",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q03",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q04",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q05",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q06",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q07",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q08",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q09",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q10",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q11",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q12",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q13",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q14",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    },
+    {
+      "criterion_id": "Q15",
+      "status": "UNREVIEWED",
+      "score": null,
+      "evidence": "",
+      "evidence_refs": [],
+      "revision_request": ""
+    }
+  ],
+  "verdict": "PENDING",
+  "created_at": "2026-09-13T05:18:39.519892+00:00",
+  "notes": "书面方案评测与成片评测分开；未审阅不能默认通过。"
+}

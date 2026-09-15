@@ -1,0 +1,127 @@
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/baseline.py", line 123, in <module>
+    report=self._report(results,time.monotonic()-started)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/baseline.py", line 88, in run
+    event.update(status='ERROR',error_kind=kind,duration_sec=time.monotonic()-t0)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/datasets.py", line 92, in generate_cases
+    result=executor.call('test_screenwriter',payload,role_instruction('test_screenwriter'),role_schema('test_screenwriter'))
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/baseline.py", line 75, in call
+    def call(self,*args,**kwargs):
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workflow.py", line 44, in call
+    return self.executor.call_stage(*args,stage='SCREENWRITING',timeout_sec=read(ROOT/'execution_config.json')['stage_timeouts_sec']['SCREENWRITING'])
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/executor.py", line 374, in call_stage
+    return actor.call(role,payload,instruction,schema)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/executor.py", line 380, in call
+    result = self._call(role, payload, instruction, schema, audit)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/executor.py", line 453, in _call
+    stdout = self._run(argv, root, env, request, result_path,log_dir=audit[0]) if audit is not None and getattr(self,'retain_logs',False) else self._run(argv, root, env, request, result_path)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/executor.py", line 259, in _run
+    for key, _ in selector.select(min(remaining, 0.05)):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/selectors.py", line 562, in select
+    kev_list = self._selector.control(None, max_ev, timeout)
+KeyboardInterrupt
+BASELINE_RESULT 0 /15 COMPLETE False INFRA_FAIL 1
+{"case_id": "dialogue", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.3013700828887522}
+{"case_id": "dialogue", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.3023727498948574}
+{"case_id": "danger", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.30138520803302526}
+{"case_id": "danger", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 105.50535991694778}
+{"case_id": "danger", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.39282725006341934}
+{"case_id": "danger", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 114.80287308292463}
+{"case_id": "comedy", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.39714520890265703}
+{"case_id": "comedy", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 155.9496714998968}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.43045599991455674}
+{"case_id": "dialogue", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 96.34070824994706}
+{"case_id": "danger", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.3350132501218468}
+{"case_id": "danger", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.2741343341767788}
+{"case_id": "danger", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 99.89544345904142}
+{"case_id": "comedy", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.43411662499420345}
+{"case_id": "comedy", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.27308533317409456}
+{"case_id": "comedy", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 119.97899187495932}
+{"case_id": "dialogue", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.36350591690279543}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.29378787497989833}
+{"case_id": "dialogue", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 212.9307377501391}
+{"case_id": "comedy", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.36841987492516637}
+{"case_id": "comedy", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.42546370904892683}
+{"case_id": "comedy", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.5228627079632133}
+{"case_id": "comedy", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "comedy", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4298120830208063}
+{"case_id": "comedy", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 273.42232854198664}
+{"case_id": "danger", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.37522291694767773}
+{"case_id": "danger", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.4314595831092447}
+{"case_id": "danger", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.5319995828904212}
+{"case_id": "danger", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "danger", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4359329170547426}
+{"case_id": "danger", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+Traceback (most recent call last):
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/baseline.py", line 133, in run
+    for future in as_completed(futures):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/concurrent/futures/_base.py", line 245, in as_completed
+    waiter.event.wait(wait_timeout)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/threading.py", line 607, in wait
+    signaled = self._cond.wait(timeout)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/baseline.py", line 151, in <module>
+    result=BaselineRound(lab).run(manual_continue_reason=manual)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/baseline.py", line 131, in run
+    with ThreadPoolExecutor(max_workers=self.execution['baseline_case_workers']) as pool:
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/concurrent/futures/_base.py", line 649, in __exit__
+    self.shutdown(wait=True)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/concurrent/futures/thread.py", line 235, in shutdown
+    t.join()
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/threading.py", line 1096, in join
+    self._wait_for_tstate_lock()
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/threading.py", line 1116, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+KeyboardInterrupt
+{"case_id": "dialogue", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 259.5490888750646}
+{"case_id": "dialogue", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.4036865411326289}
+{"case_id": "dialogue", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.44393504108302295}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.5663147091399878}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "dialogue", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.43644391605630517}
+{"case_id": "dialogue", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}

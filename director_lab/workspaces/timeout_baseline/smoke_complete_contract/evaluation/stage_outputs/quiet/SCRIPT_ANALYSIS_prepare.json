@@ -1,0 +1,158 @@
+{
+  "understanding": {
+    "summary": "阿遥用第三只杯子维持对缺席者的等待，林叔察觉后收回落座的试探，以站着陪伴回应她尚未准备说出口的心事。",
+    "story_goal_and_conflict": [
+      "叙事目标是让观众从杯子、空椅子和未完成的落座中读懂：两人知道有人缺席，却暂时不愿或不能说破。",
+      "核心冲突是阿遥维持等待的需要，与林叔试探她是否愿意回应、随后尊重她沉默的选择之间的张力；冲突最终转为共同承受，没有解决缺席本身。",
+      "缺席者身份、缺席原因及是否会归来均未交代，不能断言死亡、离别或具体亲属关系。"
+    ],
+    "relationships_and_subtext": [
+      "阿遥显性表现克制、低头，当前目标可理解为保留第三个人的位置。摸杯沿后不收手、转杯却保持杯柄朝向空椅子，使日常整理带出不愿结束等待的潜台词。",
+      "林叔显性表现温和、谨慎。他看见第三只杯子却不指出，以‘水还热吗？’提供一个阿遥可以安全回答的话题；问水也可能是在试探她此刻的状态。",
+      "阿遥的‘还热’字面回应水温，结合手仍停在第三只杯子上，可读作等待仍有理由；这种潜台词应保持含蓄，不替角色宣布。",
+      "林叔拉椅至半途等待她抬眼，把是否继续靠近的决定留给她；阿遥没有抬眼，他便推回椅子，以行动接受她的边界。",
+      "称呼暗示林叔可能处于长辈位置，但具体亲属关系未知。情绪节奏由阿遥的未回应决定，林叔主动降低干预，关系落在有分寸的关照上。"
+    ],
+    "emotion_curve": [
+      "日常安静中出现第三只杯子，空位带来轻微但明确的异样。",
+      "林叔不点破而问水温，阿遥触杯停留，隐藏的牵挂逐渐可感。",
+      "半拉开的椅子形成关系试探，等待抬眼使张力短暂集中。",
+      "阿遥不抬眼，只转动杯子，交流的可能停住，等待的意愿被保留。",
+      "林叔推回椅子、站着陪她，紧张转为安静的体谅；灯影经过而无人追看，情绪停在未被解决的共同等待。"
+    ],
+    "beats": [
+      "摆出三只杯子，第三只对应空椅子：揭示有人被留了位置。",
+      "林叔看见却问水热不热：以日常话题避开直接揭穿。",
+      "阿遥摸第三只杯沿，手停住，再回答‘还热’：语言简短，触碰承担更重的情绪。",
+      "林叔拉开靠门椅子到一半，等她抬眼：一个未完成动作构成邀请与停顿。",
+      "阿遥不抬眼，转杯小半圈，杯柄仍朝空椅子：没有接受邀请，仍维护空位。",
+      "林叔轻推椅子回去，站着陪等：从尝试介入转为接受沉默，是关系上的微小转折。",
+      "窗外车灯越过桌面，两人都不看：外界继续流动，室内等待没有结束；不构成归来揭示。",
+      "全段无明确喜剧点或外部危险升级，戏剧力量来自揭示、试探、停顿及克制的回应。"
+    ],
+    "camera_opportunities": [
+      "客观观察适合保留两人与空椅子之间的关系，让第三只杯子的异常由观众自行发现；此处仅标记观察立场，不指定机位。",
+      "触杯后的停留与半拉椅子的等待，是可能贴近角色感受的机会；主观化应服务迟疑与关照，不补出缺席者形象或回忆。",
+      "阿遥未回应时存在延迟切换、容纳沉默的机会，让林叔的等待有实际重量，不急于用表情替观众解释。",
+      "车灯经过适合维持有限信息，让光影作为外界经过的痕迹；无需转向窗外确认车辆，也不制造有人归来的假揭示。"
+    ],
+    "continuity_risks": [
+      "已知空间事实：阿遥坐桌右，林叔站左侧靠门处，桌子正中有空椅子。左右的参照方向、桌子朝向和门窗具体位置尚不完整，后续需依据场景或空间资料澄清。",
+      "靠门被拉动的椅子与第三只杯子对应的正中空椅子不可擅自合并；具体椅子数量和相对位置应在空间确认时核对。",
+      "三只杯子的数量和第三只杯子对应空椅子的关系须保持，不能在后续画面中换位、增减或变成有人使用过的状态。",
+      "‘转了小半圈’与‘杯柄仍朝空椅子’存在动作几何上的待确认点：需明确转动方式与起止朝向，不可自行取消任一剧本条件。",
+      "阿遥触杯后手未立刻收回，后续转杯须延续手与杯的接触逻辑；她没有抬眼，不能补出与林叔对视。",
+      "林叔椅子只拉到一半便停下，随后轻推回去，全程未坐下；结尾维持站着陪伴。",
+      "时间持续为傍晚厨房，车灯越过桌面的方向取决于窗与道路关系；两人均不看窗外，不添加时间跳跃或场景转换。",
+      "声音仅围绕原有台词、必要环境声及触杯、椅子移动、车辆经过的动作声考虑，禁止BGM；不借音乐替沉默规定情绪。"
+    ]
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_ayao",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供阿遥已有设定图或多角度图，确认年龄感、体型、发型、服装与手部表现条件；没有可直接说明‘没有’。目前未收到或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "character_linshu",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供林叔已有设定图或多角度图，确认年龄感、身高差、体型与服装轮廓；没有可直接说明‘没有’。不由称呼推定具体亲属身份。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "scene_kitchen",
+        "category": "scene",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供厨房总览、方向图或场景母图，重点确认门窗、桌椅、通道、傍晚光线与窗外道路关系；没有可直接说明‘没有’。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_three_cups",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供三只杯子的已有资产，尤其第三只杯子的杯柄、杯沿、尺度与识别特征；没有可直接说明‘没有’。需另确认转动小半圈后杯柄仍朝空椅子的具体动作含义。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_table_chairs",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供桌椅已有资产，可包含在场景图中，无需重复提供；需核对正中空椅子和靠门椅子的关系，以及拉椅空间。没有可直接说明‘没有’。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "blocking_kitchen",
+        "category": "blocking",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "若有站位图、机位图或Blender Clay Render，请提供；没有可直接说明‘没有’。现阶段未声明必有此类资产，图件缺失本身不阻塞，但人物、椅子与门窗的空间歧义仍需确认。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有风格参考、Style Bible或风格LoRA说明；没有可直接说明‘没有’。默认强表演原则需服从本场克制的情绪，不代表已确认具体美术外观。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "vehicle_passing_car",
+        "category": "vehicle",
+        "status": "OPTIONAL",
+        "path_or_ref": null,
+        "notes": "经过车辆仅通过窗外经过及桌面灯影发挥剧情作用。若有现成资产可提供；本阶段不要求车辆外观图，不因缺失阻塞。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      }
+    ]
+  }
+}

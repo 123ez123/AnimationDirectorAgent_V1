@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py", line 38, in <module>
+    doc=store.load(project);seg=doc['segments'][doc['state']['current_segment']-1];r.approve('确认',seg['plan_revision'])
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py", line 246, in approve
+    raise ValueError('方案还有待用户决定的问题，须先修改方案并重新 QC')
+ValueError: 方案还有待用户决定的问题，须先修改方案并重新 QC

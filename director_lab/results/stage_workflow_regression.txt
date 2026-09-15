@@ -1,0 +1,425 @@
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2476634168997407}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0014562078285962343}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3031587500590831}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0007977080531418324}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.29616691707633436}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.25151275005191565}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.002168125007301569}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3012629998847842}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3667952499818057}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.40831129206344485}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.0032675419934093952}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.0028810419607907534}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.0016545408871024847}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_dc6ff2af1ec9", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.29566341708414257}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.24891641596332192}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0012737091165035963}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.30279970820993185}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0010804589837789536}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.2995697499718517}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24226174992509186}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0021797078661620617}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3086090001743287}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.36546933301724494}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.41450679185800254}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3688144579064101}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0019681667909026146}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.33001995785161853}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.38976454199291766}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4713174169883132}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "HUMAN_FEEL_JUDGE", "status": "ERROR", "error_kind": "INFRA_TIMEOUT", "duration_sec": 0.0006540839094668627}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.004270208068192005}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.003074083011597395}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 2, "retry_index": 1, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "HUMAN_FEEL_JUDGE", "status": "ERROR", "error_kind": "INFRA_TIMEOUT", "duration_sec": 2.3748725652694702e-06}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 3, "retry_index": 2, "status": "STARTED"}
+{"case_id": "mechanism_c0bcd588eadd", "stage": "HUMAN_FEEL_JUDGE", "status": "ERROR", "error_kind": "INFRA_TIMEOUT", "duration_sec": 2.2081658244132996e-06}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2502486249431968}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0012845001183450222}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3057052500080317}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0008900000248104334}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.29607004090212286}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24720808397978544}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.001964832888916135}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3066414159256965}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.36789745884016156}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4145778331439942}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3669878749642521}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0019678750541061163}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3328973751049489}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.39229991706088185}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.47203649999573827}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.004612290998920798}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.0029619999695569277}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.00591466692276299}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0e60ff2826f4", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.303096666932106}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.25219787494279444}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0012604999355971813}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.306133332895115}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0010758750140666962}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.2987854580860585}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.2451910418458283}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 2, "retry_index": 1, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0019699998665601015}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.31048200000077486}
+{"case_id": "mechanism_2a14841d06c3", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.36849833303131163}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4163345410488546}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.36955774994567037}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0019683330319821835}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3348261248320341}
+{"case_id": "mechanism_2a14841d06c3", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3987639578990638}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.47419845894910395}
+{"case_id": "mechanism_2a14841d06c3", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.004693874856457114}
+{"case_id": "mechanism_2a14841d06c3", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.0031065831426531076}
+{"case_id": "mechanism_2a14841d06c3", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.0060715831350535154}
+{"case_id": "mechanism_2a14841d06c3", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_2a14841d06c3", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.3029077500104904}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2504336670972407}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0013572911266237497}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.30435312516056}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0013802500907331705}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.2978363330475986}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24711224995553493}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "INFRA_TIMEOUT", "duration_sec": 1.1124880984425545e-05}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 2, "retry_index": 1, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0019632079638540745}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3092104170937091}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3689160421490669}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.444633207982406}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.40001999982632697}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.002182125113904476}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3540809159167111}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.4074023747816682}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.48877479089424014}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.004848540993407369}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.003047666046768427}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.006101208971813321}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_0d7e6dbf5759", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.3057030411437154}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2512078748550266}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0012587499804794788}
+{"case_id": "mechanism_58750f9aaea6", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.30810912512242794}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0010436668526381254}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.2977422080002725}
+{"case_id": "mechanism_58750f9aaea6", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24752525007352233}
+{"case_id": "mechanism_58750f9aaea6", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "INFRA_TIMEOUT", "duration_sec": 1.2249918654561043e-05}
+{"case_id": "mechanism_58750f9aaea6", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 2, "retry_index": 1, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "INFRA_TIMEOUT", "duration_sec": 2.5830231606960297e-06}
+{"case_id": "mechanism_58750f9aaea6", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 3, "retry_index": 2, "status": "STARTED"}
+{"case_id": "mechanism_58750f9aaea6", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "INFRA_TIMEOUT", "duration_sec": 2.4579931050539017e-06}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2536546669434756}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0013322911690920591}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3086201250553131}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_ad1528cfc8e1", "stage": "SEGMENTATION", "status": "ERROR", "error_kind": "HARNESS_ERROR", "duration_sec": 2.1791085600852966e-05}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.25293666683137417}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0013187078293412924}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.30844766716472805}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.000995334004983306}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.29794037505052984}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24676958401687443}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.002016542013734579}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.30967974988743663}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3712023750413209}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.416931499959901}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.36999758379533887}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0021832920610904694}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3359193750657141}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3970947079360485}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4791836249642074}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.004776832880452275}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.0031374169047921896}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.006180125055834651}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3f052dfaaa2a", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.3053693331312388}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2530064999591559}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.001336042070761323}
+{"case_id": "mechanism_c025d801c2f8", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.30601579206995666}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0009214999154210091}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.2987532499246299}
+{"case_id": "mechanism_c025d801c2f8", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.2468820831272751}
+{"case_id": "mechanism_c025d801c2f8", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "MODEL_ERROR", "duration_sec": 0.003983624977990985}
+{"case_id": "mechanism_c025d801c2f8", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 2, "retry_index": 1, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "MODEL_ERROR", "duration_sec": 0.0034481659531593323}
+{"case_id": "mechanism_c025d801c2f8", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 3, "retry_index": 2, "status": "STARTED"}
+{"case_id": "mechanism_c025d801c2f8", "stage": "DIRECTOR_PLAN", "status": "ERROR", "error_kind": "MODEL_ERROR", "duration_sec": 0.0034089998807758093}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.25392862502485514}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0012597080785781145}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3069546658080071}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0009304170962423086}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.2991070840507746}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24729966698214412}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0020383340306580067}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3109851249027997}
+{"case_id": "mechanism_d0f03a61b609", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3743809580337256}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4159380001947284}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3706950831692666}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.002111624926328659}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3350237081758678}
+{"case_id": "mechanism_d0f03a61b609", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3978409171104431}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.47808654117397964}
+{"case_id": "mechanism_d0f03a61b609", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.004810333950445056}
+{"case_id": "mechanism_d0f03a61b609", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.0030410001054406166}
+{"case_id": "mechanism_d0f03a61b609", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.00592983397655189}
+{"case_id": "mechanism_d0f03a61b609", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_d0f03a61b609", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.305062250001356}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.25265745795331895}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.001357290893793106}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.30874658306129277}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0009762500412762165}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.2972976251039654}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24779458297416568}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0021305829286575317}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3115455419756472}
+{"case_id": "mechanism_3a09f0815c65", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3713275829795748}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.41837845789268613}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3705885000526905}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.002007792005315423}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.33480341685935855}
+{"case_id": "mechanism_3a09f0815c65", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.39757466688752174}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.47951779211871326}
+{"case_id": "mechanism_3a09f0815c65", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.004007250070571899}
+{"case_id": "mechanism_3a09f0815c65", "stage": "HUMAN_FEEL_JUDGE", "status": "ERROR", "error_kind": "MODEL_ERROR", "duration_sec": 0.0015148329548537731}
+{"case_id": "mechanism_3a09f0815c65", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.004613458178937435}
+{"case_id": "mechanism_3a09f0815c65", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 2, "retry_index": 1, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "HUMAN_FEEL_JUDGE", "status": "ERROR", "error_kind": "MODEL_ERROR", "duration_sec": 0.000725707970559597}
+{"case_id": "mechanism_3a09f0815c65", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 3, "retry_index": 2, "status": "STARTED"}
+{"case_id": "mechanism_3a09f0815c65", "stage": "HUMAN_FEEL_JUDGE", "status": "ERROR", "error_kind": "MODEL_ERROR", "duration_sec": 0.000659791985526681}
+{"case_id": "mechanism_aa7f79413292", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.25218866718932986}
+{"case_id": "mechanism_aa7f79413292", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0012595411390066147}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3079659161157906}
+{"case_id": "mechanism_aa7f79413292", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.001017542090266943}
+{"case_id": "mechanism_aa7f79413292", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.3009611249435693}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24857229203917086}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.001996707869693637}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3094948751386255}
+{"case_id": "mechanism_aa7f79413292", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.37247950001619756}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4177655419334769}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.37087199999950826}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0020272498950362206}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3348304161336273}
+{"case_id": "mechanism_aa7f79413292", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3958887499757111}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4771830828394741}
+{"case_id": "mechanism_aa7f79413292", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.004677958087995648}
+{"case_id": "mechanism_aa7f79413292", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.002515832893550396}
+{"case_id": "mechanism_aa7f79413292", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.005918166832998395}
+{"case_id": "mechanism_aa7f79413292", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_aa7f79413292", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.30489324987865984}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:create", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.2516439580358565}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SCRIPT_ANALYSIS", "key": "SCRIPT_ANALYSIS:prepare", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SCRIPT_ANALYSIS", "status": "COMPLETE", "duration_sec": 0.0013154998887330294}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "key": "ASSET_GATE:project", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.306706584058702}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SEGMENTATION", "key": "SEGMENTATION:map:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.0009287500288337469}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SEGMENTATION", "key": "SEGMENTATION:validate:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "SEGMENTATION", "status": "COMPLETE", "duration_sec": 0.3014503330923617}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "key": "ASSET_GATE:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.24736516596749425}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.0020181250292807817}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S01:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.311675125034526}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "QC", "key": "QC:S01:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.37206316692754626}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S01", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.41745899990200996}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "key": "ASSET_GATE:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.3726126670371741}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.002043041866272688}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "key": "DIRECTOR_PLAN:submit:S02:0", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "DIRECTOR_PLAN", "status": "COMPLETE", "duration_sec": 0.3343954589217901}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "QC", "key": "QC:S02:1", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "QC", "status": "COMPLETE", "duration_sec": 0.3970007919706404}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "key": "ASSET_GATE:advance:S02", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "ASSET_GATE", "status": "COMPLETE", "duration_sec": 0.4760718340985477}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "PERFORMANCE_JUDGE", "key": "PERFORMANCE_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "HUMAN_FEEL_JUDGE", "key": "HUMAN_FEEL_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "CINEMATOGRAPHY_JUDGE", "key": "CINEMATOGRAPHY_JUDGE:review", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "PERFORMANCE_JUDGE", "status": "COMPLETE", "duration_sec": 0.004723208025097847}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "CINEMATOGRAPHY_JUDGE", "status": "COMPLETE", "duration_sec": 0.003105791052803397}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "HUMAN_FEEL_JUDGE", "status": "COMPLETE", "duration_sec": 0.006086291978135705}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "AGGREGATION", "key": "AGGREGATION:complete", "attempt": 1, "retry_index": 0, "status": "STARTED"}
+{"case_id": "mechanism_c54eef6cfec3", "stage": "AGGREGATION", "status": "COMPLETE", "duration_sec": 0.30479995789937675}
+----------------------------------------------------------------------
+Ran 36 tests in 58.255s
+
+OK

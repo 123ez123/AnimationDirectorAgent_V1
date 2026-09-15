@@ -1,0 +1,12 @@
+{
+  "path": "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/pilots/live_c54a2c7b84c6",
+  "status": "INCOMPLETE",
+  "actual_panel_case_count": 0,
+  "actual_new_script_count": 2,
+  "calls": 3,
+  "counts_as_release_round": false,
+  "rules_modified": false,
+  "human_reviews": 0,
+  "release_stage": "EXPERIMENT",
+  "error": "隔离角色进程失败（exit=1, category=schema_rejected）；没有评分"
+}

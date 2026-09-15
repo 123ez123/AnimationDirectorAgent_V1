@@ -1,0 +1,126 @@
+{
+  "understanding": {
+    "summary": "小狐狸推空车穿过码头仓库时突遇摆来的巨大吊钩，在退路被自己横过的推车局部挡住后，低身钻过车把脱险；戏剧重点是危险识别的短暂延迟与受限空间中的临场应变。",
+    "story_goal_and_conflict": [
+      "初始目标是推着空推车穿过货架；危险出现后，目标转为避开吊钩的摆动路径。",
+      "核心冲突是小狐狸的身体与逃生空间受到巨大摆动物和推车位置的共同限制；推车既参与避险，也挡住退路的一角。",
+      "结尾只确认吊钩擦着推车边停住、小狐狸钻出，不扩写吊钩失控原因、幕后操作者或后续事件。"
+    ],
+    "relationships_and_subtext": [
+      "场内仅明确出现小狐狸，没有可据以建立的人际关系或对话权力关系；压迫关系来自小体量角色与巨大吊钩。",
+      "脚步只停半步体现察觉异常与原有行进惯性之间的短暂拉扯，可理解为身体尚未完全跟上警觉，不能直接判定他胆大或冒失。",
+      "横车后低身钻出的动作表现临场应变；是否预先算准整条逃生路线并未明确，不宜把角色演成从容执行完整计划。"
+    ],
+    "emotion_curve": [
+      "日常行进：推空车穿行，尚无明确恐惧。",
+      "异常侵入：吊钩影子掠过地面，金属链绷紧声进入感知，警觉打断脚步但只停半步。",
+      "危险具象化：抬头发现吊钩从货架间摆来，警觉转为迫近的生存压力。",
+      "空间收紧：横车占住退路一角，避险必须转向车把下的低位通路。",
+      "险险脱离：钻出后吊钩擦车边停住，迫近危险暂止；剧本未写放松或庆祝反应。"
+    ],
+    "beats": [
+      "小狐狸推空推车穿过货架，建立日常动作与通道关系。",
+      "巨大吊钩的影子突然掠过地面；小狐狸先听见链条绷紧声，脚步只停半步，形成识别危险的短暂停顿。",
+      "小狐狸抬头，发现吊钩正从货架间摆来，威胁由间接线索转为眼前实体。",
+      "他横过推车，挡住自己退路的一角，使推车位置成为逃生动作的关键条件。",
+      "他低身从车把下钻出去，吊钩擦着推车边停住，完成同一条避险动作链。"
+    ],
+    "camera_opportunities": [
+      "日常行进与横车、钻出之间需要客观空间信息，帮助观众理解退路为何受限、低位通路为何可用；此处仅标记叙事需求，不确定机位。",
+      "影子与链条声提供有限感知、延迟揭示吊钩实体的机会，可使观众接近小狐狸尚未确认危险的体验；不能据此认定他先看见影子。",
+      "抬头确认吊钩时存在主观化与体量压迫的机会，是否采用取决于资产尺度及空间事实。",
+      "脚步只停半步和吊钩擦车停住分别提供短暂迟疑与紧张留白的机会，不强加喜剧反应、炫技运动或额外切换。"
+    ],
+    "continuity_risks": [
+      "货架通道、原行进方向、吊钩来向与摆动平面尚未明确，后续须建立稳定关系，不能任意改变左右方向。",
+      "影子掠过地面在剧本文字中先出现，但角色明确先听见链条声再抬头；观众可见信息与角色已知信息必须区分。",
+      "推车从顺行到横置必须保持可实现的位置变化，且只挡住退路的一角，不能变成完全封死通道。",
+      "车把高度、下方净空、小狐狸体型及尾巴轮廓决定钻出是否成立，不能靠身体或车体穿模完成。",
+      "吊钩尺度、链条连接、摆动高度及其与货架、推车的距离必须一致；擦车边停住不能擅自改为猛烈撞车或钩住推车，停止原因尚不明确。",
+      "推车始终为空；剧本未明确受伤、服装变化或车体损坏，不擅自添加这些状态。",
+      "链条绷紧声是识别危险的关键触发，须保持其与抬头、脚步停顿的顺序；声音仅考虑必要环境声和动作音效，禁止BGM。"
+    ]
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_fox",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有小狐狸设定图或多角度图；若没有请明确说明。需确认体型、身高、服装、尾巴轮廓及低身钻行的身体条件；目前未提供或审阅图片。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "scene_dock_warehouse",
+        "category": "scene",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有仓库总览、方向图或场景母图；若没有请明确说明。需了解货架、通道、光线方向及吊钩活动空间。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_empty_cart",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有空推车资产及尺度信息；若没有请明确说明。车把形状、下方净空、轮子与车体边缘直接影响横车、钻行及擦边动作。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_hook_chain",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供已有巨大吊钩及链条资产；若没有请明确说明。需确认相对角色与推车的尺度、连接结构及可摆动范围，不据此增设操作者。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "blocking_warehouse_escape",
+        "category": "blocking",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请确认是否有机位图、Blocking或Blender Clay Render，已有则提供，没有可直接说明。重点是角色行进线、推车横置位置、退路一角与吊钩路径；用户尚未声明会提供，此项不单独构成硬性阻塞。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请确认是否有风格参考、Style Bible或风格LoRA说明，已有则提供，没有可直接说明。默认的商业动画表演取向不等同于已经确认具体美术外观。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      }
+    ]
+  }
+}

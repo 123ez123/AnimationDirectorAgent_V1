@@ -1,0 +1,23 @@
+{
+  "summary": "码头异响让小林从平静转为警惕。",
+  "story_goal_and_conflict": [
+    "小林想确认声源，却不敢靠近。"
+  ],
+  "relationships_and_subtext": [
+    "小林表面镇定，身体暴露戒备。"
+  ],
+  "emotion_curve": [
+    "平静 → 注意 → 警惕"
+  ],
+  "beats": [
+    "听见异响",
+    "观察木箱",
+    "后退稳住"
+  ],
+  "camera_opportunities": [
+    "先留在小林反应上再发现声源"
+  ],
+  "continuity_risks": [
+    "护栏、木箱位置及小林站位须连续"
+  ]
+}

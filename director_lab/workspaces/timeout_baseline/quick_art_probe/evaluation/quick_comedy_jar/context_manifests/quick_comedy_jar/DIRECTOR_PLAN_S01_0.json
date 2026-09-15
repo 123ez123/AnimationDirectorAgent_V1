@@ -1,0 +1,78 @@
+{
+  "stage": "DIRECTOR_PLAN",
+  "key": "DIRECTOR_PLAN:S01:0",
+  "files": {
+    "AGENT.md": {
+      "bytes": 8667,
+      "sha256": "390c7326bfa869e1991d7921a26fb4fc323457cb5cd3ec3f18ec9901c29158ad"
+    },
+    "modules/02_ASSET_GATE.md": {
+      "bytes": 2141,
+      "sha256": "c1a900407c5b438606c62a7e3ae90522dd36d87f97de3c9c3906eaaaf47063e0"
+    },
+    "modules/04_PERFORMANCE_DIRECTING.md": {
+      "bytes": 1917,
+      "sha256": "aff284bcf8ca8fc9426005a709cccd34d73bb5931cd46ddb89ccc42a23cc465d"
+    },
+    "modules/05_CAMERA_DIRECTING.md": {
+      "bytes": 1820,
+      "sha256": "d97be8292e477cee02870a725d015c1a7829caa69c149c74e47c1e4c86a65957"
+    },
+    "modules/06_CONTINUITY_BLOCKING.md": {
+      "bytes": 1221,
+      "sha256": "58bce98fa09e31b9cf03b365ef0c47802ff50b01d23b7d7142b604c9c0bd0bb0"
+    },
+    "modules/07_HUMAN_FEEL_RULES.md": {
+      "bytes": 1842,
+      "sha256": "178fb4004c586130d8ee9805d8e3053b64002f262844ef3b66705ee990cf910d"
+    },
+    "modules/09_QC_CHECKLIST.md": {
+      "bytes": 1898,
+      "sha256": "2bb6bbe774e4802251134b4f8ddac9a388aa2ee8dda8d446a9272e50bde901a6"
+    },
+    "modules/10_INTERACTION_PROTOCOL.md": {
+      "bytes": 1117,
+      "sha256": "e89473e76fe398a8a17c3b2513d0fa0ec9ddf879e5273bbad246b37a11e60c87"
+    },
+    "modules/11_VISUAL_REFERENCE_STRATEGY.md": {
+      "bytes": 1172,
+      "sha256": "5f00fcdb435390df42e0637a72510573e06571263adde1272ead52b4286529c3"
+    },
+    "config/defaults.json": {
+      "bytes": 659,
+      "sha256": "0d8771311e837a825c12dafb27e575e11ff3acd8dfe417308158daa16f4dae36"
+    },
+    "config/qc_rules.json": {
+      "bytes": 6528,
+      "sha256": "aaa53ef759561338dfe0cefba7ffc7ff75eca59f2be1c156e3e3100ff4f59723"
+    },
+    "prompts/director_plan_template.md": {
+      "bytes": 774,
+      "sha256": "9791131faa818e103159f38363af322e1646be6908a8eb471cf0dc919b83627f"
+    },
+    "agent_core/validators.py::flatten,validate_continuity": {
+      "bytes": 3240,
+      "sha256": "337812308b2ef3a14fbdb3f59f847d19b98ef94314db7884a87d126eb38f3024"
+    },
+    "agent_core/qc.py::validate_plan": {
+      "bytes": 2052,
+      "sha256": "c867eaeaaad49e069dcbd5387a66f29e6daaa32ac46f2aca4f802f8fb4760c45"
+    },
+    "agent_core/runtime.py::approve": {
+      "bytes": 1060,
+      "sha256": "4616d453b98a9de568d131417316524854e9700b4fe7b0a21f92a135bf8db037"
+    }
+  },
+  "payload_keys": [
+    "assets",
+    "current_segment",
+    "own_qc_report",
+    "previous_end",
+    "script",
+    "task",
+    "understanding"
+  ],
+  "script_bytes": 279,
+  "judge_materials_present": false,
+  "framework_or_history_results_present": false
+}

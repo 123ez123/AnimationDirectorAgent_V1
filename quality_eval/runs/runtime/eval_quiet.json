@@ -1,0 +1,260 @@
+{
+  "format_version": 1,
+  "revision": 10,
+  "state": {
+    "project_id": "eval_quiet",
+    "state": "PROJECT_ASSET_DECISION",
+    "current_segment": null,
+    "approved_segments": [],
+    "max_duration_sec": 30,
+    "notes": ""
+  },
+  "script": "傍晚的厨房。阿遥坐在桌右边，林叔站在左侧靠门处，桌子正中有一把空椅子。阿遥摆了三只杯子，第三只停在空椅子前。林叔看见，却没有指出来。林叔：水还热吗？阿遥摸一下第三只杯子的边沿，手没立刻收回。阿遥：还热。林叔拉开靠门的椅子，只拉到一半，等她抬眼。阿遥没有抬眼，把第三只杯子转了小半圈，杯柄仍朝空椅子。林叔把椅子轻轻推回去，站着陪她等。窗外有一辆车经过，灯影越过桌面，两人谁也没去看。\n",
+  "understanding": {
+    "summary": "不说破第三只杯子，允许两个人共处沉默",
+    "story_goal_and_conflict": [
+      "不说破第三只杯子，允许两个人共处沉默",
+      "一个成立的安静长镜头可高质量；不要求 POV、荷兰角、极端机位或不停动作。"
+    ],
+    "relationships_and_subtext": [
+      "阿遥保留空椅子的仪式，林叔选择不揭穿、不强迫她抬眼。"
+    ],
+    "emotion_curve": [
+      "回避 → 被安静接纳"
+    ],
+    "beats": [
+      "不说破第三只杯子，允许两个人共处沉默"
+    ],
+    "camera_opportunities": [
+      "保留空椅子负空间和杯柄信息，客观有限观察可完全成立。"
+    ],
+    "continuity_risks": [
+      "厨房背景锚点、人物左右、轴线、道具所在手不能漂移。",
+      "后续段只接已完成段结束快照；不得继承未发生的走位。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 30,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "阿遥",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "阿遥：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "林叔",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "林叔：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "厨房",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "厨房：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "Blocking",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "杯子",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "杯子：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "空椅子",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "空椅子：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      }
+    ]
+  },
+  "segments": [],
+  "history": [
+    {
+      "at": "2026-09-13T04:47:06.809477+00:00",
+      "action": "create",
+      "profile": 30
+    },
+    {
+      "at": "2026-09-13T04:47:06.916868+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.970432+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.972933+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T05:15:27.326846+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "阿遥",
+      "user_text": "让模型生成",
+      "constraints": [
+        "阿遥：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.331090+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "林叔",
+      "user_text": "让模型生成",
+      "constraints": [
+        "林叔：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.335352+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "厨房",
+      "user_text": "让模型生成",
+      "constraints": [
+        "厨房：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.339680+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "Blocking",
+      "user_text": "让模型生成",
+      "constraints": [
+        "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.344237+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style",
+      "user_text": "让模型生成",
+      "constraints": [
+        "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.348773+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "杯子",
+      "user_text": "让模型生成",
+      "constraints": [
+        "杯子：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.353347+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "空椅子",
+      "user_text": "让模型生成",
+      "constraints": [
+        "空椅子：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    }
+  ],
+  "spatial_truth": []
+}

@@ -1,0 +1,112 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.4,
+    "expression_subtext": 4.6,
+    "cinematography": 4.3,
+    "timing": 4.2,
+    "human_feel": 4.5,
+    "continuity": 4.3
+  },
+  "ai_smell": 0,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/action_chain",
+        "/segments/0/director_plan/performance/小鹿/weight_and_body",
+        "/segments/0/director_plan/performance/小浣熊/action_chain",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "S01的抬手、听见请求后制动、先看纸边再撤手构成明确的目标变化；腕肘先后承接余势，压纸以指腹吸收接触，身体处理符合轻微动作的力度。镜头实际动作也保留了这一因果链。局部不足是小鹿2秒已距按钮约一厘米，却仍接近到3秒后才停，剩余行程与制动余势需要更明确，避免执行成不自然的极慢下压。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/gaze_and_head",
+        "/segments/0/director_plan/performance/小鹿/expression_change",
+        "/segments/0/director_plan/performance/小浣熊/expression_change",
+        "/segments/0/director_plan/performance/小浣熊/silent_reaction"
+      ],
+      "reason": "小鹿不回看请求者，以唇线收紧维持尚未答应的边界，纸边进入注意后才松眉、卸下颌；小浣熊持续等待且听完整句才放松，使同意与限定同时可读。潜台词通过两人的信息接收差异成立。回应只注明低声及唇形，对‘就’的限定语气与整句气息衔接交代稍少，尚有配音解释空间。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing",
+        "/segments/0/director_plan/shots/1/movement"
+      ],
+      "reason": "首镜同时容纳开关、悬停手与压纸手，让决定权和请求在同一空间可见；待小鹿移眼后才切近，第二镜不追撤手而留下开关旁的空隙，服务选择已经改变的感受。扣分在于首镜还需兼顾双人头肩和完整画稿，一厘米纸角变化是否足够显眼尚缺实际画面验证；第二镜同时保留脸、手、开关和纸角，构图承载也较紧。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/timing",
+        "/segments/0/director_plan/performance/小鹿/action_chain",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "逐段审查仅有S01：请求、等待、纸边触发、撤手、限定回应和迟到的放松均可装入15秒，切点跟随注意变化，未把十秒处理成实际倒计时。主要保留是2秒到听见请求之间的一厘米下压行程偏拘谨，以及4.4至8秒的悬停后又给确认纸边约1.5秒，压力能够成立，但实演稍慢就可能显得刻意拖延。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/silent_reaction",
+        "/segments/0/director_plan/performance/小浣熊/silent_reaction",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "全文中两人持续经历同一事件：小鹿以未落下的手保留决定，小浣熊以持续压纸和不追视表现克制，收到明确回应后才卸力。静止承载目标，没有可指认的轮流启动、同步反应或随机微动作模式，AI Smell为0。未给满分是长停顿主要依靠目光、呼吸和既定姿势维持，关系压力的细微发展仍较依赖实际表演强度。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/continuity/start",
+        "/segments/0/director_plan/continuity/changes/0",
+        "/segments/0/director_plan/performance/小鹿/action_chain",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/continuity/end"
+      ],
+      "reason": "起止状态与两镜动作总体对应：右手压纸位置固定、自由角掀起后回落、小鹿撤手、灯持续亮着，左右关系保持；仅一段，无跨段衔接可额外验证。局部记录精度不足在于状态表把2秒的一厘米高度直接作为撤手前状态，而动作链写此后继续接近并制动，最终悬停高度未同步明确。这不破坏剧情，但限制了手与按钮接续的精确性。"
+    }
+  ],
+  "failures": [],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/audio/dialogue"
+      ],
+      "reason": "原剧本的关灯意图、轻压画稿、请求、停手不看他、纸边先触发注意再收手及原句回应均保留；结尾没有实际关灯或新增故事事实。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "首镜用开关与两只手组织决定权和等待，切近发生在小鹿已经注意纸边之后，近景继续呈现确认、撤手、回应的先后，摄影选择具有具体的信息与情绪作用。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/performance/小浣熊/action_chain"
+      ],
+      "reason": "两镜固定观察，压纸后不按字加压、纸边动时不追加拍平动作；实际设计允许静止维持等待，没有依靠运动镜头或微动作数量制造质量表象。"
+    }
+  ]
+}

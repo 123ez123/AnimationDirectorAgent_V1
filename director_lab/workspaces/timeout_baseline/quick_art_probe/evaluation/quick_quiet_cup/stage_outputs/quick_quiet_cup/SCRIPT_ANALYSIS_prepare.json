@@ -1,0 +1,140 @@
+{
+  "understanding": {
+    "summary": "清晨餐桌上，小猫试图收起一只杯垫，却因小狗一个克制的让位动作停下；她把收走改为转正，留下两人仍可共同相处的余地。",
+    "story_goal_and_conflict": [
+      "戏剧目标是让观众从杯垫与杯子的微小位置变化中感到关系的试探，不依靠对白解释前因。",
+      "核心冲突是小猫收起杯垫的动作与继续保留两人位置的可能性之间的犹豫；小狗不直接阻止，只用挪杯回应。",
+      "剧本未说明两人此前发生何事，也未确认杯垫归属；不能把分手、争吵或和解当作既定事实。"
+    ],
+    "relationships_and_subtext": [
+      "两人隔桌相对，能够留意彼此细小动作，显露熟悉却有所保留的关系状态；具体亲疏与关系身份未定。",
+      "小猫掌握整理杯垫的主动权。她的显性变化是拿起、停住、转正并坐下；潜台词可理解为想撤回某种安排，又不愿彻底撤回。",
+      "小狗没有阻止，只把自己的杯子向桌边挪开一点。这个动作可读作让出余地或克制回应，但不能确定他是在挽留还是回避。",
+      "小猫看见挪杯后改变动作，说明对方的回应影响了她；最终保留杯垫只构成微小松动，不等于矛盾已解决。",
+      "两人全程无言，沉默本身承载关系，不需要额外对白、同步反应或新增动作来填满时间。"
+    ],
+    "emotion_curve": [
+      "摆好两只杯垫：日常秩序中暂时保留两人的位置。",
+      "拿起其中一只：稳定被打破，撤回的意图产生悬念。",
+      "小狗挪杯：克制回应进入，小猫尚未立刻作答。",
+      "小猫看见并悬停：动作中断，成为情绪最集中的停顿。",
+      "转正杯垫并坐下：撤回变成保留，紧张稍缓，关系仍未被说破。"
+    ],
+    "beats": [
+      "建立：小猫摆好两只杯垫，小狗坐在对面。",
+      "扰动：小猫又拿起其中一只杯垫。",
+      "回应：小狗不阻止，只将自己的杯子向桌边挪开一点。",
+      "接收：小猫看见挪杯，手停在半空。",
+      "微小转折：她没有收走杯垫，只把它转正，然后坐下；两人继续沉默。"
+    ],
+    "camera_opportunities": [
+      "客观观察有助于保留挪杯动作的多义性，让观众自行感知两人关系；此处只标记理解方向，不确定具体机位。",
+      "小猫看见杯子移动，是可能短暂贴近她感知的信息节点；需避免把小狗未明说的意图拍成确定答案。",
+      "悬停与转正之间适合允许安静停顿，使观众读到动作意图改变；无需用技巧或频繁切换制造强度。"
+    ],
+    "continuity_risks": [
+      "两人隔桌相对是已知空间事实；左右位置、桌形、门窗及光线方向尚未提供，不能提前锁定。",
+      "杯垫总数始终为两只；须区分被拿起的一只与留在桌上的一只，不能凭空增减或互换。",
+      "小狗只移动自己的杯子，方向是向桌边挪开一点；具体桌边、移动距离及与杯垫的相对位置仍待确定。",
+      "动作因果必须保留：小狗挪杯在前，小猫看见后悬停，再把收走改为转正。",
+      "杯垫拿起后如何落回并转正，原文未细述；后续应保持动作衔接，避免物件瞬移。",
+      "小猫最后才坐下，起始具体姿态未明；小狗已坐在对面，不应无依据改变站位。",
+      "清晨、同一餐桌、连续发生的无言互动应保持一致；无对白，不添加BGM。"
+    ]
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_cat",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供小猫已有设定图或多角度图；没有可直接说明。年龄感、体型、服装及手部结构尚未确认。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "character_dog",
+        "category": "character",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供小狗已有设定图或多角度图；没有可直接说明。外观、坐姿轮廓及与小猫的身高差尚未确认。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "scene_breakfast_table",
+        "category": "scene",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供清晨餐桌场景总览、方向图或母场景图，包含桌椅与主要光源信息；没有可直接说明。当前仅确认两人隔桌相对。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_two_coasters",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供两只杯垫的已有资产；没有可直接说明。形状、图案及转正是否具有可辨识方向，会影响关键动作的可读性。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "prop_dog_cup",
+        "category": "prop",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "请提供小狗杯子的已有资产；没有可直接说明。尺度、杯柄和接触方式待确认。剧本未明确另一只杯子，不将其列为必需物件。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": true,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "blocking_table",
+        "category": "blocking",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "若有站位图、机位图或Blender Clay Render，请一并提供；没有可直接说明。用户尚未声明会提供，此项缺失本身不作为硬性阻塞。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "UNKNOWN",
+        "path_or_ref": null,
+        "notes": "若有风格参考、Style Bible或风格LoRA说明，请提供；没有可直接说明。默认表演取向不等于已经确定角色与场景的美术外观。",
+        "user_confirmed_missing": false,
+        "visual_review": null,
+        "image_paths": [],
+        "generation_constraints": [],
+        "critical": false,
+        "image_hashes": {}
+      }
+    ]
+  }
+}

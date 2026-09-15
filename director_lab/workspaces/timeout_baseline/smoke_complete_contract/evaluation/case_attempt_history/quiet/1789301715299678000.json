@@ -1,0 +1,258 @@
+{
+  "case": {
+    "case_id": "quiet",
+    "title": "空出来的椅子",
+    "script": "傍晚的厨房。阿遥坐在桌右边，林叔站在左侧靠门处，桌子正中有一把空椅子。阿遥摆了三只杯子，第三只停在空椅子前。林叔看见，却没有指出来。林叔：水还热吗？阿遥摸一下第三只杯子的边沿，手没立刻收回。阿遥：还热。林叔拉开靠门的椅子，只拉到一半，等她抬眼。阿遥没有抬眼，把第三只杯子转了小半圈，杯柄仍朝空椅子。林叔把椅子轻轻推回去，站着陪她等。窗外有一辆车经过，灯影越过桌面，两人谁也没去看。\n",
+    "profile": 30,
+    "category": "安静、克制、停顿和潜台词",
+    "origin": "FROZEN_INPUT",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  "input_hash": "209ac77fe65adf80c832ea819894b69054fcf3fb13f98226510076316ae79fd2",
+  "judge_policy_hash": "b8901b2890d16cc2d6ed6edfa2a24ec8d7fd001e75c1ef47e32eba6cd0b88345",
+  "executor_identity": "28666fad3c62ace5e4e15ac1df915bb51db2e5ff27b35d479e1ff8c296465bec",
+  "status": "ERROR",
+  "outcome": "MODEL_ERROR",
+  "metrics": null,
+  "reviews": {},
+  "workflow_mode": "SYNTHETIC_BENCHMARK_ONLY",
+  "error": "冻结运行时拒绝：ValueError: 方案还有待用户决定的问题，须先修改方案并重新 QC",
+  "failed_stage": "ASSET_GATE",
+  "hard_report": {
+    "passed": false,
+    "errors": [
+      "冻结运行时拒绝：ValueError: 方案还有待用户决定的问题，须先修改方案并重新 QC"
+    ]
+  },
+  "elapsed_this_invocation_sec": 517.9629504170734,
+  "stage_timings": {
+    "SCRIPT_ANALYSIS": {
+      "duration_sec": 90.99246600014158,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "SCRIPT_ANALYSIS",
+          "key": "SCRIPT_ANALYSIS:create",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:00:45.408338+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.27012037509121,
+          "finished_at": "2026-09-13T12:00:45.678982+00:00"
+        },
+        {
+          "stage": "SCRIPT_ANALYSIS",
+          "key": "SCRIPT_ANALYSIS:prepare",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:00:45.680541+00:00",
+          "timeout_sec": 180,
+          "status": "COMPLETE",
+          "duration_sec": 90.72234562505037,
+          "finished_at": "2026-09-13T12:02:16.400506+00:00"
+        }
+      ]
+    },
+    "ASSET_GATE": {
+      "duration_sec": 1.0022082501091063,
+      "attempts": 3,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:project",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:02:16.403335+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.38957483298145235,
+          "finished_at": "2026-09-13T12:02:16.793686+00:00"
+        },
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:S01",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:02:59.827969+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.2715947499964386,
+          "finished_at": "2026-09-13T12:03:00.100079+00:00"
+        },
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:advance:S01",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:09:23.008049+00:00",
+          "timeout_sec": 30,
+          "status": "ERROR",
+          "duration_sec": 0.34103866713121533,
+          "finished_at": "2026-09-13T12:09:23.349551+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "冻结运行时拒绝：ValueError: 方案还有待用户决定的问题，须先修改方案并重新 QC"
+        }
+      ]
+    },
+    "SEGMENTATION": {
+      "duration_sec": 43.03068358381279,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "SEGMENTATION",
+          "key": "SEGMENTATION:map:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:02:16.795208+00:00",
+          "timeout_sec": 240,
+          "status": "COMPLETE",
+          "duration_sec": 42.69568749982864,
+          "finished_at": "2026-09-13T12:02:59.489973+00:00"
+        },
+        {
+          "stage": "SEGMENTATION",
+          "key": "SEGMENTATION:validate:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:02:59.491349+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.3349960839841515,
+          "finished_at": "2026-09-13T12:02:59.827278+00:00"
+        }
+      ]
+    },
+    "DIRECTOR_PLAN": {
+      "duration_sec": 382.03098687389866,
+      "attempts": 4,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:03:00.105452+00:00",
+          "timeout_sec": 720,
+          "status": "COMPLETE",
+          "duration_sec": 192.1662397501059,
+          "finished_at": "2026-09-13T12:06:12.266297+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:submit:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:06:12.266788+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.4084152497816831,
+          "finished_at": "2026-09-13T12:06:12.675585+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:S01:1",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:06:13.135548+00:00",
+          "timeout_sec": 720,
+          "status": "COMPLETE",
+          "duration_sec": 189.0790655410383,
+          "finished_at": "2026-09-13T12:09:22.209357+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:submit:S01:1",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:09:22.210093+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.37726633297279477,
+          "finished_at": "2026-09-13T12:09:22.588085+00:00"
+        }
+      ]
+    },
+    "QC": {
+      "duration_sec": 0.8682437499519438,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "QC",
+          "key": "QC:S01:1",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:06:12.676977+00:00",
+          "timeout_sec": 60,
+          "status": "COMPLETE",
+          "duration_sec": 0.45114008290693164,
+          "finished_at": "2026-09-13T12:06:13.128570+00:00"
+        },
+        {
+          "stage": "QC",
+          "key": "QC:S01:2",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T12:09:22.589216+00:00",
+          "timeout_sec": 60,
+          "status": "COMPLETE",
+          "duration_sec": 0.4171036670450121,
+          "finished_at": "2026-09-13T12:09:23.006820+00:00"
+        }
+      ]
+    },
+    "PERFORMANCE_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "CINEMATOGRAPHY_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "HUMAN_FEEL_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "AGGREGATION": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    }
+  },
+  "retry_counts": {},
+  "infra_failure_counts": {},
+  "director_self_correction_counts": {
+    "S01": 1
+  }
+}

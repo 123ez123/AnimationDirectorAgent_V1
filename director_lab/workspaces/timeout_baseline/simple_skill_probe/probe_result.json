@@ -1,0 +1,196 @@
+{
+  "case": {
+    "case_id": "simple_bread_bag_probe",
+    "title": "纸袋底破了",
+    "script": "【打烊后的面包店】小熊店员阿团把最后一块面包放进纸袋。纸袋底部忽然裂开一条小缝。阿团先屏住呼吸，用手掌托住袋底，偷偷朝门口看一眼；门外没人。他把面包轻轻放回柜台，长出一口气。",
+    "profile": 15,
+    "category": "夸张轻喜剧表演",
+    "origin": "LIVE_SIMPLE_PROBE",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  "state": "WAIT_USER_APPROVAL",
+  "qc_passed": true,
+  "qc_failed_items": [],
+  "plan_revision": 1,
+  "seedance_prompt_generated": false,
+  "approval": null,
+  "stage_timings": {
+    "SCRIPT_ANALYSIS": {
+      "duration_sec": 72.06448274990544,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "SCRIPT_ANALYSIS",
+          "key": "SCRIPT_ANALYSIS:create",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T12:55:21.527821+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.2911401246674359,
+          "finished_at": "2026-09-14T12:55:21.819589+00:00"
+        },
+        {
+          "stage": "SCRIPT_ANALYSIS",
+          "key": "SCRIPT_ANALYSIS:prepare",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T12:55:21.822486+00:00",
+          "timeout_sec": 180,
+          "status": "COMPLETE",
+          "duration_sec": 71.773342625238,
+          "finished_at": "2026-09-14T12:56:33.596339+00:00"
+        }
+      ]
+    },
+    "ASSET_GATE": {
+      "duration_sec": 0.7088051247410476,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:project",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T12:56:33.598251+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.4483251250348985,
+          "finished_at": "2026-09-14T12:56:34.047365+00:00"
+        },
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:S01",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T12:57:13.497223+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.2604799997061491,
+          "finished_at": "2026-09-14T12:57:13.758113+00:00"
+        }
+      ]
+    },
+    "SEGMENTATION": {
+      "duration_sec": 39.444017165806144,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "SEGMENTATION",
+          "key": "SEGMENTATION:map:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T12:56:34.049511+00:00",
+          "timeout_sec": 240,
+          "status": "COMPLETE",
+          "duration_sec": 39.066265707835555,
+          "finished_at": "2026-09-14T12:57:13.116081+00:00"
+        },
+        {
+          "stage": "SEGMENTATION",
+          "key": "SEGMENTATION:validate:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T12:57:13.117265+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.3777514579705894,
+          "finished_at": "2026-09-14T12:57:13.495689+00:00"
+        }
+      ]
+    },
+    "DIRECTOR_PLAN": {
+      "duration_sec": 204.39142754208297,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T12:57:13.768831+00:00",
+          "timeout_sec": 720,
+          "status": "COMPLETE",
+          "duration_sec": 203.9600465418771,
+          "finished_at": "2026-09-14T13:00:37.729104+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:submit:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:00:37.729655+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.43138100020587444,
+          "finished_at": "2026-09-14T13:00:38.161550+00:00"
+        }
+      ]
+    },
+    "QC": {
+      "duration_sec": 0.41233708383515477,
+      "attempts": 1,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "QC",
+          "key": "QC:S01:1",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:00:38.162421+00:00",
+          "timeout_sec": 60,
+          "status": "COMPLETE",
+          "duration_sec": 0.41233708383515477,
+          "finished_at": "2026-09-14T13:00:38.575241+00:00"
+        }
+      ]
+    },
+    "PERFORMANCE_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "CINEMATOGRAPHY_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "HUMAN_FEEL_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "AGGREGATION": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    }
+  }
+}

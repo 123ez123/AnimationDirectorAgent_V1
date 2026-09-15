@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "dataset_kind": "FROZEN_INPUT",
+  "description": "固定基准输入；黄金人工评分尚未建立。",
+  "immutable": true,
+  "human_gold_status": "UNREVIEWED",
+  "hash_algorithm": "SHA256",
+  "files": {
+    "cases.json": "d5b063c1f104e0eb6040d6e6fb0edb846c3d650b803757308476ef3bcf84ade8",
+    "scripts/comedy.txt": "d4958d4d10c55b980dec155852730b220c4ffdc02bb27f50298bf45e028f070d",
+    "scripts/danger.txt": "7fed9889bfc0e109214b70f5e1b6ff53624336038d789e709551d3260a1408b6",
+    "scripts/dialogue.txt": "4684ef0f6eb3712de3bc73401a1a0636f8b2d090b62196e9ad46e68f1440e889",
+    "scripts/emotion.txt": "68eb946a6318c10c611f0344fa679503f0049c27c2b6a0745eb4070c425e6bd2",
+    "scripts/quiet.txt": "106c3d3a32573c3fbe1f7f56a6810826641e11f857d985aa8e39646e8674096b"
+  },
+  "source_scripts": [
+    {
+      "case_id": "dialogue",
+      "source_path": "quality_eval/cases/dialogue/script.txt",
+      "frozen_path": "scripts/dialogue.txt",
+      "sha256": "4684ef0f6eb3712de3bc73401a1a0636f8b2d090b62196e9ad46e68f1440e889"
+    },
+    {
+      "case_id": "danger",
+      "source_path": "quality_eval/cases/danger/script.txt",
+      "frozen_path": "scripts/danger.txt",
+      "sha256": "7fed9889bfc0e109214b70f5e1b6ff53624336038d789e709551d3260a1408b6"
+    },
+    {
+      "case_id": "comedy",
+      "source_path": "quality_eval/cases/comedy/script.txt",
+      "frozen_path": "scripts/comedy.txt",
+      "sha256": "d4958d4d10c55b980dec155852730b220c4ffdc02bb27f50298bf45e028f070d"
+    },
+    {
+      "case_id": "emotion",
+      "source_path": "quality_eval/cases/emotion/script.txt",
+      "frozen_path": "scripts/emotion.txt",
+      "sha256": "68eb946a6318c10c611f0344fa679503f0049c27c2b6a0745eb4070c425e6bd2"
+    },
+    {
+      "case_id": "quiet",
+      "source_path": "quality_eval/cases/quiet/script.txt",
+      "frozen_path": "scripts/quiet.txt",
+      "sha256": "106c3d3a32573c3fbe1f7f56a6810826641e11f857d985aa8e39646e8674096b"
+    }
+  ]
+}

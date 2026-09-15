@@ -1,0 +1,306 @@
+{
+  "frozen_label": "v1.0-engineered",
+  "existing_file_count": 92,
+  "existing_files_modified": [],
+  "new_files": [
+    {
+      "path": "PHASE_1_5_REPORT.md",
+      "sha256": "bce1e48421d14e4cc0c3a5fd80870ebbedadc784ef06eec9fc4a4156898071d9"
+    },
+    {
+      "path": "quality_eval/CASE_CATALOG.md",
+      "sha256": "237ab0c9ed7b340c94e2cd8ec87700c8ac18e8c4f8b724b96c2db1b2b95750d9"
+    },
+    {
+      "path": "quality_eval/DIRECTOR_QUALITY_SCORECARD.md",
+      "sha256": "843da30debdb6e7aaeba9cc1dea1a76c4a81dc863a7a54ee2ff41c280c3a83a0"
+    },
+    {
+      "path": "quality_eval/README.md",
+      "sha256": "f979f5e61d59829f167ac713ddaef336c41ccc7d3e2b043f26474b994c502f67"
+    },
+    {
+      "path": "quality_eval/REVIEW_PROTOCOL.md",
+      "sha256": "5f25fc3ef6a31fa6499e4c907a1262fc5b7b1fe1bfc7eb91e333b38d7149e691"
+    },
+    {
+      "path": "quality_eval/__init__.py",
+      "sha256": "ce1ffc13f0ef5e7bdb5516be16e71e4863903831afb6dbba47c5abd7b49c48ab"
+    },
+    {
+      "path": "quality_eval/__main__.py",
+      "sha256": "00b340cf05309ae902d55e08e18c88092724d3b519521f00de3961b6e2ec7ed8"
+    },
+    {
+      "path": "quality_eval/analyzer.py",
+      "sha256": "1f6460863b8dbd03d1d43a442d7905aad22522e6bdf42e50117df57366cbe066"
+    },
+    {
+      "path": "quality_eval/case_director.py",
+      "sha256": "a3c079960b943799349a9d6d01d01021c264eeb3bee46a36069ca31ec04609ac"
+    },
+    {
+      "path": "quality_eval/case_library.py",
+      "sha256": "e8b9b46f2d49c4ab30f609acfef7af60d21c1fa8944a2c976ebcdee749544de1"
+    },
+    {
+      "path": "quality_eval/cases/comedy/assets.json",
+      "sha256": "edb4c0f5194a93cde83de373cf02b8bad589967abb025620b64493c398aabe3d"
+    },
+    {
+      "path": "quality_eval/cases/comedy/beats.json",
+      "sha256": "a9aab18e989a220555d0c1bbbf0b6da7f84b3cae4fc687d5de0917576d83e7c4"
+    },
+    {
+      "path": "quality_eval/cases/comedy/case.json",
+      "sha256": "7a6e0b3917fae7844a4578f72fe6dff7e1669b18dfdef81263a4730ac3e1ef09"
+    },
+    {
+      "path": "quality_eval/cases/comedy/script.txt",
+      "sha256": "d4958d4d10c55b980dec155852730b220c4ffdc02bb27f50298bf45e028f070d"
+    },
+    {
+      "path": "quality_eval/cases/comedy/understanding.json",
+      "sha256": "05fefffa757e839885830e8a364f1fab538749b6375b4eddc67b7066e5c662c8"
+    },
+    {
+      "path": "quality_eval/cases/danger/assets.json",
+      "sha256": "9eed74361f7b64de2f02ef5f76ab46d1b27d18ef811601259ebcf2417abf78cf"
+    },
+    {
+      "path": "quality_eval/cases/danger/beats.json",
+      "sha256": "7c50639a662e399782fce2a755e8474c79ac65d8f7f113e883de64e0c3aeb775"
+    },
+    {
+      "path": "quality_eval/cases/danger/case.json",
+      "sha256": "5fd29905287b049be979025e9c952fe26888c16a18e4974234502752682b8c52"
+    },
+    {
+      "path": "quality_eval/cases/danger/script.txt",
+      "sha256": "7fed9889bfc0e109214b70f5e1b6ff53624336038d789e709551d3260a1408b6"
+    },
+    {
+      "path": "quality_eval/cases/danger/understanding.json",
+      "sha256": "1d929f21fb6be31ffdfab1333fe4716ffbc1758a04271e5b8c7d1f14117c60b5"
+    },
+    {
+      "path": "quality_eval/cases/dialogue/assets.json",
+      "sha256": "e557341468dbbe5bd3460391582bec6a58bb0962fbadffd920c2ce969a67fb4f"
+    },
+    {
+      "path": "quality_eval/cases/dialogue/beats.json",
+      "sha256": "f244dab4ad5eec160490616be18fa517a9259286f19e49de0e8933d5989f4c85"
+    },
+    {
+      "path": "quality_eval/cases/dialogue/case.json",
+      "sha256": "268d7ccc9b14bed615c27cff735606d80ef1b4fe3ffca74ed5b00c6739c6ae65"
+    },
+    {
+      "path": "quality_eval/cases/dialogue/script.txt",
+      "sha256": "4684ef0f6eb3712de3bc73401a1a0636f8b2d090b62196e9ad46e68f1440e889"
+    },
+    {
+      "path": "quality_eval/cases/dialogue/understanding.json",
+      "sha256": "445a55bdb7798f92c1171768574c3389811445ca5b5924edc0f68bac238f8b9a"
+    },
+    {
+      "path": "quality_eval/cases/emotion/assets.json",
+      "sha256": "6c84d9c5d56f2427fb2e771605b8d3ceeb94016b9174f30a75f65f0135661690"
+    },
+    {
+      "path": "quality_eval/cases/emotion/beats.json",
+      "sha256": "409aaed742c3bc1344844edc50451a6f68938df7ecdd3014c43e3037de84485e"
+    },
+    {
+      "path": "quality_eval/cases/emotion/case.json",
+      "sha256": "d1217c6debb980be7e5f15bfdf1d3e13a145a1dcf26281d967b244b3b13e6dc5"
+    },
+    {
+      "path": "quality_eval/cases/emotion/script.txt",
+      "sha256": "68eb946a6318c10c611f0344fa679503f0049c27c2b6a0745eb4070c425e6bd2"
+    },
+    {
+      "path": "quality_eval/cases/emotion/understanding.json",
+      "sha256": "104fa8103b8e5a6fab44d0796e0cc8f22cdff62197f543f619a4841102be9f92"
+    },
+    {
+      "path": "quality_eval/cases/quiet/assets.json",
+      "sha256": "0c92265db8a58b74b4a5f2e6b6f4a263735b00cee39bde45014d6eafd6cc4bdf"
+    },
+    {
+      "path": "quality_eval/cases/quiet/beats.json",
+      "sha256": "0a7763b3ada7ba4c5c290b8e35d199081adc9f754f9d96fc0c39a39e7c6fc684"
+    },
+    {
+      "path": "quality_eval/cases/quiet/case.json",
+      "sha256": "c5e190610f718517c7f2b310c5d9c01ea20aa21b9f5976903835f7d46d8c60b4"
+    },
+    {
+      "path": "quality_eval/cases/quiet/script.txt",
+      "sha256": "106c3d3a32573c3fbe1f7f56a6810826641e11f857d985aa8e39646e8674096b"
+    },
+    {
+      "path": "quality_eval/cases/quiet/understanding.json",
+      "sha256": "9f7bbbb18dfe947b2fc00f4ddbd2692379300b1b020f0869cec6e5de34ce9902"
+    },
+    {
+      "path": "quality_eval/controls.py",
+      "sha256": "d77731e0b1912babd1096f86151124ee2dfb6b0050a5bd76b36a53c5c1b2d656"
+    },
+    {
+      "path": "quality_eval/failure_corpus/README.md",
+      "sha256": "f39ab07131ce91779946ab852a1d31e36ad0436985abb18ae67808583516cfa0"
+    },
+    {
+      "path": "quality_eval/failure_corpus.py",
+      "sha256": "fe3f5c0585f46f06744a73351bcad58ef091b50c4f27e7f3d9818c9154cc4e7f"
+    },
+    {
+      "path": "quality_eval/freeze.py",
+      "sha256": "8bad981a02613930c546cc9f9f1b3a28d88cc955dd155aa1c1030ce22d7430d4"
+    },
+    {
+      "path": "quality_eval/media.py",
+      "sha256": "823805ad84770d31de1d9ca2277a8ec49c291a791e3d1af25ae0ff7fd10f3b30"
+    },
+    {
+      "path": "quality_eval/reporting.py",
+      "sha256": "09f1df881f98b97a2bedb09442dbef127b776bea3791b45f295f69f7cf9e41e8"
+    },
+    {
+      "path": "quality_eval/results/control_calibration.json",
+      "sha256": "2e17531ba5e3f6dd1f4dd15321497163b764adb41d5339acde29289f62feabb8"
+    },
+    {
+      "path": "quality_eval/results/engineered_regression_tests.txt",
+      "sha256": "9113f1334f8f3654ab4c4ac5bd9389d74f0954ea2a1c53f7c0e83314a25e5933"
+    },
+    {
+      "path": "quality_eval/results/evaluation_mechanism_tests.txt",
+      "sha256": "3a9ce8f9eced0d57bc24826fd91ddceda81dfd66c3a2b8d7bff66805e5ae59b6"
+    },
+    {
+      "path": "quality_eval/results/freeze_verification.txt",
+      "sha256": "72765301b13f0cece919f228544aec5d19c3c021a12d3daaf6d04cf778940013"
+    },
+    {
+      "path": "quality_eval/results/real_case_ledger.json",
+      "sha256": "f17f88f0adaf23f2d89c2e49b8c1447951fa9fba3a45c1d4dca7ba294f5c795a"
+    },
+    {
+      "path": "quality_eval/review.py",
+      "sha256": "e4a0c0655a17c6070d9c8e155747a21abbf2a7a699348fcea195aa46edb10f6b"
+    },
+    {
+      "path": "quality_eval/revision.py",
+      "sha256": "f9d1d975594a87471b43e0b7713e8165f0e4b0bda04d1e8fa4299d0346623647"
+    },
+    {
+      "path": "quality_eval/rubric.json",
+      "sha256": "bac4b418c1765f1d7602cf497f50398cb4e04479ea290e445e517a95097ffee7"
+    },
+    {
+      "path": "quality_eval/rule_iteration.py",
+      "sha256": "56804e1098fe6323cdf743a66eb58071753f554ad164a188d19d841c9af8f71f"
+    },
+    {
+      "path": "quality_eval/runs/real_case_ledger.json",
+      "sha256": "f17f88f0adaf23f2d89c2e49b8c1447951fa9fba3a45c1d4dca7ba294f5c795a"
+    },
+    {
+      "path": "quality_eval/runs/runtime/eval_comedy.json",
+      "sha256": "b57803105d92f64ff9e7c574779a2dca329762d7a69b287ed127a3980a2c8613"
+    },
+    {
+      "path": "quality_eval/runs/runtime/eval_danger.json",
+      "sha256": "f736e87f51144e7263b56a7e2175961e0d2c1e26ec5db5213b26fd63e921beef"
+    },
+    {
+      "path": "quality_eval/runs/runtime/eval_dialogue.json",
+      "sha256": "a9a0be9576bca038d172313f3b18551a7fbe32b3fb2e03c7a8e9d5acc20681ee"
+    },
+    {
+      "path": "quality_eval/runs/runtime/eval_emotion.json",
+      "sha256": "6017dacad862b5c5cc8ca251ef9abc60f747e166ccbdf55df74cc9005fd3ac91"
+    },
+    {
+      "path": "quality_eval/runs/runtime/eval_quiet.json",
+      "sha256": "93f21d05b7e2b390f192856d258b10f0a0dd95d20d8b7c01b6b01031d11c68ed"
+    },
+    {
+      "path": "quality_eval/runs/sessions/comedy.json",
+      "sha256": "d01ce4e8307f4a17d5a9c3312bbb73d43c61c80534439ccad1ff76e2b9df5e4a"
+    },
+    {
+      "path": "quality_eval/runs/sessions/danger.json",
+      "sha256": "e600796ad706c124a7e6f9c5394eb4d51eea447ceadbd115ad2ad71aee7e964f"
+    },
+    {
+      "path": "quality_eval/runs/sessions/dialogue.json",
+      "sha256": "0294cb6fc20ae47fb81252b746ff803995dd13e4092eb82275c0f3c2082784b6"
+    },
+    {
+      "path": "quality_eval/runs/sessions/emotion.json",
+      "sha256": "ea142336477e26ddeca31c2f927a85efe1792ca6e149308cc57284bf7e5a1ea3"
+    },
+    {
+      "path": "quality_eval/runs/sessions/quiet.json",
+      "sha256": "80a31ae31a678c68d9efe570bf59ca3706cdf90ffd2be0f1d43144d4d8888528"
+    },
+    {
+      "path": "quality_eval/schemas/failure_event.schema.json",
+      "sha256": "d7da561e40e11250c309acd9e3462c0afebb01b044a389d376b98371991b4acd"
+    },
+    {
+      "path": "quality_eval/schemas/review.schema.json",
+      "sha256": "a6d7efe525f7cf8ec7ed412fa8055387bd00917e33a12b4070b83c6f6f10fdf8"
+    },
+    {
+      "path": "quality_eval/schemas/rule_candidate.schema.json",
+      "sha256": "02027dbb7685ce77e917aeb30da2d6922234ea303a93eb7f8553c07349299e69"
+    },
+    {
+      "path": "quality_eval/session.py",
+      "sha256": "a9a8f9cbba37fcb98ab60e178888971a8186e7855e26fbd1c620a358695cb7be"
+    },
+    {
+      "path": "quality_eval/storage.py",
+      "sha256": "d8265bba0c6e6b2be16e912c9945c8ff602dd09174b470df6b0ce42931d339e4"
+    },
+    {
+      "path": "quality_tests/__init__.py",
+      "sha256": "34630110995bc9346f7c22e21968918a10cdf12dd4b708df443ac2746a592b77"
+    },
+    {
+      "path": "quality_tests/support.py",
+      "sha256": "0587bb239718a49b583a5aa0bd3c1c7198c501a59e50ac1e225b1dbfc5bab609"
+    },
+    {
+      "path": "quality_tests/test_cases.py",
+      "sha256": "2fd67c883866caa6fddf77a64d57abf6e639d4342cc10a4f706476b1075af7a2"
+    },
+    {
+      "path": "quality_tests/test_cli_and_sources.py",
+      "sha256": "16ba513408ad8dab08d9aeff71ddc82fa8f7d54b11372bda13e5fe753a58244d"
+    },
+    {
+      "path": "quality_tests/test_failure_corpus.py",
+      "sha256": "aff74fd4326fc0055af75bc2de556b8181d741225676b2572200d68c234789d9"
+    },
+    {
+      "path": "quality_tests/test_freeze.py",
+      "sha256": "56b8b5145fe9dcadca6c0323c6def1f3a0ab5215a364fa8a61cfd1b85226740e"
+    },
+    {
+      "path": "quality_tests/test_review.py",
+      "sha256": "5227b85d0cdf7e6ec42569c795ca3b539325ebc9d219d0560fa5ddba6b2958e9"
+    },
+    {
+      "path": "quality_tests/test_revision.py",
+      "sha256": "47626145e9f0602bd948cea15a25bab84cb97a2e74418ded11a1eca8006e0eed"
+    }
+  ],
+  "exclusions": [
+    "缓存、环境、本地锁文件及本审计清单自身"
+  ]
+}

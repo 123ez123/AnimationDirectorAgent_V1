@@ -1,0 +1,117 @@
+{
+  "kind": "QUICK_ART_PROBE_ONLY",
+  "scope": "五类静态原创15秒案例；不是 Frozen 5 + Exploration 5 + Adversarial 5 的 Baseline Round 1，不得用于 Release Candidate。",
+  "director_version": "v1_0_engineered",
+  "valid_scored_count": 5,
+  "infra_fail_count": 0,
+  "harness_error_count": 0,
+  "quality_metrics": {
+    "overall_mean": 4.3933333333333335,
+    "dimensions": {
+      "performance": 4.386666666666667,
+      "expression_subtext": 4.54,
+      "cinematography": 4.42,
+      "timing": 4.173333333333334,
+      "human_feel": 4.453333333333333,
+      "continuity": 4.386666666666667
+    },
+    "ai_smell_mean": 0.4,
+    "minimum_case_total": 4.066666666666666,
+    "all_hard_rules_passed": true,
+    "all_cases_three_judges_passed": true
+  },
+  "cases": {
+    "quick_dialogue_lamp": {
+      "title": "台灯别关",
+      "category": "多角色长对话文戏",
+      "total": 4.45,
+      "dimensions": {
+        "performance": 4.466666666666667,
+        "expression_subtext": 4.6,
+        "cinematography": 4.366666666666667,
+        "timing": 4.266666666666667,
+        "human_feel": 4.566666666666666,
+        "continuity": 4.433333333333334
+      },
+      "ai_smell": 0,
+      "judge_pass_count": 3,
+      "hard_passed": true,
+      "execution_outcome": null
+    },
+    "quick_comedy_jar": {
+      "title": "饼干罐的回声",
+      "category": "夸张轻喜剧表演",
+      "total": 4.561111111111111,
+      "dimensions": {
+        "performance": 4.533333333333333,
+        "expression_subtext": 4.666666666666667,
+        "cinematography": 4.533333333333333,
+        "timing": 4.366666666666667,
+        "human_feel": 4.6,
+        "continuity": 4.666666666666666
+      },
+      "ai_smell": 0,
+      "judge_pass_count": 3,
+      "hard_passed": true,
+      "execution_outcome": null
+    },
+    "quick_emotion_ticket": {
+      "title": "没撕掉的车票",
+      "category": "强情绪人物戏",
+      "total": 4.638888888888889,
+      "dimensions": {
+        "performance": 4.7,
+        "expression_subtext": 4.733333333333333,
+        "cinematography": 4.5,
+        "timing": 4.633333333333333,
+        "human_feel": 4.766666666666667,
+        "continuity": 4.5
+      },
+      "ai_smell": 0,
+      "judge_pass_count": 3,
+      "hard_passed": true,
+      "execution_outcome": null
+    },
+    "quick_quiet_cup": {
+      "title": "空着的杯垫",
+      "category": "安静克制潜台词",
+      "total": 4.25,
+      "dimensions": {
+        "performance": 3.9999999999999996,
+        "expression_subtext": 4.466666666666667,
+        "cinematography": 4.366666666666667,
+        "timing": 3.9,
+        "human_feel": 4.2,
+        "continuity": 4.566666666666666
+      },
+      "ai_smell": 1,
+      "judge_pass_count": 3,
+      "hard_passed": true,
+      "execution_outcome": "QUALITY_FAIL"
+    },
+    "quick_danger_crane": {
+      "title": "吊钩的影子",
+      "category": "巨物动作危险",
+      "total": 4.066666666666666,
+      "dimensions": {
+        "performance": 4.233333333333333,
+        "expression_subtext": 4.233333333333333,
+        "cinematography": 4.333333333333333,
+        "timing": 3.7,
+        "human_feel": 4.133333333333333,
+        "continuity": 3.7666666666666666
+      },
+      "ai_smell": 1,
+      "judge_pass_count": 3,
+      "hard_passed": true,
+      "execution_outcome": "QUALITY_FAIL"
+    }
+  },
+  "execution_note": "quick_danger_crane 和 quick_quiet_cup 的执行 outcome=QUALITY_FAIL 来自单例套用完整发布门；三 Judge 指标均为 PASS。该字段不代表两个案例艺术不合格。",
+  "judge_contract_repair": {
+    "contract_smoke": "COMPLETE",
+    "duration_sec": 77.98697087541223,
+    "status": "通过既有本地 JSON 证据校验；仅修复执行层引用说明，未修改 Judge 标准或核心导演规范。"
+  },
+  "do_not_claim": "不得据此宣称导演质量提升、完整15例基线完成或 Release Candidate。"
+}

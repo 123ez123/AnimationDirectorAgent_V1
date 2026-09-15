@@ -1,0 +1,18 @@
+{
+  "agent_name": "AnimationDirectorAgent",
+  "version": "1.0.0",
+  "language": "zh-CN",
+  "video_model": "Seedance",
+  "max_duration_sec": 30,
+  "supported_duration_profiles_sec": [15, 30],
+  "performance_style": "broad_commercial_animation",
+  "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+  "require_asset_gate": true,
+  "require_segment_asset_check": true,
+  "require_user_approval_before_prompt": true,
+  "forbid_bgm": true,
+  "prefer_dramatic_beat_segmentation": true,
+  "prevent_reasking_confirmed_missing_assets": true,
+  "qc_required_before_plan_delivery": true,
+  "structured_seedance_prompt": true
+}

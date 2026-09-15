@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "new_workspace_init": {
+    "active_version": "v1_0_engineered",
+    "release_stage": "EXPERIMENT",
+    "round_count": 0,
+    "human_cohort": null,
+    "claim": "自动方案评测与人工盲审分别记录；不证明成片质量，真实项目确认门保持。"
+  },
+  "original_cases_not_used": true,
+  "no_model_calls": true
+}

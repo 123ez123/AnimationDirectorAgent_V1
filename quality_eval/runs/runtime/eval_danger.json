@@ -1,0 +1,286 @@
+{
+  "format_version": 1,
+  "revision": 11,
+  "state": {
+    "project_id": "eval_danger",
+    "state": "PROJECT_ASSET_DECISION",
+    "current_segment": null,
+    "approved_segments": [],
+    "max_duration_sec": 30,
+    "notes": ""
+  },
+  "script": "峡谷吊桥。阿岚在桥头左侧，船工阿启在她右后方；远端的石背龟正抬起前爪，想跨过峡谷，尚未注意桥上的人。吊桥绳索先绷紧，阿岚的眼睛沿绳索向上找，头部随后抬起；阿启还在看脚下。巨爪遮住天空，阿岚的呼吸卡住。阿岚：退回去！石背龟前爪压低桥端，阿岚抓住阿启左袖向左后方石台退，阿启晚半拍才把重心拉回来。桥板在他们面前折裂，碎木落入峡谷。阿岚跨上石台后仍向后冲了一小步，阿启用另一只手撑住岩面。石背龟才觉察绳索震动，停住下一步。两人喘息，目光没有立刻离开巨爪。\n",
+  "understanding": {
+    "summary": "从发现威胁到身体避险与惯性恢复",
+    "story_goal_and_conflict": [
+      "从发现威胁到身体避险与惯性恢复",
+      "危险链完整；主观机位由攻击空间和受害者信息限制触发，越轴及错误左右关系必须拦截。"
+    ],
+    "relationships_and_subtext": [
+      "阿岚先接收危险并拉人；阿启先注意脚下，晚半拍回到威胁。",
+      "石背龟并非恶意，只在绳索震动后觉察有人。"
+    ],
+    "emotion_curve": [
+      "发现 → 惊险稳住"
+    ],
+    "beats": [
+      "从发现威胁到身体避险与惯性恢复"
+    ],
+    "camera_opportunities": [
+      "仰视压迫 → 阿岚 POV 沿巨爪路径 → 身体失衡时短暂倾斜 → 回到空间。"
+    ],
+    "continuity_risks": [
+      "峡谷吊桥背景锚点、人物左右、轴线、道具所在手不能漂移。",
+      "后续段只接已完成段结束快照；不得继承未发生的走位。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 30,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "阿岚",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "阿岚：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "阿启",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "阿启：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "石背龟",
+        "category": "creature",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "石背龟：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "峡谷吊桥",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "峡谷吊桥：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "Blocking",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "桥绳",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "桥绳：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "桥板",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "桥板：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      }
+    ]
+  },
+  "segments": [],
+  "history": [
+    {
+      "at": "2026-09-13T04:47:06.490422+00:00",
+      "action": "create",
+      "profile": 30
+    },
+    {
+      "at": "2026-09-13T04:47:06.597061+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.650153+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.652757+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T05:15:27.282633+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "阿岚",
+      "user_text": "让模型生成",
+      "constraints": [
+        "阿岚：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.287251+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "阿启",
+      "user_text": "让模型生成",
+      "constraints": [
+        "阿启：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.291959+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "石背龟",
+      "user_text": "让模型生成",
+      "constraints": [
+        "石背龟：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.296831+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "峡谷吊桥",
+      "user_text": "让模型生成",
+      "constraints": [
+        "峡谷吊桥：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.301696+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "Blocking",
+      "user_text": "让模型生成",
+      "constraints": [
+        "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.306669+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style",
+      "user_text": "让模型生成",
+      "constraints": [
+        "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.311719+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "桥绳",
+      "user_text": "让模型生成",
+      "constraints": [
+        "桥绳：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.316796+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "桥板",
+      "user_text": "让模型生成",
+      "constraints": [
+        "桥板：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    }
+  ],
+  "spatial_truth": []
+}

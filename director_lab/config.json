@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "release": {"overall_min":4.3,"performance_min":4.0,"cinematography_min":4.0,"human_feel_min":4.2,"case_min":3.5,"judge_pass_min":2,"ai_smell_mean_max":1.0,"ai_smell_case_exclusive_max":3,"consecutive_rounds":3},
+  "regression": {"dimension_drop_max":0.15,"case_drop_max":0.20,"overall_drop_max":0.05,"ai_smell_increase_max":0,"overall_gain_min":0.05,"failed_cases_gain_min":0.10},
+  "patch": {"min_cases":3,"min_categories":2,"judge_agreement_min":2,"max_modules":2,"changed_characters_max":1600,"net_growth_max":400,"total_growth_max":1600},
+  "human": {"case_count":10,"required_explicit_approvals":10,"score_min":4.3,"case_min":3.5,"ai_smell_mean_max":1.0,"ai_smell_case_exclusive_max":3},
+  "generation": {"exploration_count":5,"adversarial_count":5,"novelty_similarity_max":0.65,"attempts_max":30,"segments_max":12,"qc_retries_max":2,"rounds_max":6,"calls_per_round_max":240,"timeout_sec":180},
+  "defaults_note":"连续三轮、10/10人工批准、回退幅度与修改预算是保守工程默认；不是行业已验证阈值。用户给定的发布分数保持不变。所有分数仅评方案，不代表成片水准。"
+}

@@ -1,0 +1,52 @@
+{
+  "purpose": "校准检查器是否报告风险；不证明候选质量，不使用真实用户确认，不生成最终 Prompt。",
+  "controls": [
+    {
+      "control": "synchronous_reaction",
+      "origin": "SYNTHETIC_ABLATION",
+      "core_qc_passed": true,
+      "risk_criterion_ids": [
+        "Q04"
+      ],
+      "artistic_quality_score": null,
+      "human_failure": false
+    },
+    {
+      "control": "emotion_label",
+      "origin": "SYNTHETIC_ABLATION",
+      "core_qc_passed": true,
+      "risk_criterion_ids": [
+        "Q02"
+      ],
+      "artistic_quality_score": null,
+      "human_failure": false
+    },
+    {
+      "control": "average_safe_camera",
+      "origin": "SYNTHETIC_ABLATION",
+      "core_qc_passed": true,
+      "risk_criterion_ids": [
+        "Q10",
+        "Q13"
+      ],
+      "artistic_quality_score": null,
+      "human_failure": false
+    },
+    {
+      "control": "unmotivated_dutch",
+      "origin": "SYNTHETIC_ABLATION",
+      "core_qc_passed": false,
+      "risk_criterion_ids": [],
+      "artistic_quality_score": null,
+      "human_failure": false
+    },
+    {
+      "control": "wrong_continuity",
+      "origin": "SYNTHETIC_ABLATION",
+      "core_qc_passed": false,
+      "risk_criterion_ids": [],
+      "artistic_quality_score": null,
+      "human_failure": false
+    }
+  ]
+}

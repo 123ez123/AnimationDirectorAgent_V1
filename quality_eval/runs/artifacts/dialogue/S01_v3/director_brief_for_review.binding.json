@@ -1,0 +1,9 @@
+{
+  "project_id": "eval_dialogue",
+  "segment_id": "S01",
+  "plan_revision": 3,
+  "plan_hash": "fe1fd4f90980aba024dc5eb9a5860712b9797f013943f052b9325c4e202bb014",
+  "artifact_kind": "DIRECTOR_REVIEW_BRIEF",
+  "not_final_prompt": true,
+  "approval_recorded": false
+}

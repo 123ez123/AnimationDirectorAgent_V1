@@ -1,0 +1,29 @@
+{
+  "case_id": "comedy",
+  "title": "杯子别响",
+  "category": "Pixar/DreamWorks 式轻喜剧表演",
+  "origin": "本轮原创实战候选，不是用户既有事实、真实拍摄记录或专家通过案例",
+  "profile": 15,
+  "characters": [
+    "阿豆",
+    "小芽"
+  ],
+  "focus": "一个完整 setup → hold → payoff → reaction；夸张来自阿豆的面子，不把所有人做成同步惊讶。",
+  "assumptions": [
+    "图像资产待用户明确决定；不虚构看图结果",
+    "时长是导演初步估计，需要对白试读/表演试演核实",
+    "是否接近传统动画须人工评审，不能由结构合规直接下结论"
+  ],
+  "method_sources": [
+    "AGENT.md",
+    "modules/01_SCRIPT_ANALYSIS.md",
+    "modules/03_SEGMENTATION.md",
+    "modules/04_PERFORMANCE_DIRECTING.md",
+    "modules/05_CAMERA_DIRECTING.md",
+    "modules/06_CONTINUITY_BLOCKING.md",
+    "modules/07_HUMAN_FEEL_RULES.md"
+  ],
+  "scene": "咖啡馆",
+  "beat_count": 1,
+  "estimated_total_sec": 14
+}

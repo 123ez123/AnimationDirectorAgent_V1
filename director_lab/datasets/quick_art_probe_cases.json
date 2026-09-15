@@ -1,0 +1,52 @@
+[
+  {
+    "case_id": "quick_dialogue_lamp",
+    "title": "台灯别关",
+    "script": "【深夜办公室】小鹿抬手要关台灯。小浣熊把一张画稿轻轻压住，说：\"再亮十秒。\"小鹿的手停在开关上，没有看他；她先瞥见画稿边缘被风掀起，才把手收回来，低声说：\"就十秒。\"",
+    "profile": 15,
+    "category": "多角色长对话文戏",
+    "origin": "QUICK_ART_PROBE",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  {
+    "case_id": "quick_comedy_jar",
+    "title": "饼干罐的回声",
+    "script": "【厨房】小熊踮脚把最后一块饼干塞进高处的玻璃罐，罐盖却发出一声脆响。他立刻僵住，先用两只爪子抱住罐子，再慢慢把耳朵压低；确认没人听见后，他刚露出一点得意，罐里的一块饼干滑下来，轻轻碰响。",
+    "profile": 15,
+    "category": "夸张轻喜剧表演",
+    "origin": "QUICK_ART_PROBE",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  {
+    "case_id": "quick_emotion_ticket",
+    "title": "没撕掉的车票",
+    "script": "【空站台】小兔从口袋里摸出一张旧车票，拇指已经捏住票角准备撕掉。远处列车风声掠过，她停住，先把票举近看一眼，再把票折回原来的折痕，塞回口袋。她没有哭，只在手离开口袋后停了半拍。",
+    "profile": 15,
+    "category": "强情绪人物戏",
+    "origin": "QUICK_ART_PROBE",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  {
+    "case_id": "quick_danger_crane",
+    "title": "吊钩的影子",
+    "script": "【码头仓库】小狐狸推着空推车穿过货架，巨大的吊钩影子忽然从地面掠过。他先听见金属链绷紧的声音，脚步只停半步；抬头时吊钩正从货架间摆来。他把推车横过来挡住自己退路的一角，低身从车把下钻出去，吊钩擦着推车边停住。",
+    "profile": 15,
+    "category": "巨物动作危险",
+    "origin": "QUICK_ART_PROBE",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  {
+    "case_id": "quick_quiet_cup",
+    "title": "空着的杯垫",
+    "script": "【清晨餐桌】小猫把两只杯垫摆好，又拿起其中一只。小狗坐在对面，没有阻止，只把自己的杯子向桌边挪开一点。小猫看见这个动作，手停在半空；她没有把杯垫收走，只把它转正，然后坐下。两人都没有说话。",
+    "profile": 15,
+    "category": "安静克制潜台词",
+    "origin": "QUICK_ART_PROBE",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  }
+]

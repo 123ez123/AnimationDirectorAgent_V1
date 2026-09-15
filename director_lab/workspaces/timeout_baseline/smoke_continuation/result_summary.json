@@ -1,0 +1,186 @@
+{
+  "created_at": "2026-09-13T11:47:12.263843+00:00",
+  "status": "QUALITY_FAIL",
+  "outcome": "QUALITY_FAIL",
+  "failed_stage": "QC",
+  "error": "当前段原QC/原硬校验有限自修正后仍未通过",
+  "valid_scores": false,
+  "metrics": null,
+  "calls_this_invocation": 3,
+  "stage_timings": {
+    "SCRIPT_ANALYSIS": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": true,
+      "historical_duration_unknown": true,
+      "events": [
+        {
+          "stage": "SCRIPT_ANALYSIS",
+          "key": "SCRIPT_ANALYSIS:prepared",
+          "status": "REUSED_CHECKPOINT",
+          "duration_sec": 0.0,
+          "historical_duration_unknown": true,
+          "at": "2026-09-13T11:36:14.173973+00:00"
+        }
+      ]
+    },
+    "ASSET_GATE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": true,
+      "historical_duration_unknown": true,
+      "events": [
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:project",
+          "status": "REUSED_CHECKPOINT",
+          "duration_sec": 0.0,
+          "historical_duration_unknown": true,
+          "at": "2026-09-13T11:36:14.174521+00:00"
+        }
+      ]
+    },
+    "SEGMENTATION": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": true,
+      "historical_duration_unknown": true,
+      "events": [
+        {
+          "stage": "SEGMENTATION",
+          "key": "SEGMENTATION:mapped",
+          "status": "REUSED_CHECKPOINT",
+          "duration_sec": 0.0,
+          "historical_duration_unknown": true,
+          "at": "2026-09-13T11:36:14.174811+00:00"
+        }
+      ]
+    },
+    "DIRECTOR_PLAN": {
+      "duration_sec": 658.1153578739613,
+      "attempts": 6,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T11:36:14.176680+00:00",
+          "timeout_sec": 720,
+          "status": "COMPLETE",
+          "duration_sec": 216.98211774998344,
+          "finished_at": "2026-09-13T11:39:51.153200+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:submit:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T11:39:51.153721+00:00",
+          "timeout_sec": 720,
+          "status": "ERROR",
+          "duration_sec": 0.3171463750768453,
+          "finished_at": "2026-09-13T11:39:51.471364+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 30, in <module>\n    if seg['director_plan']!=request['plan'] or seg['qc_report'] is not None:r.submit_plan(request['plan'],revision_reason=request.get('reason'))\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 207, in submit_plan\n    validate_plan(plan, segment, doc['state']['max_duration_sec'], AssetRegistry(doc['assets']), self._previous(doc), doc['spatial_truth'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/qc.py\", line 28, in validate_plan\n    validate_continuity(plan, duration, previous_end, spatial_truth)\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/validators.py\", line 124, in validate_continuity\n    raise ValueError('连续性变更的起点不匹配或没有实际变化')\nValueError: 连续性变更的起点不匹配或没有实际变化\n"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:S01:1",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T11:39:51.474704+00:00",
+          "timeout_sec": 720,
+          "status": "COMPLETE",
+          "duration_sec": 198.22654295805842,
+          "finished_at": "2026-09-13T11:43:09.674373+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:submit:S01:1",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T11:43:09.675023+00:00",
+          "timeout_sec": 720,
+          "status": "ERROR",
+          "duration_sec": 0.2680404579732567,
+          "finished_at": "2026-09-13T11:43:09.943679+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 29, in <module>\n    if seg['director_plan']!=request['plan'] or seg['qc_report'] is not None:r.submit_plan(request['plan'],revision_reason=request.get('reason'))\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 207, in submit_plan\n    validate_plan(plan, segment, doc['state']['max_duration_sec'], AssetRegistry(doc['assets']), self._previous(doc), doc['spatial_truth'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/qc.py\", line 22, in validate_plan\n    raise ValueError('导演方案不能静默改变段落的戏剧目的或情绪曲线')\nValueError: 导演方案不能静默改变段落的戏剧目的或情绪曲线\n"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:S01:2",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T11:43:09.946504+00:00",
+          "timeout_sec": 720,
+          "status": "COMPLETE",
+          "duration_sec": 241.9774276248645,
+          "finished_at": "2026-09-13T11:47:11.916732+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:submit:S01:2",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-13T11:47:11.917314+00:00",
+          "timeout_sec": 720,
+          "status": "ERROR",
+          "duration_sec": 0.34408270800486207,
+          "finished_at": "2026-09-13T11:47:12.261886+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 29, in <module>\n    if seg['director_plan']!=request['plan'] or seg['qc_report'] is not None:r.submit_plan(request['plan'],revision_reason=request.get('reason'))\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 207, in submit_plan\n    validate_plan(plan, segment, doc['state']['max_duration_sec'], AssetRegistry(doc['assets']), self._previous(doc), doc['spatial_truth'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/qc.py\", line 28, in validate_plan\n    validate_continuity(plan, duration, previous_end, spatial_truth)\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/validators.py\", line 124, in validate_continuity\n    raise ValueError('连续性变更的起点不匹配或没有实际变化')\nValueError: 连续性变更的起点不匹配或没有实际变化\n"
+        }
+      ]
+    },
+    "QC": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "PERFORMANCE_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "CINEMATOGRAPHY_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "HUMAN_FEEL_JUDGE": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    },
+    "AGGREGATION": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    }
+  },
+  "retry_counts": {},
+  "not_baseline_round": true
+}

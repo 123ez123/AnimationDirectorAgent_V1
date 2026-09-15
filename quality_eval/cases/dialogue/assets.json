@@ -1,0 +1,121 @@
+{
+  "assets": [
+    {
+      "asset_id": "老周",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "小唐",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "阿禾",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "值班室",
+      "category": "scene",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "Blocking",
+      "category": "blocking",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "style",
+      "category": "style",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "值班表",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "旧接头",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "笔",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    }
+  ]
+}

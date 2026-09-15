@@ -1,0 +1,52 @@
+{
+  "format_version": 1,
+  "revision": 1,
+  "state": {
+    "project_id": "lab_comedy",
+    "state": "DIRECTOR_UNDERSTANDING",
+    "current_segment": null,
+    "approved_segments": [],
+    "max_duration_sec": 15,
+    "notes": ""
+  },
+  "script": "咖啡馆打烊。阿豆是圆身浣熊店员，小芽是瘦长兔子店员。小芽站在柜台右端核对账本。阿豆在左端想展示自己能安静收杯，他先用眼神量好一叠茶杯，抬起手，屏住呼吸。阿豆：听，没声音。最上面的杯子轻碰一声，阿豆的笑停在半边脸上。他用下巴接住滑下的杯，小芽先抬耳朵，晚一点才转眼。阿豆保持胜利的笑，膝盖却越弯越低。小芽把托盘推到他下面。阿豆终于放下杯子，轻轻吐气，托盘上那把小勺落下一声。他和小芽都不立刻说话，小芽只把账本向自己胸前收了一点。\n",
+  "understanding": null,
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 15,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": []
+  },
+  "segments": [],
+  "history": [
+    {
+      "at": "2026-09-13T06:04:28.042459+00:00",
+      "action": "create",
+      "profile": 15
+    },
+    {
+      "at": "2026-09-13T06:04:28.146861+00:00",
+      "action": "load_script",
+      "segment": null
+    }
+  ],
+  "spatial_truth": []
+}

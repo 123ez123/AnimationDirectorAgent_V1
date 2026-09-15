@@ -1,0 +1,174 @@
+{
+  "name": "Baseline Round 1",
+  "created_at": "2026-09-13T12:15:33.335951+00:00",
+  "expected_total": 15,
+  "frozen_total": 5,
+  "exploration_total": 5,
+  "adversarial_total": 5,
+  "inputs_generated": 9,
+  "inputs_pending": 6,
+  "valid_scored_count": 0,
+  "infra_fail_count": 1,
+  "quality_fail_scored_count": 0,
+  "quality_fail_unscored_count": 0,
+  "harness_error_count": 0,
+  "baseline_complete": false,
+  "art_summary": null,
+  "cases": {},
+  "infra_failures": [],
+  "generation_failures": [
+    {
+      "slot": "EXPLORATION:4",
+      "stage": "SCREENWRITING",
+      "kind": "MODEL_ERROR",
+      "retries": 2,
+      "duration_sec": 76.94372266717255,
+      "error": "隔离角色进程失败（exit=1, category=usage_limit）；没有评分"
+    }
+  ],
+  "invalid_evidence": [],
+  "stage_timings": {
+    "SCRIPT_ANALYSIS": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "ASSET_GATE": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "SEGMENTATION": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "DIRECTOR_PLAN": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "QC": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "PERFORMANCE_JUDGE": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "CINEMATOGRAPHY_JUDGE": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "HUMAN_FEEL_JUDGE": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    },
+    "AGGREGATION": {
+      "work_duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "note": "累计阶段工作耗时；并发任务相加，不等于整轮墙钟耗时"
+    }
+  },
+  "screenwriting_events": [
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "status": "COMPLETE",
+      "started_at": "2026-09-13T12:08:29.297656+00:00",
+      "duration_sec": 102.93394008395262
+    },
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:1",
+      "attempt": 1,
+      "retry_index": 0,
+      "status": "COMPLETE",
+      "started_at": "2026-09-13T12:10:12.250589+00:00",
+      "duration_sec": 65.77535287500359
+    },
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:2",
+      "attempt": 1,
+      "retry_index": 0,
+      "status": "ERROR",
+      "started_at": "2026-09-13T12:11:18.035314+00:00",
+      "error_kind": "INFRA_TIMEOUT",
+      "duration_sec": null,
+      "historical_duration_unknown": true,
+      "error": "上次宿主中断，未确认编剧输出完成"
+    },
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:2",
+      "attempt": 2,
+      "retry_index": 1,
+      "status": "COMPLETE",
+      "started_at": "2026-09-13T12:12:09.975284+00:00",
+      "duration_sec": 62.032070707995445
+    },
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:3",
+      "attempt": 1,
+      "retry_index": 0,
+      "status": "COMPLETE",
+      "started_at": "2026-09-13T12:13:12.015637+00:00",
+      "duration_sec": 64.3623593330849
+    },
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:4",
+      "attempt": 1,
+      "retry_index": 0,
+      "status": "ERROR",
+      "started_at": "2026-09-13T12:14:16.390832+00:00",
+      "error_kind": "MODEL_ERROR",
+      "duration_sec": 28.474681874969974
+    },
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:4",
+      "attempt": 2,
+      "retry_index": 1,
+      "status": "ERROR",
+      "started_at": "2026-09-13T12:14:44.865257+00:00",
+      "error_kind": "MODEL_ERROR",
+      "duration_sec": 23.42708604200743
+    },
+    {
+      "stage": "SCREENWRITING",
+      "slot": "EXPLORATION:4",
+      "attempt": 3,
+      "retry_index": 2,
+      "status": "ERROR",
+      "started_at": "2026-09-13T12:15:08.292561+00:00",
+      "error_kind": "MODEL_ERROR",
+      "duration_sec": 25.041954750195146
+    }
+  ],
+  "elapsed_this_invocation_sec": 203.37029241700657,
+  "cumulative_model_calls": 8,
+  "skill_engineer_locked": true,
+  "release_candidate": false,
+  "version": "v1_0_engineered",
+  "judge_policy_hash": "b8901b2890d16cc2d6ed6edfa2a24ec8d7fd001e75c1ef47e32eba6cd0b88345",
+  "executor_identity": "28666fad3c62ace5e4e15ac1df915bb51db2e5ff27b35d479e1ff8c296465bec",
+  "model_error_count": 1
+}

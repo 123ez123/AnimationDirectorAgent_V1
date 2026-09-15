@@ -1,0 +1,113 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.6,
+    "expression_subtext": 4.7,
+    "cinematography": 4.4,
+    "timing": 4.6,
+    "human_feel": 4.7,
+    "continuity": 4.4
+  },
+  "ai_smell": 0,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小兔/action_chain",
+        "/segments/0/director_plan/performance/小兔/weight_and_body"
+      ],
+      "reason": "欲撕以捏角和手腕蓄力呈现，风声后手先停、肩后松，随后手指从施力转为保护旧折痕，身体变化承接割舍失败的目标转向。交接与抽手均有执行顺序。小幅扣分在于折票期间双手下降的过程仅在状态记录中补足，主动作链对此略简。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小兔/gaze_and_head",
+        "/segments/0/director_plan/performance/小兔/expression_change",
+        "/segments/0/director_plan/shots/1/framing"
+      ],
+      "reason": "视线从欲撕的票角转向折痕，再停在袋口；下颌放松但嘴角不扬，使改变决定与释怀保持区别。脸手同框支持观众同时读取意图和行动。扣分在于耳尖至髋部的画幅中，眼睑和下颌的微小变化能否充分辨认仍需画面验证。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/shots/1/foreground"
+      ],
+      "reason": "首镜把口袋来源、捏角和停手留在同框，观众先确认没有撕毁，再于5秒切近观看重新珍惜车票。次镜固定保留脸、折票和入袋接触点，结束前不切走，摄影立场随注意变化而靠近人物。扣分在于膝上中景内掌心大小车票的捏角蓄力，以及次镜中旧折痕的可读性，尚缺更具体的票面朝向和画面占比支持。未发现平均切镜、无动机运动或技巧堆叠，AI Smell为0；此结论针对方案，不代表成片已验证。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/timing"
+      ],
+      "reason": "4秒风声、4.2秒停手和随后肩部松动形成可信反应层次；停手被看见后才切镜，近看、折回、交接各有时间，最后0.5秒明确置于指尖离袋之后。5秒与10秒的镜长由决断受阻和保存动作划分。轻微扣分在于首镜展开后仅0.8秒呈现欲撕蓄力，对中景内手势辨识要求较高。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小兔/weight_and_body",
+        "/segments/0/director_plan/performance/小兔/silent_reaction",
+        "/segments/0/director_plan/performance/小兔/expression_change"
+      ],
+      "reason": "折边稍错再对齐来自保存旧票的具体意图，肩部延迟放松来自决断中止；末尾没有叹气、耳朵弹动或释然笑替人物下结论，静止仍承载未能割舍。扣分在于这些极细的修正与反应需要表演实现其自然程度，文本方案尚不能证明实际效果。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/shots/0/camera",
+        "/segments/0/director_plan/shots/1/camera",
+        "/segments/0/director_plan/continuity/start/props",
+        "/segments/0/director_plan/continuity/end/props",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/continuity/changes/13",
+        "/segments/0/director_plan/continuity/changes/14"
+      ],
+      "reason": "两个机位均位于前右侧，5秒匹配胸下持票姿态；同一完整车票从右袋取出，经可见交接后回到右袋，起止状态闭合。仅有一段，无跨段接续可检验。扣分在于镜头动作将松票放在13.4—14.5秒，而状态记录在13.4秒已写松票并留袋，释放瞬间的定义有轻微出入，但不改变入袋、抽手、袋外停顿的因果顺序。"
+    }
+  ],
+  "failures": [],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/performance/小兔/expression_change",
+        "/segments/0/director_plan/audio"
+      ],
+      "reason": "保留欲撕未撕、远处风声打断、举近看票、沿旧痕折回、收入口袋和手离袋后停顿的完整顺序；无哭泣、新增对白或回忆信息，列车保持画外，未改变剧情事实。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing",
+        "/segments/0/director_plan/shots/1/cut_reason"
+      ],
+      "reason": "首镜先证明毁弃动作确实停住，切近才进入重新看票；次镜让脸与手共同解释保存选择，并连续呈现收票至袋外停顿。每次观看距离和切点均对应实际信息与情绪变化。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/shots/1/cut_reason"
+      ],
+      "reason": "两次固定观看分别承载停手和保存过程，没有为景别轮换或运动数量增加镜头；折票至收手不插入票面特写，保证动作因果及最后空白时间，静镜选择具有具体作用。"
+    }
+  ]
+}

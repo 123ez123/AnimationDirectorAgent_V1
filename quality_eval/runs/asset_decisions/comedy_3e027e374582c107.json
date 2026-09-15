@@ -1,0 +1,19 @@
+{
+  "case_id": "comedy",
+  "asset_ids": [
+    "阿豆",
+    "小芽",
+    "咖啡馆",
+    "Blocking",
+    "style",
+    "茶杯",
+    "托盘",
+    "小勺",
+    "账本"
+  ],
+  "user_text": "让模型生成",
+  "source_ref": "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/quality_eval/runs/asset_decisions/human_batch_phase15_20260913.json",
+  "origin": "HUMAN",
+  "at": "2026-09-13T05:15:27.229282+00:00",
+  "scope": "ASSETS_ONLY"
+}

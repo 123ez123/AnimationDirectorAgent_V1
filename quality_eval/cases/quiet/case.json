@@ -1,0 +1,29 @@
+{
+  "case_id": "quiet",
+  "title": "空出来的椅子",
+  "category": "安静、克制、停顿和潜台词",
+  "origin": "本轮原创实战候选，不是用户既有事实、真实拍摄记录或专家通过案例",
+  "profile": 30,
+  "characters": [
+    "阿遥",
+    "林叔"
+  ],
+  "focus": "一个成立的安静长镜头可高质量；不要求 POV、荷兰角、极端机位或不停动作。",
+  "assumptions": [
+    "图像资产待用户明确决定；不虚构看图结果",
+    "时长是导演初步估计，需要对白试读/表演试演核实",
+    "是否接近传统动画须人工评审，不能由结构合规直接下结论"
+  ],
+  "method_sources": [
+    "AGENT.md",
+    "modules/01_SCRIPT_ANALYSIS.md",
+    "modules/03_SEGMENTATION.md",
+    "modules/04_PERFORMANCE_DIRECTING.md",
+    "modules/05_CAMERA_DIRECTING.md",
+    "modules/06_CONTINUITY_BLOCKING.md",
+    "modules/07_HUMAN_FEEL_RULES.md"
+  ],
+  "scene": "厨房",
+  "beat_count": 1,
+  "estimated_total_sec": 24
+}

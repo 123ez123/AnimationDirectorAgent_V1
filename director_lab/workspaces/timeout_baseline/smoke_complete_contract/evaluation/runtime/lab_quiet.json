@@ -1,0 +1,2492 @@
+{
+  "format_version": 1,
+  "revision": 25,
+  "state": {
+    "project_id": "lab_quiet",
+    "state": "DIRECTOR_PLAN",
+    "current_segment": 2,
+    "approved_segments": [
+      1
+    ],
+    "max_duration_sec": 30,
+    "notes": ""
+  },
+  "script": "傍晚的厨房。阿遥坐在桌右边，林叔站在左侧靠门处，桌子正中有一把空椅子。阿遥摆了三只杯子，第三只停在空椅子前。林叔看见，却没有指出来。林叔：水还热吗？阿遥摸一下第三只杯子的边沿，手没立刻收回。阿遥：还热。林叔拉开靠门的椅子，只拉到一半，等她抬眼。阿遥没有抬眼，把第三只杯子转了小半圈，杯柄仍朝空椅子。林叔把椅子轻轻推回去，站着陪她等。窗外有一辆车经过，灯影越过桌面，两人谁也没去看。\n",
+  "understanding": {
+    "summary": "阿遥用第三只杯子维持对缺席者的等待，林叔察觉后收回落座的试探，以站着陪伴回应她尚未准备说出口的心事。",
+    "story_goal_and_conflict": [
+      "叙事目标是让观众从杯子、空椅子和未完成的落座中读懂：两人知道有人缺席，却暂时不愿或不能说破。",
+      "核心冲突是阿遥维持等待的需要，与林叔试探她是否愿意回应、随后尊重她沉默的选择之间的张力；冲突最终转为共同承受，没有解决缺席本身。",
+      "缺席者身份、缺席原因及是否会归来均未交代，不能断言死亡、离别或具体亲属关系。"
+    ],
+    "relationships_and_subtext": [
+      "阿遥显性表现克制、低头，当前目标可理解为保留第三个人的位置。摸杯沿后不收手、转杯却保持杯柄朝向空椅子，使日常整理带出不愿结束等待的潜台词。",
+      "林叔显性表现温和、谨慎。他看见第三只杯子却不指出，以‘水还热吗？’提供一个阿遥可以安全回答的话题；问水也可能是在试探她此刻的状态。",
+      "阿遥的‘还热’字面回应水温，结合手仍停在第三只杯子上，可读作等待仍有理由；这种潜台词应保持含蓄，不替角色宣布。",
+      "林叔拉椅至半途等待她抬眼，把是否继续靠近的决定留给她；阿遥没有抬眼，他便推回椅子，以行动接受她的边界。",
+      "称呼暗示林叔可能处于长辈位置，但具体亲属关系未知。情绪节奏由阿遥的未回应决定，林叔主动降低干预，关系落在有分寸的关照上。"
+    ],
+    "emotion_curve": [
+      "日常安静中出现第三只杯子，空位带来轻微但明确的异样。",
+      "林叔不点破而问水温，阿遥触杯停留，隐藏的牵挂逐渐可感。",
+      "半拉开的椅子形成关系试探，等待抬眼使张力短暂集中。",
+      "阿遥不抬眼，只转动杯子，交流的可能停住，等待的意愿被保留。",
+      "林叔推回椅子、站着陪她，紧张转为安静的体谅；灯影经过而无人追看，情绪停在未被解决的共同等待。"
+    ],
+    "beats": [
+      "摆出三只杯子，第三只对应空椅子：揭示有人被留了位置。",
+      "林叔看见却问水热不热：以日常话题避开直接揭穿。",
+      "阿遥摸第三只杯沿，手停住，再回答‘还热’：语言简短，触碰承担更重的情绪。",
+      "林叔拉开靠门椅子到一半，等她抬眼：一个未完成动作构成邀请与停顿。",
+      "阿遥不抬眼，转杯小半圈，杯柄仍朝空椅子：没有接受邀请，仍维护空位。",
+      "林叔轻推椅子回去，站着陪等：从尝试介入转为接受沉默，是关系上的微小转折。",
+      "窗外车灯越过桌面，两人都不看：外界继续流动，室内等待没有结束；不构成归来揭示。",
+      "全段无明确喜剧点或外部危险升级，戏剧力量来自揭示、试探、停顿及克制的回应。"
+    ],
+    "camera_opportunities": [
+      "客观观察适合保留两人与空椅子之间的关系，让第三只杯子的异常由观众自行发现；此处仅标记观察立场，不指定机位。",
+      "触杯后的停留与半拉椅子的等待，是可能贴近角色感受的机会；主观化应服务迟疑与关照，不补出缺席者形象或回忆。",
+      "阿遥未回应时存在延迟切换、容纳沉默的机会，让林叔的等待有实际重量，不急于用表情替观众解释。",
+      "车灯经过适合维持有限信息，让光影作为外界经过的痕迹；无需转向窗外确认车辆，也不制造有人归来的假揭示。"
+    ],
+    "continuity_risks": [
+      "已知空间事实：阿遥坐桌右，林叔站左侧靠门处，桌子正中有空椅子。左右的参照方向、桌子朝向和门窗具体位置尚不完整，后续需依据场景或空间资料澄清。",
+      "靠门被拉动的椅子与第三只杯子对应的正中空椅子不可擅自合并；具体椅子数量和相对位置应在空间确认时核对。",
+      "三只杯子的数量和第三只杯子对应空椅子的关系须保持，不能在后续画面中换位、增减或变成有人使用过的状态。",
+      "‘转了小半圈’与‘杯柄仍朝空椅子’存在动作几何上的待确认点：需明确转动方式与起止朝向，不可自行取消任一剧本条件。",
+      "阿遥触杯后手未立刻收回，后续转杯须延续手与杯的接触逻辑；她没有抬眼，不能补出与林叔对视。",
+      "林叔椅子只拉到一半便停下，随后轻推回去，全程未坐下；结尾维持站着陪伴。",
+      "时间持续为傍晚厨房，车灯越过桌面的方向取决于窗与道路关系；两人均不看窗外，不添加时间跳跃或场景转换。",
+      "声音仅围绕原有台词、必要环境声及触杯、椅子移动、车辆经过的动作声考虑，禁止BGM；不借音乐替沉默规定情绪。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 30,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_ayao",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供阿遥已有设定图或多角度图，确认年龄感、体型、发型、服装与手部表现条件；没有可直接说明‘没有’。目前未收到或审阅图片。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_ayao：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "character_linshu",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供林叔已有设定图或多角度图，确认年龄感、身高差、体型与服装轮廓；没有可直接说明‘没有’。不由称呼推定具体亲属身份。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_linshu：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "scene_kitchen",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供厨房总览、方向图或场景母图，重点确认门窗、桌椅、通道、傍晚光线与窗外道路关系；没有可直接说明‘没有’。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_three_cups",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供三只杯子的已有资产，尤其第三只杯子的杯柄、杯沿、尺度与识别特征；没有可直接说明‘没有’。需另确认转动小半圈后杯柄仍朝空椅子的具体动作含义。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_three_cups：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_table_chairs",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供桌椅已有资产，可包含在场景图中，无需重复提供；需核对正中空椅子和靠门椅子的关系，以及拉椅空间。没有可直接说明‘没有’。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_table_chairs：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "blocking_kitchen",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "若有站位图、机位图或Blender Clay Render，请提供；没有可直接说明‘没有’。现阶段未声明必有此类资产，图件缺失本身不阻塞，但人物、椅子与门窗的空间歧义仍需确认。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供已有风格参考、Style Bible或风格LoRA说明；没有可直接说明‘没有’。默认强表演原则需服从本场克制的情绪，不代表已确认具体美术外观。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "vehicle_passing_car",
+        "category": "vehicle",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "经过车辆仅通过窗外经过及桌面灯影发挥剧情作用。若有现成资产可提供；本阶段不要求车辆外观图，不因缺失阻塞。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "vehicle_passing_car：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 18,
+      "dramatic_goal": "通过第三只杯子揭示被保留的位置，让林叔避开点破的问话与阿遥触杯后的回答，共同建立尚未结束的等待。",
+      "emotion_curve": [
+        "日常安静，第三只杯子使空位显得有意",
+        "林叔察觉却不点破，关照中带着试探",
+        "阿遥触杯停留后回答，牵挂显露但仍未说破"
+      ],
+      "start_content": "傍晚的厨房。",
+      "end_content": "阿遥：还热。",
+      "required_assets": [
+        "character_ayao",
+        "character_linshu",
+        "scene_kitchen",
+        "prop_three_cups",
+        "prop_table_chairs",
+        "blocking_kitchen",
+        "style_reference"
+      ],
+      "complexity_notes": "两人、单一场景，动作负荷低；完整保留摆杯、察觉、问话、触杯停留与回答的揭示单元，为沉默留出时间。所列资产均已确认由模型生成，无需重复索取；不补充缺席者身份。仅划分段落，不指定逐镜摄影。",
+      "asset_gate_passed": true,
+      "director_plan_approved": true,
+      "seedance_prompt_generated": true,
+      "plan_revision": 3,
+      "script_span": "傍晚的厨房。阿遥坐在桌右边，林叔站在左侧靠门处，桌子正中有一把空椅子。阿遥摆了三只杯子，第三只停在空椅子前。林叔看见，却没有指出来。林叔：水还热吗？阿遥摸一下第三只杯子的边沿，手没立刻收回。阿遥：还热。",
+      "asset_snapshot": {
+        "assets": [
+          {
+            "asset_id": "character_ayao",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供阿遥已有设定图或多角度图，确认年龄感、体型、发型、服装与手部表现条件；没有可直接说明‘没有’。目前未收到或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_ayao：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_linshu",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供林叔已有设定图或多角度图，确认年龄感、身高差、体型与服装轮廓；没有可直接说明‘没有’。不由称呼推定具体亲属身份。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_linshu：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "scene_kitchen",
+            "category": "scene",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供厨房总览、方向图或场景母图，重点确认门窗、桌椅、通道、傍晚光线与窗外道路关系；没有可直接说明‘没有’。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_three_cups",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供三只杯子的已有资产，尤其第三只杯子的杯柄、杯沿、尺度与识别特征；没有可直接说明‘没有’。需另确认转动小半圈后杯柄仍朝空椅子的具体动作含义。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_three_cups：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_table_chairs",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供桌椅已有资产，可包含在场景图中，无需重复提供；需核对正中空椅子和靠门椅子的关系，以及拉椅空间。没有可直接说明‘没有’。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_table_chairs：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "blocking_kitchen",
+            "category": "blocking",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "若有站位图、机位图或Blender Clay Render，请提供；没有可直接说明‘没有’。现阶段未声明必有此类资产，图件缺失本身不阻塞，但人物、椅子与门窗的空间歧义仍需确认。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "style_reference",
+            "category": "style",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有风格参考、Style Bible或风格LoRA说明；没有可直接说明‘没有’。默认强表演原则需服从本场克制的情绪，不代表已确认具体美术外观。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          }
+        ]
+      },
+      "director_plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "通过第三只杯子揭示被保留的位置，让林叔避开点破的问话与阿遥触杯后的回答，共同建立尚未结束的等待。",
+        "emotion_curve": [
+          "日常安静，第三只杯子使空位显得有意",
+          "林叔察觉却不点破，关照中带着试探",
+          "阿遥触杯停留后回答，牵挂显露但仍未说破"
+        ],
+        "subtext": {
+          "阿遥": "把第三个人的位置留住；回答水温是她此刻能够承受的交流，不说明缺席者是谁或为何缺席。",
+          "林叔": "已经看懂空位有意被保留，却用日常问话试探她是否愿意交流；不把自己的理解强加给她。"
+        },
+        "performance": {
+          "阿遥": {
+            "goal": "摆好第三只杯子，保留空位，并以最短回答维持日常。",
+            "subtext": "只要杯子仍在这里，等待就还可以继续；这是表演解释，不说出口。",
+            "emotion_curve": [
+              "专注于摆杯的日常秩序",
+              "听见问话，整理动作停住",
+              "触杯确认后简短回答，仍不离开杯子"
+            ],
+            "action_chain": "开场第一、第二只杯子已经摆定，承接摆杯动作的最后一只。0—3秒右手把第三只杯子从桌右移至正中空椅子前，接近桌面时减速；杯底落稳后指腹晚一点松开。3—4秒右手收回自己杯子旁。听问话时不追加整理。问完约0.7秒，右手重新伸向第三只杯沿，指腹轻搭，原想离开的动作停在尚未抬指之前；停留后说‘还热’，到段尾仍接触杯沿，不转杯。",
+            "weight_and_body": "坐姿支点始终在椅面，摆杯时胸口随前臂小幅前倾，杯底落稳后肩部慢于手腕松下。触杯时只让前臂和少量胸腔前移，不突然全身扑向桌面。左手留在腿上，双脚不换位。",
+            "gaze_and_head": "眼睛跟随第三只杯子的落点，头部稍后低下。听问话时视线停在杯沿，触杯时眼睛先找到接触点；回答仍看杯子，不抬眼与林叔对视。",
+            "expression_change": "摆杯时唇部自然闭合；听到问话后下唇轻压、眨眼间隔拉长；摸到杯沿后下颌稍松，短暂开口回答；说完嘴唇合拢，眉间不夸张收紧，不补哭泣或释然微笑。",
+            "silent_reaction": "林叔开口时，原本将继续收拢的右手停止，呼吸短暂变浅；回答后的沉默继续由指腹停留与低垂视线承担，不以重复小动作填空。",
+            "reaction_delay_sec": 0.7
+          },
+          "林叔": {
+            "goal": "确认阿遥是否愿意回应，同时避免直接揭穿空位的含义。",
+            "subtext": "我注意到了，但你不必现在解释。",
+            "emotion_curve": [
+              "安静看她摆杯",
+              "认出杯子与空椅子的对应，收住将要说的话",
+              "改问水温，听完不追问"
+            ],
+            "action_chain": "站在左侧靠门处，不碰椅子。第三只杯子落稳约0.5秒后，目光从她的手移到杯子及其后空椅；嘴唇微分但不发声，随后轻合。视线转回她低着的脸，6—7.8秒平常地问‘水还热吗？’。问完保留位置，等她触杯和回答；答完约0.8秒才缓慢呼气，不点头示意事情已经解决。",
+            "weight_and_body": "两脚维持站位，重心稍偏靠门侧腿。察觉空位时胸腔原有的前倾趋向停止，双臂自然下垂，不抱胸、不插入劝慰手势；回答后仅肩部随呼气略松。",
+            "gaze_and_head": "先看落杯的手，再看杯与空椅的对应，眼睛先移、头部小幅跟随；问话前把目光落回阿遥的脸，之后不追迫她的视线。",
+            "expression_change": "起初眼周松弛；发现第三只杯子时目光停住，嘴唇微分；没有说破，唇线收平；问水时眉心稍松，回答后保留关注，不变成宽慰的笑脸。",
+            "silent_reaction": "阿遥触杯不马上答时，他不催促、不替她接话；在她说完后迟一点呼气，以延迟松肩回应，而不是与她同步动作。",
+            "reaction_delay_sec": 0.5
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 8.5,
+            "purpose": "把人物、空椅与第三只杯子的关系放在同一空间里，让问水成为看见之后的选择。",
+            "subjectivity": "objective",
+            "emotional_alignment": "保持对两人的体谅，让观众自行察觉空位。",
+            "viewer_experience": "先看见一个摆杯动作，再发现杯子对应无人落座的位置；看见林叔注意到却改问日常问题。",
+            "framing": "略高于坐姿眼高的中全景，保留林叔站姿、阿遥坐姿、桌面三杯与正中空椅椅背。",
+            "camera": "机位在桌子前侧偏阿遥一端，朝后墙拍摄；以此镜定义画左为门与林叔、画右为阿遥。固定机位，不越过两人连线。",
+            "composition": "阿遥占右侧较低位置，林叔在左侧靠门的较高位置；空椅位于桌后中央，但不做对称中心肖像。第三杯与空椅有清楚可读的前后关系。",
+            "movement": "相机固定，允许落杯后观众自行把注意力转向林叔，不替目光运动推镜。",
+            "foreground": "桌前沿形成低位前景，不遮杯底落点；不用额外装饰挡住关键关系。",
+            "action": "0—3秒阿遥完成第三只杯子的摆放，第一、第二只已在各自位置；3—4秒迟松手再收回。林叔在落杯后0.5秒察觉，眼睛经过空椅，再回到阿遥脸上，欲言而止。6—7.8秒问水，阿遥不抬头，收手后的细小整理意图停住。8.5秒她开始重新抬起右手。",
+            "cut_reason": "在右手重新抬起时切近，接续同一动作；观众此时已理解空间，接下来需要看她为何迟迟不收手。",
+            "motivation": "同框保留看见与不说破的因果，让问话带着关系分寸，不用空椅特写替角色宣布含义。",
+            "fov": "约40mm全画幅等效视角，桌面关系可读，无夸张透视。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 8.5,
+            "end_sec": 18,
+            "purpose": "让触杯、停留和短答成为同一条未完成的动作。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "靠近阿遥，把林叔保留为不施压的在场者。",
+            "viewer_experience": "看见她先用触觉停住，再开口回答；回答结束并不使手离开杯子。",
+            "framing": "阿遥脸与右手同框的中近景，保留第三杯及其后空椅椅背的一段，不只拍杯子。",
+            "camera": "在上一镜轴线同侧向桌边靠近，机位高度略降以同时看清脸和杯沿；阿遥仍在画右，林叔的衣袖边缘在画左。",
+            "composition": "阿遥的脸在右上，触杯手在偏中下方；空椅轮廓留在杯后，左缘林叔衣袖自然切边。焦点覆盖眼睛与手的阅读需要，不用突兀焦点转移制造揭示。",
+            "movement": "切入后固定，既不因回答推近，也不在停顿中绕拍。",
+            "foreground": "林叔衣袖仅在左缘窄幅入画，不遮阿遥的脸与第三杯；衣袖随自然呼吸微动。",
+            "action": "承接右手抬起，8.5—9.6秒阿遥眼睛先落到杯沿接触点，前臂跟随，9.6秒指腹轻搭杯沿。9.6—11.8秒手停住，林叔在左缘保持站立，不催促。11.8—13秒阿遥低头说‘还热’，指腹仍接触。约13.8秒林叔缓缓呼气，衣袖及肩线仅有细微回落。余下时间停在阿遥脸手关系上；不转杯、不拉椅。",
+            "cut_reason": "18秒在回答后仍未收手的持续状态结束本段，保留可接续的动作状态，不新增事件作为结束标点。",
+            "motivation": "靠近由她重新伸手触发，摄影只知道眼前的迟疑，不揭示缺席者，不替沉默补结论。",
+            "fov": "约55mm全画幅等效视角，避免手部近大远小失真。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "阿遥": {
+                "position": "坐在桌右侧椅子上",
+                "costume": "素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+                "right_hand": "右手握第三只杯子，位于桌右上方",
+                "left_hand": "左手留在腿上"
+              },
+              "林叔": {
+                "position": "站在桌左侧靠门处，未接触靠门椅子",
+                "costume": "素色长袖外衫，无新增污渍或损伤",
+                "hands": "双手自然垂在身侧"
+              }
+            },
+            "scene": {
+              "layout": "方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+              "time": "傍晚厨房"
+            },
+            "props": {
+              "cup_one": "桌右阿遥面前，杯底接触桌面",
+              "cup_two": "桌左靠门椅子前，杯底接触桌面",
+              "cup_three": "由阿遥右手握持于桌右上方，杯柄朝正中空椅方向",
+              "chairs": "阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动"
+            },
+            "axis": "两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+            "lighting": "右后窗外傍晚柔光，室内低反差，无光线突变"
+          },
+          "end": {
+            "characters": {
+              "阿遥": {
+                "position": "坐在桌右侧椅子上",
+                "costume": "素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+                "right_hand": "右手指腹轻搭第三只杯沿，未收回",
+                "left_hand": "左手留在腿上"
+              },
+              "林叔": {
+                "position": "站在桌左侧靠门处，未接触靠门椅子",
+                "costume": "素色长袖外衫，无新增污渍或损伤",
+                "hands": "双手自然垂在身侧"
+              }
+            },
+            "scene": {
+              "layout": "方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+              "time": "傍晚厨房"
+            },
+            "props": {
+              "cup_one": "桌右阿遥面前，杯底接触桌面",
+              "cup_two": "桌左靠门椅子前，杯底接触桌面",
+              "cup_three": "桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向",
+              "chairs": "阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动"
+            },
+            "axis": "两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+            "lighting": "右后窗外傍晚柔光，室内低反差，无光线突变"
+          },
+          "changes": [
+            {
+              "path": "props.cup_three",
+              "before": "由阿遥右手握持于桌右上方，杯柄朝正中空椅方向",
+              "after": "桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向",
+              "at_sec": 3,
+              "shot_id": "S01_01",
+              "reason": "右手平移杯子并减速放稳，保持杯柄朝向。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手握第三只杯子，位于桌右上方",
+              "after": "右手仍扶着已经落桌的第三只杯子",
+              "at_sec": 3,
+              "shot_id": "S01_01",
+              "reason": "落杯后指腹延迟释放，手与落点接续。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手仍扶着已经落桌的第三只杯子",
+              "after": "右手收回自己杯子旁",
+              "at_sec": 4,
+              "shot_id": "S01_01",
+              "reason": "松指后收回，未搬动其它杯子。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手收回自己杯子旁",
+              "after": "右手抬起，伸向第三只杯沿",
+              "at_sec": 8.5,
+              "shot_id": "S01_02",
+              "reason": "问话结束后延迟约0.7秒重新伸手，切镜匹配抬手起势。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手抬起，伸向第三只杯沿",
+              "after": "右手指腹轻搭第三只杯沿，未收回",
+              "at_sec": 9.6,
+              "shot_id": "S01_02",
+              "reason": "指腹触及杯沿后停留，接触跨越回答直到段尾。"
+            }
+          ],
+          "scene_lock": [
+            "原剧本事实：阿遥桌右坐，林叔左侧靠门站，第三只杯子对应正中空椅。",
+            "门左后、窗右后与三张椅子的具体布局属于当前方案的模型生成设定，并非已审阅的图片空间真值。两镜保持一致。",
+            "靠门椅子与正中空椅分开；本段所有椅子固定，起止快照采用完全相同的称谓。"
+          ],
+          "constraints": [
+            "character_ayao、character_linshu、scene_kitchen、prop_three_cups、prop_table_chairs、blocking_kitchen、style_reference均为MODEL_GENERATED；用户已确认无资产，不再索取，不伪造图片引用或视觉审阅。",
+            "角色按原剧情功能生成，商业动画造型中使用清楚的手部轮廓和克制表情；不从称呼新增亲属设定，两镜保持同一外观、服装与身体比例。",
+            "三只杯子采用手掌可握的带柄陶瓷杯尺度，稳定保留数量、落点及第三杯朝向；不额外摆放缺席者照片或身份线索。",
+            "开场承接摆三杯的最后一个动作，前两杯已落桌；不增加饮水、倒水或移杯事件。",
+            "两镜保持同侧轴线、阿遥画右和林叔画左；阿遥不抬眼，林叔看她的低垂面部，不构成互相对视。",
+            "不提前执行后续拉椅、转杯、推椅及车灯经过；本段第三杯不旋转。后续转杯幅度与杯柄朝向的几何歧义仍保留，进入相关段落时解决，不以本段方案替代确认。",
+            "禁止BGM、配乐和音乐，仅使用原台词、环境声与必要动作声音。",
+            "这是当前段导演讨论稿；作者自审不构成独立审查或用户确认，不输出Seedance最终提示词，不推进真实项目状态。常规本版本确认由WAIT_USER_APPROVAL门禁单独处理。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "总长18秒，两个镜头分别8.5秒与9.5秒；切点由重新伸手触发。",
+          "0—4秒完成最后一杯的落稳、迟松手和收回；3.5秒起林叔察觉，与收手动作部分重叠。",
+          "4—6秒林叔收住直接询问，6—7.8秒问‘水还热吗？’，不配手势。",
+          "8.5—9.6秒伸手触杯，9.6—11.8秒保持接触，11.8—13秒回答‘还热’。",
+          "13—18秒保留未收手的安静；13.8秒林叔才呼气，反应不与阿遥同步。时值用于动画排练，停顿中不补反复眨眼或重复手势。"
+        ],
+        "audio": {
+          "dialogue": [
+            "林叔：水还热吗？",
+            "阿遥：还热。"
+          ],
+          "ambience": [
+            "低而连续的厨房室内底噪，安静但不是突然抽空声音。"
+          ],
+          "sfx": [
+            "第三只陶瓷杯落桌的一声轻触，与3秒落稳同步。",
+            "问答之间自然可闻的轻微呼吸；林叔回答后的呼气不过度放大。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "先让观众在同一关系景里发现空位与林叔的察觉，再借阿遥重新伸手切近，使短答承载未结束的等待。手停住的时间比表情幅度更关键，不补缺席者身份，不把问答拍成解决问题。当前模型生成布局是可供确认的方案选择，无另需先行回答的本段实质问题；本版本的普通确认由独立确认门处理。",
+        "qc_passed": true,
+        "qc_review": {
+          "reviewer": "导演方案作者按冻结modules/09_QC_CHECKLIST.md逐项自审；非独立评审，未运行外部工具校验。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "阿遥保留空位，林叔试探交流而不说破，分别落实为落杯与改问水温。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "两人均写出由事件触发的唇部、下颌与目光变化，不用单一情绪标签。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "落杯有前倾、减速、迟松指和肩部收势；本段无爆发动作，不添加情绪高潮。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "林叔在摆杯时察觉，阿遥听问停住整理意图，林叔听答延迟呼气。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "察觉晚于落杯0.5秒，伸手晚于问完0.7秒，呼气晚于答完0.8秒。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "问话无独立手势，触杯在回答前开始并持续到回答之后。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "只强化手部停顿的可读性，未加入哭泣或夸张惊讶。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "第一镜客观呈现关系，第二镜半主观贴近阿遥的触杯迟疑。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "关系中全景接脸手中近景，无标准正反打循环。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "无POV、倾斜或极端机位；切近由角色伸手触发。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "本段没有攻击性动作高潮，触杯情绪重点由脸手同框保留。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "只呈现眼前两人与空位，不切缺席者或补回忆解释。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "回答后保留5秒固定镜头，允许接触持续而无新事件。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "阿遥始终桌右坐，林叔始终左侧靠门站，无拉椅或落座。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "两镜固定画左林叔、画右阿遥，第二镜左缘保留林叔衣袖。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "林叔按手、杯与空椅、阿遥脸的次序看；阿遥只看杯子，不新增对视。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "机位均在两人连线的桌前同侧。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "第三杯落桌与右手各阶段均有对应变化记录；前两杯及椅子起止文字完全相同，无仅称谓改变的伪动作。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "门左后、窗右后、桌后正中空椅作为方案生成锚点，两镜沿用，不冒充已有空间图。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "服装与袖口起止一致，无新增湿污、受伤或换装。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "登记没有AVAILABLE资产；未声称看图或引用不存在的图片。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "七项已确认无资产均在constraints明确标记MODEL_GENERATED并给出当前段约束。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "未沿用资产notes中过时的索取语句，没有重复索要素材。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "沉默者以察觉、停手、等待与延迟呼吸参与，安静保持明确目标。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "反应依信息接收顺序错开，不同步抬头、转身或松肩。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "镜头由动作接续分配；镜长虽接近，内部落杯、问话、触杯、回答和留白依事件安排，不作景别轮换。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "站坐高度不等，脸手偏置，衣袖自然切边，不做对称海报构图。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "落杯后迟松指、肩部延迟收势，触杯后未完成收手，避免每个动作干净结束。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "只在触杯起势切近，未设置镜头技巧配额。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "作者判断关系、动作接续与安静停顿可作为传统动画讨论稿；此判断不代表专家或独立审查通过。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "仅两句原台词、室内底噪、落杯及自然呼吸。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，constraints明确禁止BGM、配乐和音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      },
+      "qc_report": {
+        "passed": true,
+        "plan_hash": "771803e655012e00e305c0f135ca327d3e47ccfd6823c4f35dd184eb222ed03d",
+        "reviewer": "导演方案作者按冻结modules/09_QC_CHECKLIST.md逐项自审；非独立评审，未运行外部工具校验。",
+        "items": [
+          {
+            "id": "HARD",
+            "passed": true,
+            "evidence": "Schema、资产、时长、时间轴、动机、连续性、声音硬校验通过"
+          },
+          {
+            "id": "A01",
+            "passed": true,
+            "evidence": "阿遥保留空位，林叔试探交流而不说破，分别落实为落杯与改问水温。",
+            "source": "modules/09_QC_CHECKLIST.md:7"
+          },
+          {
+            "id": "A02",
+            "passed": true,
+            "evidence": "两人均写出由事件触发的唇部、下颌与目光变化，不用单一情绪标签。",
+            "source": "modules/09_QC_CHECKLIST.md:8"
+          },
+          {
+            "id": "A03",
+            "passed": true,
+            "evidence": "落杯有前倾、减速、迟松指和肩部收势；本段无爆发动作，不添加情绪高潮。",
+            "source": "modules/09_QC_CHECKLIST.md:9"
+          },
+          {
+            "id": "A04",
+            "passed": true,
+            "evidence": "林叔在摆杯时察觉，阿遥听问停住整理意图，林叔听答延迟呼气。",
+            "source": "modules/09_QC_CHECKLIST.md:10"
+          },
+          {
+            "id": "A05",
+            "passed": true,
+            "evidence": "察觉晚于落杯0.5秒，伸手晚于问完0.7秒，呼气晚于答完0.8秒。",
+            "source": "modules/09_QC_CHECKLIST.md:11"
+          },
+          {
+            "id": "A06",
+            "passed": true,
+            "evidence": "问话无独立手势，触杯在回答前开始并持续到回答之后。",
+            "source": "modules/09_QC_CHECKLIST.md:12"
+          },
+          {
+            "id": "A07",
+            "passed": true,
+            "evidence": "只强化手部停顿的可读性，未加入哭泣或夸张惊讶。",
+            "source": "modules/09_QC_CHECKLIST.md:13"
+          },
+          {
+            "id": "B01",
+            "passed": true,
+            "evidence": "第一镜客观呈现关系，第二镜半主观贴近阿遥的触杯迟疑。",
+            "source": "modules/09_QC_CHECKLIST.md:17"
+          },
+          {
+            "id": "B02",
+            "passed": true,
+            "evidence": "关系中全景接脸手中近景，无标准正反打循环。",
+            "source": "modules/09_QC_CHECKLIST.md:18"
+          },
+          {
+            "id": "B03",
+            "passed": true,
+            "evidence": "无POV、倾斜或极端机位；切近由角色伸手触发。",
+            "source": "modules/09_QC_CHECKLIST.md:19"
+          },
+          {
+            "id": "B04",
+            "passed": true,
+            "evidence": "本段没有攻击性动作高潮，触杯情绪重点由脸手同框保留。",
+            "source": "modules/09_QC_CHECKLIST.md:20"
+          },
+          {
+            "id": "B05",
+            "passed": true,
+            "evidence": "只呈现眼前两人与空位，不切缺席者或补回忆解释。",
+            "source": "modules/09_QC_CHECKLIST.md:21"
+          },
+          {
+            "id": "B06",
+            "passed": true,
+            "evidence": "回答后保留5秒固定镜头，允许接触持续而无新事件。",
+            "source": "modules/09_QC_CHECKLIST.md:22"
+          },
+          {
+            "id": "C01",
+            "passed": true,
+            "evidence": "阿遥始终桌右坐，林叔始终左侧靠门站，无拉椅或落座。",
+            "source": "modules/09_QC_CHECKLIST.md:26"
+          },
+          {
+            "id": "C02",
+            "passed": true,
+            "evidence": "两镜固定画左林叔、画右阿遥，第二镜左缘保留林叔衣袖。",
+            "source": "modules/09_QC_CHECKLIST.md:27"
+          },
+          {
+            "id": "C03",
+            "passed": true,
+            "evidence": "林叔按手、杯与空椅、阿遥脸的次序看；阿遥只看杯子，不新增对视。",
+            "source": "modules/09_QC_CHECKLIST.md:28"
+          },
+          {
+            "id": "C04",
+            "passed": true,
+            "evidence": "机位均在两人连线的桌前同侧。",
+            "source": "modules/09_QC_CHECKLIST.md:29"
+          },
+          {
+            "id": "C05",
+            "passed": true,
+            "evidence": "第三杯落桌与右手各阶段均有对应变化记录；前两杯及椅子起止文字完全相同，无仅称谓改变的伪动作。",
+            "source": "modules/09_QC_CHECKLIST.md:30"
+          },
+          {
+            "id": "C06",
+            "passed": true,
+            "evidence": "门左后、窗右后、桌后正中空椅作为方案生成锚点，两镜沿用，不冒充已有空间图。",
+            "source": "modules/09_QC_CHECKLIST.md:31"
+          },
+          {
+            "id": "C07",
+            "passed": true,
+            "evidence": "服装与袖口起止一致，无新增湿污、受伤或换装。",
+            "source": "modules/09_QC_CHECKLIST.md:32"
+          },
+          {
+            "id": "D01",
+            "passed": true,
+            "evidence": "登记没有AVAILABLE资产；未声称看图或引用不存在的图片。",
+            "source": "modules/09_QC_CHECKLIST.md:36"
+          },
+          {
+            "id": "D02",
+            "passed": true,
+            "evidence": "七项已确认无资产均在constraints明确标记MODEL_GENERATED并给出当前段约束。",
+            "source": "modules/09_QC_CHECKLIST.md:37"
+          },
+          {
+            "id": "D03",
+            "passed": true,
+            "evidence": "未沿用资产notes中过时的索取语句，没有重复索要素材。",
+            "source": "modules/09_QC_CHECKLIST.md:38"
+          },
+          {
+            "id": "E01",
+            "passed": true,
+            "evidence": "沉默者以察觉、停手、等待与延迟呼吸参与，安静保持明确目标。",
+            "source": "modules/09_QC_CHECKLIST.md:42"
+          },
+          {
+            "id": "E02",
+            "passed": true,
+            "evidence": "反应依信息接收顺序错开，不同步抬头、转身或松肩。",
+            "source": "modules/09_QC_CHECKLIST.md:43"
+          },
+          {
+            "id": "E03",
+            "passed": true,
+            "evidence": "镜头由动作接续分配；镜长虽接近，内部落杯、问话、触杯、回答和留白依事件安排，不作景别轮换。",
+            "source": "modules/09_QC_CHECKLIST.md:44"
+          },
+          {
+            "id": "E04",
+            "passed": true,
+            "evidence": "站坐高度不等，脸手偏置，衣袖自然切边，不做对称海报构图。",
+            "source": "modules/09_QC_CHECKLIST.md:45"
+          },
+          {
+            "id": "E05",
+            "passed": true,
+            "evidence": "落杯后迟松指、肩部延迟收势，触杯后未完成收手，避免每个动作干净结束。",
+            "source": "modules/09_QC_CHECKLIST.md:46"
+          },
+          {
+            "id": "E06",
+            "passed": true,
+            "evidence": "只在触杯起势切近，未设置镜头技巧配额。",
+            "source": "modules/09_QC_CHECKLIST.md:47"
+          },
+          {
+            "id": "E07",
+            "passed": true,
+            "evidence": "作者判断关系、动作接续与安静停顿可作为传统动画讨论稿；此判断不代表专家或独立审查通过。",
+            "source": "modules/09_QC_CHECKLIST.md:48"
+          },
+          {
+            "id": "F01",
+            "passed": true,
+            "evidence": "仅两句原台词、室内底噪、落杯及自然呼吸。",
+            "source": "modules/09_QC_CHECKLIST.md:52"
+          },
+          {
+            "id": "F02",
+            "passed": true,
+            "evidence": "audio.bgm为FORBIDDEN，constraints明确禁止BGM、配乐和音乐。",
+            "source": "modules/09_QC_CHECKLIST.md:53"
+          }
+        ]
+      },
+      "approval": {
+        "user_text": "确认",
+        "plan_revision": 3,
+        "plan_hash": "771803e655012e00e305c0f135ca327d3e47ccfd6823c4f35dd184eb222ed03d",
+        "at": "2026-09-13T12:13:54.693516+00:00"
+      },
+      "final_prompt": {
+        "segment_id": "S01",
+        "duration_sec": 18,
+        "one_line_goal": "通过第三只杯子揭示被保留的位置，让林叔避开点破的问话与阿遥触杯后的回答，共同建立尚未结束的等待。",
+        "assets": [],
+        "model_generated_items": [
+          "character_ayao：character_ayao：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "character_linshu：character_linshu：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "scene_kitchen：scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_three_cups：prop_three_cups：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_table_chairs：prop_table_chairs：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "blocking_kitchen：blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "style_reference：style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "scene_lock": [
+          "原剧本事实：阿遥桌右坐，林叔左侧靠门站，第三只杯子对应正中空椅。",
+          "门左后、窗右后与三张椅子的具体布局属于当前方案的模型生成设定，并非已审阅的图片空间真值。两镜保持一致。",
+          "靠门椅子与正中空椅分开；本段所有椅子固定，起止快照采用完全相同的称谓。",
+          "初始 characters.阿遥.position：坐在桌右侧椅子上",
+          "初始 characters.阿遥.costume：素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+          "初始 characters.阿遥.right_hand：右手握第三只杯子，位于桌右上方",
+          "初始 characters.阿遥.left_hand：左手留在腿上",
+          "初始 characters.林叔.position：站在桌左侧靠门处，未接触靠门椅子",
+          "初始 characters.林叔.costume：素色长袖外衫，无新增污渍或损伤",
+          "初始 characters.林叔.hands：双手自然垂在身侧",
+          "初始 scene.layout：方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+          "初始 scene.time：傍晚厨房",
+          "初始 props.cup_one：桌右阿遥面前，杯底接触桌面",
+          "初始 props.cup_two：桌左靠门椅子前，杯底接触桌面",
+          "初始 props.cup_three：由阿遥右手握持于桌右上方，杯柄朝正中空椅方向",
+          "初始 props.chairs：阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动",
+          "初始 axis：两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+          "初始 lighting：右后窗外傍晚柔光，室内低反差，无光线突变"
+        ],
+        "performances": {
+          "阿遥": {
+            "emotion_curve": [
+              "专注于摆杯的日常秩序",
+              "听见问话，整理动作停住",
+              "触杯确认后简短回答，仍不离开杯子"
+            ],
+            "action_chain": "开场第一、第二只杯子已经摆定，承接摆杯动作的最后一只。0—3秒右手把第三只杯子从桌右移至正中空椅子前，接近桌面时减速；杯底落稳后指腹晚一点松开。3—4秒右手收回自己杯子旁。听问话时不追加整理。问完约0.7秒，右手重新伸向第三只杯沿，指腹轻搭，原想离开的动作停在尚未抬指之前；停留后说‘还热’，到段尾仍接触杯沿，不转杯。",
+            "weight_and_body": "坐姿支点始终在椅面，摆杯时胸口随前臂小幅前倾，杯底落稳后肩部慢于手腕松下。触杯时只让前臂和少量胸腔前移，不突然全身扑向桌面。左手留在腿上，双脚不换位。",
+            "gaze_and_head": "眼睛跟随第三只杯子的落点，头部稍后低下。听问话时视线停在杯沿，触杯时眼睛先找到接触点；回答仍看杯子，不抬眼与林叔对视。",
+            "expression_change": "摆杯时唇部自然闭合；听到问话后下唇轻压、眨眼间隔拉长；摸到杯沿后下颌稍松，短暂开口回答；说完嘴唇合拢，眉间不夸张收紧，不补哭泣或释然微笑。",
+            "silent_reaction": "林叔开口时，原本将继续收拢的右手停止，呼吸短暂变浅；回答后的沉默继续由指腹停留与低垂视线承担，不以重复小动作填空。",
+            "reaction_delay_sec": 0.7
+          },
+          "林叔": {
+            "emotion_curve": [
+              "安静看她摆杯",
+              "认出杯子与空椅子的对应，收住将要说的话",
+              "改问水温，听完不追问"
+            ],
+            "action_chain": "站在左侧靠门处，不碰椅子。第三只杯子落稳约0.5秒后，目光从她的手移到杯子及其后空椅；嘴唇微分但不发声，随后轻合。视线转回她低着的脸，6—7.8秒平常地问‘水还热吗？’。问完保留位置，等她触杯和回答；答完约0.8秒才缓慢呼气，不点头示意事情已经解决。",
+            "weight_and_body": "两脚维持站位，重心稍偏靠门侧腿。察觉空位时胸腔原有的前倾趋向停止，双臂自然下垂，不抱胸、不插入劝慰手势；回答后仅肩部随呼气略松。",
+            "gaze_and_head": "先看落杯的手，再看杯与空椅的对应，眼睛先移、头部小幅跟随；问话前把目光落回阿遥的脸，之后不追迫她的视线。",
+            "expression_change": "起初眼周松弛；发现第三只杯子时目光停住，嘴唇微分；没有说破，唇线收平；问水时眉心稍松，回答后保留关注，不变成宽慰的笑脸。",
+            "silent_reaction": "阿遥触杯不马上答时，他不催促、不替她接话；在她说完后迟一点呼气，以延迟松肩回应，而不是与她同步动作。",
+            "reaction_delay_sec": 0.5
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 8.5,
+            "subjectivity": "objective",
+            "framing": "略高于坐姿眼高的中全景，保留林叔站姿、阿遥坐姿、桌面三杯与正中空椅椅背。",
+            "camera": "机位在桌子前侧偏阿遥一端，朝后墙拍摄；以此镜定义画左为门与林叔、画右为阿遥。固定机位，不越过两人连线。",
+            "composition": "阿遥占右侧较低位置，林叔在左侧靠门的较高位置；空椅位于桌后中央，但不做对称中心肖像。第三杯与空椅有清楚可读的前后关系。",
+            "movement": "相机固定，允许落杯后观众自行把注意力转向林叔，不替目光运动推镜。",
+            "foreground": "桌前沿形成低位前景，不遮杯底落点；不用额外装饰挡住关键关系。",
+            "action": "0—3秒阿遥完成第三只杯子的摆放，第一、第二只已在各自位置；3—4秒迟松手再收回。林叔在落杯后0.5秒察觉，眼睛经过空椅，再回到阿遥脸上，欲言而止。6—7.8秒问水，阿遥不抬头，收手后的细小整理意图停住。8.5秒她开始重新抬起右手。",
+            "fov": "约40mm全画幅等效视角，桌面关系可读，无夸张透视。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 8.5,
+            "end_sec": 18,
+            "subjectivity": "semi_subjective",
+            "framing": "阿遥脸与右手同框的中近景，保留第三杯及其后空椅椅背的一段，不只拍杯子。",
+            "camera": "在上一镜轴线同侧向桌边靠近，机位高度略降以同时看清脸和杯沿；阿遥仍在画右，林叔的衣袖边缘在画左。",
+            "composition": "阿遥的脸在右上，触杯手在偏中下方；空椅轮廓留在杯后，左缘林叔衣袖自然切边。焦点覆盖眼睛与手的阅读需要，不用突兀焦点转移制造揭示。",
+            "movement": "切入后固定，既不因回答推近，也不在停顿中绕拍。",
+            "foreground": "林叔衣袖仅在左缘窄幅入画，不遮阿遥的脸与第三杯；衣袖随自然呼吸微动。",
+            "action": "承接右手抬起，8.5—9.6秒阿遥眼睛先落到杯沿接触点，前臂跟随，9.6秒指腹轻搭杯沿。9.6—11.8秒手停住，林叔在左缘保持站立，不催促。11.8—13秒阿遥低头说‘还热’，指腹仍接触。约13.8秒林叔缓缓呼气，衣袖及肩线仅有细微回落。余下时间停在阿遥脸手关系上；不转杯、不拉椅。",
+            "fov": "约55mm全画幅等效视角，避免手部近大远小失真。"
+          }
+        ],
+        "timing": [
+          "总长18秒，两个镜头分别8.5秒与9.5秒；切点由重新伸手触发。",
+          "0—4秒完成最后一杯的落稳、迟松手和收回；3.5秒起林叔察觉，与收手动作部分重叠。",
+          "4—6秒林叔收住直接询问，6—7.8秒问‘水还热吗？’，不配手势。",
+          "8.5—9.6秒伸手触杯，9.6—11.8秒保持接触，11.8—13秒回答‘还热’。",
+          "13—18秒保留未收手的安静；13.8秒林叔才呼气，反应不与阿遥同步。时值用于动画排练，停顿中不补反复眨眼或重复手势。"
+        ],
+        "audio": {
+          "dialogue": [
+            "林叔：水还热吗？",
+            "阿遥：还热。"
+          ],
+          "ambience": [
+            "低而连续的厨房室内底噪，安静但不是突然抽空声音。"
+          ],
+          "sfx": [
+            "第三只陶瓷杯落桌的一声轻触，与3秒落稳同步。",
+            "问答之间自然可闻的轻微呼吸；林叔回答后的呼气不过度放大。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "constraints": [
+          "character_ayao、character_linshu、scene_kitchen、prop_three_cups、prop_table_chairs、blocking_kitchen、style_reference均为MODEL_GENERATED；用户已确认无资产，不再索取，不伪造图片引用或视觉审阅。",
+          "角色按原剧情功能生成，商业动画造型中使用清楚的手部轮廓和克制表情；不从称呼新增亲属设定，两镜保持同一外观、服装与身体比例。",
+          "三只杯子采用手掌可握的带柄陶瓷杯尺度，稳定保留数量、落点及第三杯朝向；不额外摆放缺席者照片或身份线索。",
+          "开场承接摆三杯的最后一个动作，前两杯已落桌；不增加饮水、倒水或移杯事件。",
+          "两镜保持同侧轴线、阿遥画右和林叔画左；阿遥不抬眼，林叔看她的低垂面部，不构成互相对视。",
+          "不提前执行后续拉椅、转杯、推椅及车灯经过；本段第三杯不旋转。后续转杯幅度与杯柄朝向的几何歧义仍保留，进入相关段落时解决，不以本段方案替代确认。",
+          "禁止BGM、配乐和音乐，仅使用原台词、环境声与必要动作声音。",
+          "这是当前段导演讨论稿；作者自审不构成独立审查或用户确认，不输出Seedance最终提示词，不推进真实项目状态。常规本版本确认由WAIT_USER_APPROVAL门禁单独处理。",
+          "禁止 BGM；禁止配乐；禁止背景音乐；不要自动生成音乐。",
+          "3 秒，props.cup_three：由阿遥右手握持于桌右上方，杯柄朝正中空椅方向 → 桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向。",
+          "3 秒，characters.阿遥.right_hand：右手握第三只杯子，位于桌右上方 → 右手仍扶着已经落桌的第三只杯子。",
+          "4 秒，characters.阿遥.right_hand：右手仍扶着已经落桌的第三只杯子 → 右手收回自己杯子旁。",
+          "8.5 秒，characters.阿遥.right_hand：右手收回自己杯子旁 → 右手抬起，伸向第三只杯沿。",
+          "9.6 秒，characters.阿遥.right_hand：右手抬起，伸向第三只杯沿 → 右手指腹轻搭第三只杯沿，未收回。",
+          "结束 characters.阿遥.position：坐在桌右侧椅子上",
+          "结束 characters.阿遥.costume：素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+          "结束 characters.阿遥.right_hand：右手指腹轻搭第三只杯沿，未收回",
+          "结束 characters.阿遥.left_hand：左手留在腿上",
+          "结束 characters.林叔.position：站在桌左侧靠门处，未接触靠门椅子",
+          "结束 characters.林叔.costume：素色长袖外衫，无新增污渍或损伤",
+          "结束 characters.林叔.hands：双手自然垂在身侧",
+          "结束 scene.layout：方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+          "结束 scene.time：傍晚厨房",
+          "结束 props.cup_one：桌右阿遥面前，杯底接触桌面",
+          "结束 props.cup_two：桌左靠门椅子前，杯底接触桌面",
+          "结束 props.cup_three：桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向",
+          "结束 props.chairs：阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动",
+          "结束 axis：两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+          "结束 lighting：右后窗外傍晚柔光，室内低反差，无光线突变"
+        ]
+      },
+      "completed": true
+    },
+    {
+      "segment_id": "S02",
+      "estimated_duration_sec": 24,
+      "dramatic_goal": "完整呈现林叔以半拉椅子试探、阿遥不回应、林叔收回邀请的关系变化，并以两人不追看车灯收束为共同等待。",
+      "emotion_curve": [
+        "拉椅至半途，交流的可能使张力集中",
+        "阿遥不抬眼而转杯，邀请悬置",
+        "林叔推回椅子，试探转为尊重与陪伴",
+        "灯影经过而无人追看，等待保持未解决"
+      ],
+      "start_content": "林叔拉开靠门的椅子，只拉到一半，等她抬眼。",
+      "end_content": "窗外有一辆车经过，灯影越过桌面，两人谁也没去看。",
+      "required_assets": [
+        "character_ayao",
+        "character_linshu",
+        "scene_kitchen",
+        "prop_three_cups",
+        "prop_table_chairs",
+        "blocking_kitchen",
+        "style_reference",
+        "vehicle_passing_car"
+      ],
+      "complexity_notes": "两人、单一场景；半拉椅子、等待回应、未获回应、推回椅子构成完整动作与关系单元，不从中拆开。车灯经过作为同一等待状态的尾声，无需新增车辆机位。延续上一段人物位置、三杯与空椅子的对应关系及触杯状态；靠门椅子不擅自与正中空椅子合并。转杯小半圈且杯柄仍朝空椅子的动作几何留待当前段设计时澄清，不在地图阶段改写。所列资产均为模型生成。",
+      "asset_gate_passed": true,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "林叔拉开靠门的椅子，只拉到一半，等她抬眼。阿遥没有抬眼，把第三只杯子转了小半圈，杯柄仍朝空椅子。林叔把椅子轻轻推回去，站着陪她等。窗外有一辆车经过，灯影越过桌面，两人谁也没去看。",
+      "asset_snapshot": {
+        "assets": [
+          {
+            "asset_id": "character_ayao",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供阿遥已有设定图或多角度图，确认年龄感、体型、发型、服装与手部表现条件；没有可直接说明‘没有’。目前未收到或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_ayao：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_linshu",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供林叔已有设定图或多角度图，确认年龄感、身高差、体型与服装轮廓；没有可直接说明‘没有’。不由称呼推定具体亲属身份。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_linshu：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "scene_kitchen",
+            "category": "scene",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供厨房总览、方向图或场景母图，重点确认门窗、桌椅、通道、傍晚光线与窗外道路关系；没有可直接说明‘没有’。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_three_cups",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供三只杯子的已有资产，尤其第三只杯子的杯柄、杯沿、尺度与识别特征；没有可直接说明‘没有’。需另确认转动小半圈后杯柄仍朝空椅子的具体动作含义。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_three_cups：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_table_chairs",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供桌椅已有资产，可包含在场景图中，无需重复提供；需核对正中空椅子和靠门椅子的关系，以及拉椅空间。没有可直接说明‘没有’。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_table_chairs：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "blocking_kitchen",
+            "category": "blocking",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "若有站位图、机位图或Blender Clay Render，请提供；没有可直接说明‘没有’。现阶段未声明必有此类资产，图件缺失本身不阻塞，但人物、椅子与门窗的空间歧义仍需确认。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "style_reference",
+            "category": "style",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有风格参考、Style Bible或风格LoRA说明；没有可直接说明‘没有’。默认强表演原则需服从本场克制的情绪，不代表已确认具体美术外观。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "vehicle_passing_car",
+            "category": "vehicle",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "经过车辆仅通过窗外经过及桌面灯影发挥剧情作用。若有现成资产可提供；本阶段不要求车辆外观图，不因缺失阻塞。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "vehicle_passing_car：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          }
+        ]
+      },
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-09-13T12:00:45.550539+00:00",
+      "action": "create",
+      "profile": 30
+    },
+    {
+      "at": "2026-09-13T12:00:45.667750+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T12:02:16.715359+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T12:02:16.719061+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T12:02:16.727738+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_ayao",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_ayao：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.732765+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_linshu",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_linshu：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.738251+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "scene_kitchen",
+      "user_text": "让模型生成",
+      "constraints": [
+        "scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.743440+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_three_cups",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_three_cups：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.748851+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_table_chairs",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_table_chairs：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.754650+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "blocking_kitchen",
+      "user_text": "让模型生成",
+      "constraints": [
+        "blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.760078+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style_reference",
+      "user_text": "让模型生成",
+      "constraints": [
+        "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.765599+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "vehicle_passing_car",
+      "user_text": "让模型生成",
+      "constraints": [
+        "vehicle_passing_car：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T12:02:16.770706+00:00",
+      "action": "close_asset_decision",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T12:02:16.778094+00:00",
+      "action": "finish_asset_review",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T12:02:59.809111+00:00",
+      "action": "map_segments",
+      "segment": 1
+    },
+    {
+      "at": "2026-09-13T12:03:00.074572+00:00",
+      "action": "check_segment_assets",
+      "segment": 1,
+      "pending": []
+    },
+    {
+      "at": "2026-09-13T12:06:12.637659+00:00",
+      "action": "submit_plan",
+      "segment": 1,
+      "user_modification": null,
+      "revision_reason": null,
+      "plan_revision": 1,
+      "plan_hash": "a9a47b53a83d6d2217dec02c7b93fbafb91e3c96e455322166090f13cf39b29d",
+      "plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "通过第三只杯子揭示被保留的位置，让林叔避开点破的问话与阿遥触杯后的回答，共同建立尚未结束的等待。",
+        "emotion_curve": [
+          "日常安静，第三只杯子使空位显得有意",
+          "林叔察觉却不点破，关照中带着试探",
+          "阿遥触杯停留后回答，牵挂显露但仍未说破"
+        ],
+        "subtext": {
+          "阿遥": "把位置摆好，就暂时不必承认等待可能落空；回答水温，不解释第三只杯子。",
+          "林叔": "我看见你留的位置了，但由你决定要不要谈；先用一句日常问话保持联系。"
+        },
+        "performance": {
+          "阿遥": {
+            "goal": "摆好第三只杯子，保留空位，并用最短的回答维持日常。",
+            "subtext": "只要杯子还放在那里，等待就还可以继续。",
+            "emotion_curve": [
+              "专注摆杯，动作熟悉",
+              "问话传来，手先停一下",
+              "借触杯确认水温，回答后仍舍不得离开"
+            ],
+            "action_chain": "开场第一、第二只杯已摆定，右手握着第三只杯柄，将杯子送至正中空椅子前。落桌前腕部减速，杯底接触后指腹迟半拍松开，右手退到杯旁桌面。林叔问话结束后停约0.7秒，眼睛停在第三只杯沿，右手从桌面轻抬，食指与中指指腹触到外侧杯沿；手指本欲离开又停住。保持接触说‘还热’，说完不收手。",
+            "weight_and_body": "始终坐在桌右，臀部不离椅，左前臂安放桌沿。放杯时右肩随前臂略前送，落杯后胸腔缓慢回稳；触杯只需前臂短距离伸出，不整个人扑向杯子。克制动作中保留腕部减速和肩部迟到的收势。",
+            "gaze_and_head": "起初眼睛随第三只杯落点移动，头部稍后低转。听问话不看林叔，眼睛先落到杯沿，头维持低垂；回答时也不抬眼。",
+            "expression_change": "摆杯时嘴唇自然合拢；听见问话，视线停住、下唇轻压，呼吸暂缓；触到杯沿后下颌松开一点，低声答完，嘴唇重新合拢，眉眼不作解释性的悲伤夸张。",
+            "silent_reaction": "林叔说话时右手停在杯旁，原本准备结束摆放的动作没有继续；她以延迟触杯回应，未以点头或对视接话。",
+            "reaction_delay_sec": 0.7
+          },
+          "林叔": {
+            "goal": "确认阿遥的状态，同时避免直接指出空位。",
+            "subtext": "我愿意听，但不催你说。",
+            "emotion_curve": [
+              "注意到杯子对应空椅子",
+              "收住点破的冲动",
+              "把关切压进普通问话，接受简短回应"
+            ],
+            "action_chain": "站在左侧靠门处，第三只杯落稳后约0.5秒，眼睛才从摆杯的手移向杯子与空椅子的对应关系。嘴唇稍分，原本将要开口的气息停住；随后目光移向阿遥低垂的脸，头部小幅跟随，轻声问‘水还热吗？’。听回答时不前倾追问，约0.8秒后缓慢呼出一口气，下颌放松，双脚留在原地。",
+            "weight_and_body": "两脚自然分担站立重量，双臂垂在身侧。发现第三只杯时肩背短暂收住，问话时呼气使肩部略松；不拉椅、不迈步、不增加手势。",
+            "gaze_and_head": "先看杯与空位，再看阿遥的脸；眼球移动先于头部，头只转到足以看清她，不索求她回望。回答后视线仍留在她身上。",
+            "expression_change": "初始面容松弛；察觉空位后上眼睑略抬、嘴唇微分；开口前嘴角重新收平，让语气保持日常。听到‘还热’后停一拍，下颌与眼周慢慢松下来，不露出如释重负的笑。",
+            "silent_reaction": "摆杯时逐渐读懂空位；阿遥触杯和回答时观察她没有收回的手，但不作新的头部转动，保留余光中的信息，呼吸稍迟才恢复。",
+            "reaction_delay_sec": 0.8
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 9,
+            "purpose": "在同一空间内看见第三只杯子对应空位，以及林叔选择不点破的过程。",
+            "subjectivity": "objective",
+            "emotional_alignment": "同时体谅阿遥的保留与林叔的谨慎，不替缺席者解释身份。",
+            "viewer_experience": "先读懂桌上有三个人的位置，再发现站着的人已经注意到，却问了另一件事。",
+            "framing": "双人中全景，保留阿遥坐姿、林叔站姿、桌面三杯和正中空椅子椅背。",
+            "camera": "机位设在桌前侧，朝后方空椅子方向，略高于坐姿眼位以看清杯子落点；保持在两人连线的前侧。",
+            "composition": "阿遥在画面右侧，林叔在左侧靠门，正中空椅子在两人间偏后；空位是关系中的间隔，不以整齐对称构成纪念式画面。",
+            "movement": "固定机位，不推向第三只杯；林叔的察觉发生在同一画面中。",
+            "foreground": "桌前缘占少量下沿，不遮挡右手和第三只杯的接触。",
+            "action": "0—3.2秒，阿遥将右手中的第三只杯摆到正中空椅子前，杯柄朝空椅子；第一、第二只杯已在各自位置。3.7秒林叔才看清空位关系，阿遥4.2秒松手退至杯旁。林叔5.4秒把目光转向阿遥，嘴唇欲动又停，6.3—8.1秒问‘水还热吗？’。问完继续留在双人画面，8.8秒阿遥的右手开始抬起。",
+            "cut_reason": "9秒在阿遥抬手途中切近，动作方向和手形接续；问题已经送出，观众此刻需要看到她如何选择回答。",
+            "motivation": "先用完整关系画面让空位自行成立，再由阿遥实际发生的动作引出靠近，避免提前替观众宣布杯子的重要性。",
+            "fov": "约40mm全画幅等效，避免广角拉大人物与空位的距离。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 9,
+            "end_sec": 18,
+            "purpose": "让触杯后不收手的时间承担回答之外的牵挂。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "靠近阿遥的迟疑，同时保留林叔没有催促的存在。",
+            "viewer_experience": "能同时看到低垂的脸和停住的手，听到短回答后仍有时间意识到她没有结束触碰。",
+            "framing": "阿遥胸上与桌面的近景，脸、右前臂、第三只杯沿均清晰；背景保留正中空椅子的一段椅背。",
+            "camera": "从前一机位向阿遥侧靠近，仍在原轴线前侧，视线略俯桌面；不采用杯子极端特写。",
+            "composition": "阿遥脸在右上，右手和第三只杯在中下，空椅背在后方偏中；左边缘留少量林叔衣袖作为空间锚点，不要求把他完整收入。",
+            "movement": "固定，切入时接续手向杯沿的短距离移动，触碰后不再推近。",
+            "foreground": "左边缘林叔衣袖轻微虚化且静止，不遮脸或杯柄；不用人为掠过制造遮挡。",
+            "action": "接上抬手，10.2秒阿遥右手食指、中指触到第三只杯的外侧杯沿。指腹轻停，未向杯内探入；12.4—13.2秒低声说‘还热’。嘴唇合拢，手仍停住。林叔保持原位，14秒左右呼气，边缘衣袖随肩部放松略落；阿遥不抬眼，镜头留至18秒。",
+            "cut_reason": "以回答后的静止接触结束本段，保留下一段可接续的身体状态；不提前表现拉椅或车灯经过。",
+            "motivation": "把脸和手留在一个画面，允许语言已经结束、动作却没有结束的差异被看见，避免用反打替沉默作结。",
+            "fov": "约55mm全画幅等效，中等景深兼顾脸与手，空椅背仍可辨认。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "阿遥": {
+                "position": "桌右坐着，左前臂在桌沿，服装为素色长袖且袖口不遮手指",
+                "right_hand": "握第三只杯柄，杯底悬于目标落点上方",
+                "gaze": "低头看第三只杯"
+              },
+              "林叔": {
+                "position": "桌左靠门站着，双脚不移动，穿素色长袖外套",
+                "gaze": "看阿遥摆杯的右手"
+              }
+            },
+            "scene": {
+              "layout": "本方案以镜头看向桌后方为左右参照：门在左后，阿遥坐桌右，正中空椅子在桌后中央，靠门椅子另设在桌左；窗在右侧墙",
+              "time": "傍晚厨房，连续时间"
+            },
+            "props": {
+              "cup_one": "桌右阿遥位置前，落桌静止",
+              "cup_two": "桌左靠门椅子位置前，落桌静止",
+              "cup_three": "阿遥右手持柄，位于正中空椅子前的桌面落点上方，杯柄朝空椅子",
+              "chairs": "共三把：阿遥座椅、正中空椅子、桌左靠门椅子；均静止"
+            },
+            "axis": "阿遥与林叔的连线为人物轴线，两镜均在靠桌前缘一侧，阿遥画右、林叔画左",
+            "lighting": "右侧窗的傍晚柔光持续照入，左侧门框为较暗背景，光向和亮度不跳变"
+          },
+          "end": {
+            "characters": {
+              "阿遥": {
+                "position": "桌右坐着，左前臂在桌沿，服装为素色长袖且袖口不遮手指",
+                "right_hand": "食指与中指指腹停在第三只杯外侧杯沿",
+                "gaze": "低头看第三只杯"
+              },
+              "林叔": {
+                "position": "桌左靠门站着，双脚不移动，穿素色长袖外套",
+                "gaze": "看阿遥低垂的脸"
+              }
+            },
+            "scene": {
+              "layout": "本方案以镜头看向桌后方为左右参照：门在左后，阿遥坐桌右，正中空椅子在桌后中央，靠门椅子另设在桌左；窗在右侧墙",
+              "time": "傍晚厨房，连续时间"
+            },
+            "props": {
+              "cup_one": "桌右阿遥位置前，落桌静止",
+              "cup_two": "桌左靠门椅子位置前，落桌静止",
+              "cup_three": "正中空椅子前落桌静止，杯柄朝空椅子",
+              "chairs": "共三把：阿遥座椅子、正中空椅子、桌左靠门椅子；均静止"
+            },
+            "axis": "阿遥与林叔的连线为人物轴线，两镜均在靠桌前缘一侧，阿遥画右、林叔画左",
+            "lighting": "右侧窗的傍晚柔光持续照入，左侧门框为较暗背景，光向和亮度不跳变"
+          },
+          "changes": [
+            {
+              "path": "props.cup_three",
+              "before": "阿遥右手持柄，位于正中空椅子前的桌面落点上方，杯柄朝空椅子",
+              "after": "正中空椅子前落桌静止，杯柄朝空椅子",
+              "at_sec": 3.2,
+              "shot_id": "S01_01",
+              "reason": "第三只杯底接触桌面，位置与朝向自此固定。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "握第三只杯柄，杯底悬于目标落点上方",
+              "after": "第三只杯已落桌，右手仍轻握杯柄",
+              "at_sec": 3.2,
+              "shot_id": "S01_01",
+              "reason": "落杯后暂不松手，消化动作余势。"
+            },
+            {
+              "path": "characters.林叔.gaze",
+              "before": "看阿遥摆杯的右手",
+              "after": "看第三只杯与正中空椅子的对应位置",
+              "at_sec": 3.7,
+              "shot_id": "S01_01",
+              "reason": "杯子落定半秒后才读出被保留的位置。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "第三只杯已落桌，右手仍轻握杯柄",
+              "after": "松开杯柄，右手退到第三只杯旁桌面",
+              "at_sec": 4.2,
+              "shot_id": "S01_01",
+              "reason": "手指释放杯柄，手退回短距离。"
+            },
+            {
+              "path": "characters.林叔.gaze",
+              "before": "看第三只杯与正中空椅子的对应位置",
+              "after": "看阿遥低垂的脸",
+              "at_sec": 5.4,
+              "shot_id": "S01_01",
+              "reason": "把对空位的察觉收回，转向可以日常问候的人。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "松开杯柄，右手退到第三只杯旁桌面",
+              "after": "右手从杯旁桌面抬起，伸向第三只杯外侧杯沿",
+              "at_sec": 8.8,
+              "shot_id": "S01_01",
+              "reason": "问话结束约0.7秒后开始以触杯回应。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手从杯旁桌面抬起，伸向第三只杯外侧杯沿",
+              "after": "食指与中指指腹停在第三只杯外侧杯沿",
+              "at_sec": 10.2,
+              "shot_id": "S01_02",
+              "reason": "匹配切镜后的手部动作，触杯并保持至段尾。"
+            },
+            {
+              "path": "props.chairs",
+              "before": "共三把：阿遥座椅、正中空椅子、桌左靠门椅子；均静止",
+              "after": "共三把：阿遥座椅子、正中空椅子、桌左靠门椅子；均静止",
+              "at_sec": 18,
+              "shot_id": "S01_02",
+              "reason": "仅统一座椅称谓，不发生任何物理移动。"
+            }
+          ],
+          "scene_lock": [
+            "原剧本空间事实优先：阿遥桌右坐、林叔左侧靠门站、正中有空椅子。",
+            "门窗精确位置和三椅布局为无图条件下的当前方案设定，不声称来自已审阅资产。",
+            "两个镜头维持门左后、窗右侧、正中空椅子与第三只杯相对应的关系。"
+          ],
+          "constraints": [
+            "三只杯始终存在；第三只杯不转动、不换位，不添加缺席者照片或身份线索。",
+            "林叔全段不坐、不拉椅，阿遥不抬眼；本段不出现车灯经过。",
+            "所有资产均为MODEL_GENERATED：character_ayao、character_linshu、scene_kitchen、prop_three_cups、prop_table_chairs、blocking_kitchen、style_reference；无图片审阅或外部引用，不重复索取。",
+            "角色外观采用商业动画的清楚轮廓，克制表情幅度；阿遥年龄与双方具体亲属关系不作剧情推定。杯为单柄日用陶瓷杯，第三只距阿遥右手自然伸臂可及。",
+            "禁止BGM、配乐及音乐；内部作者自审不等于独立评审。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "0—4.2秒完成第三只杯的落桌与迟到松手；开场以已摆好的前两杯交代动作链前部。",
+          "3.7—6.3秒林叔从看见空位到收住直问，变化与阿遥收手重叠。",
+          "6.3—8.1秒林叔问话，8.8秒阿遥才抬手；9秒动作中切镜。",
+          "10.2秒触沿，12.4—13.2秒回答；剩余4.8秒保留未收回的手和没有追问的陪伴。",
+          "总长18秒，采用30秒档；两镜9秒与9秒源于问话到触杯的切点，不以景别轮换拆碎停顿。"
+        ],
+        "audio": {
+          "dialogue": [
+            "林叔：水还热吗？",
+            "阿遥：还热。"
+          ],
+          "ambience": [
+            "低而持续的厨房室内底噪，保持傍晚的安静，不添加引人注意的窗外事件。"
+          ],
+          "sfx": [
+            "3.2秒陶瓷杯底轻触木桌，短而不夸张。",
+            "林叔问前收住的气息与回答后轻微呼气，仅在自然可闻范围保留。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "只用两镜完成从看见空位到体会触杯停留的转变。先让人物和杯子共同交代关系，再靠近阿遥的脸与手，让未完成的收手比额外台词更清楚。资产门已按确认无资产放行；这是待讨论的当前段方案，不是最终生成提示词。",
+        "qc_passed": false,
+        "qc_review": {
+          "reviewer": "导演方案作者依据冻结09清单逐项自审，非独立评审",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "两人分别维护空位与谨慎接近，目标和潜台词均落实到摆杯、问水及未追问。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "阿遥下唇轻压到下颌松开，林叔嘴唇微分到收平，均由具体事件触发。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "落杯有腕部减速、指腹延迟释放和肩部收势；本段没有需爆发的高潮动作。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "林叔在摆杯时察觉，阿遥听问时停手；回答后林叔延迟呼气。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "林叔落杯后0.5秒察觉，阿遥问完0.7秒抬手，林叔答完0.8秒放松。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "触杯先于回答并跨越回答延续到段尾；问话不配独立手势。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "表演幅度由不愿说破的关系决定，只放大可读的手部停顿。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "第一镜客观观察两人关系，第二镜半主观靠近阿遥的迟疑。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "两镜为关系中全景与脸手近景，不形成连续标准正反打。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "没有使用无必要的POV、荷兰角或极端高低机位。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "此段无攻击或爆发高潮；情绪重点以脸手同框呈现，能看见未收手。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "不切缺席者或空位解释性特写，靠近由阿遥抬手触发。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "回答结束后保留4.8秒，不增加推拉或新事件。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "两人全段站坐位置不变，未提前执行拉椅。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "两镜阿遥画右、林叔画左，机位始终在人物轴线前侧。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "林叔由手到杯与空椅再到脸；阿遥始终低头，不补对视。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "机位靠近发生在同一轴线侧，无越轴。"
+            },
+            "C05": {
+              "passed": false,
+              "evidence": "杯子变化已逐项对应动作；但chairs末项只是称谓变化，没有实际物理变化，应删除该变化并统一起止快照用字后再提交确认。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "门、窗、正中空椅子作为固定背景锚点，明确属于本方案生成设定。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "素色长袖及袖口状态在起止一致，无污渍、伤势或换装新增。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "没有AVAILABLE图片，未虚构看图记录或引用。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "七项已确认无资产均明确记录为MODEL_GENERATED。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "未重复索取登记中已经确认不存在的资产。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "沉默者通过视线、停手与呼吸参与；安静尾段仍有等待目标。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "双方反应依据信息接收先后错开，不同步转头或吸气。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "两镜虽各9秒，内部落杯、察觉、问话、触杯及留白时值不同，切点为动作接续。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "关系景保留不等高站坐轮廓，近景脸手偏置且边缘留衣袖。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "落杯后迟松手，欲离开的指腹停住，避免指令式完整动作。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "唯一切镜由抬手回应触发，机位变化服务感受，没有技巧配额。"
+            },
+            "E07": {
+              "passed": false,
+              "evidence": "表演与摄影可作为传统动画讨论稿，但连续性记录存在无物理动作的称谓变更，修正前不作整体通过判断。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "仅原剧本两句台词、室内底噪、落杯及必要呼吸声。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，连续性约束明确禁止BGM、配乐及音乐。"
+            }
+          }
+        },
+        "user_decisions": [
+          "当前仍属作者修订稿；先统一椅子快照称谓并删除无实际动作的变更，重新自审后再请求用户确认，不进入Prompt阶段。"
+        ]
+      }
+    },
+    {
+      "at": "2026-09-13T12:06:13.085393+00:00",
+      "action": "run_qc",
+      "segment": 1,
+      "passed": false,
+      "plan_hash": "a9a47b53a83d6d2217dec02c7b93fbafb91e3c96e455322166090f13cf39b29d"
+    },
+    {
+      "at": "2026-09-13T12:09:22.552704+00:00",
+      "action": "submit_plan",
+      "segment": 1,
+      "user_modification": null,
+      "revision_reason": "正常导演原QC/原硬校验自我修正",
+      "plan_revision": 2,
+      "plan_hash": "dfbf8503045f515d2f576accb5ae0309aa19785252d2dbed6a9281a25897596b",
+      "plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "通过第三只杯子揭示被保留的位置，让林叔避开点破的问话与阿遥触杯后的回答，共同建立尚未结束的等待。",
+        "emotion_curve": [
+          "日常安静，第三只杯子使空位显得有意",
+          "林叔察觉却不点破，关照中带着试探",
+          "阿遥触杯停留后回答，牵挂显露但仍未说破"
+        ],
+        "subtext": {
+          "阿遥": "把第三个人的位置留住；回答水温是她此刻能够承受的交流，不说明缺席者是谁或为何缺席。",
+          "林叔": "已经看懂空位有意被保留，却用日常问话试探她是否愿意交流；不把自己的理解强加给她。"
+        },
+        "performance": {
+          "阿遥": {
+            "goal": "摆好第三只杯子，保留空位，并以最短回答维持日常。",
+            "subtext": "只要杯子仍在这里，等待就还可以继续；这是表演解释，不说出口。",
+            "emotion_curve": [
+              "专注于摆杯的日常秩序",
+              "听见问话，整理动作停住",
+              "触杯确认后简短回答，仍不离开杯子"
+            ],
+            "action_chain": "开场第一、第二只杯子已经摆定，承接摆杯动作的最后一只。0—3秒右手把第三只杯子从桌右移至正中空椅子前，接近桌面时减速；杯底落稳后指腹晚一点松开。3—4秒右手收回自己杯子旁。听问话时不追加整理。问完约0.7秒，右手重新伸向第三只杯沿，指腹轻搭，原想离开的动作停在尚未抬指之前；停留后说‘还热’，到段尾仍接触杯沿，不转杯。",
+            "weight_and_body": "坐姿支点始终在椅面，摆杯时胸口随前臂小幅前倾，杯底落稳后肩部慢于手腕松下。触杯时只让前臂和少量胸腔前移，不突然全身扑向桌面。左手留在腿上，双脚不换位。",
+            "gaze_and_head": "眼睛跟随第三只杯子的落点，头部稍后低下。听问话时视线停在杯沿，触杯时眼睛先找到接触点；回答仍看杯子，不抬眼与林叔对视。",
+            "expression_change": "摆杯时唇部自然闭合；听到问话后下唇轻压、眨眼间隔拉长；摸到杯沿后下颌稍松，短暂开口回答；说完嘴唇合拢，眉间不夸张收紧，不补哭泣或释然微笑。",
+            "silent_reaction": "林叔开口时，原本将继续收拢的右手停止，呼吸短暂变浅；回答后的沉默继续由指腹停留与低垂视线承担，不以重复小动作填空。",
+            "reaction_delay_sec": 0.7
+          },
+          "林叔": {
+            "goal": "确认阿遥是否愿意回应，同时避免直接揭穿空位的含义。",
+            "subtext": "我注意到了，但你不必现在解释。",
+            "emotion_curve": [
+              "安静看她摆杯",
+              "认出杯子与空椅子的对应，收住将要说的话",
+              "改问水温，听完不追问"
+            ],
+            "action_chain": "站在左侧靠门处，不碰椅子。第三只杯子落稳约0.5秒后，目光从她的手移到杯子及其后空椅；嘴唇微分但不发声，随后轻合。视线转回她低着的脸，6—7.8秒平常地问‘水还热吗？’。问完保留位置，等她触杯和回答；答完约0.8秒才缓慢呼气，不点头示意事情已经解决。",
+            "weight_and_body": "两脚维持站位，重心稍偏靠门侧腿。察觉空位时胸腔原有的前倾趋向停止，双臂自然下垂，不抱胸、不插入劝慰手势；回答后仅肩部随呼气略松。",
+            "gaze_and_head": "先看落杯的手，再看杯与空椅的对应，眼睛先移、头部小幅跟随；问话前把目光落回阿遥的脸，之后不追迫她的视线。",
+            "expression_change": "起初眼周松弛；发现第三只杯子时目光停住，嘴唇微分；没有说破，唇线收平；问水时眉心稍松，回答后保留关注，不变成宽慰的笑脸。",
+            "silent_reaction": "阿遥触杯不马上答时，他不催促、不替她接话；在她说完后迟一点呼气，以延迟松肩回应，而不是与她同步动作。",
+            "reaction_delay_sec": 0.5
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 8.5,
+            "purpose": "把人物、空椅与第三只杯子的关系放在同一空间里，让问水成为看见之后的选择。",
+            "subjectivity": "objective",
+            "emotional_alignment": "保持对两人的体谅，让观众自行察觉空位。",
+            "viewer_experience": "先看见一个摆杯动作，再发现杯子对应无人落座的位置；看见林叔注意到却改问日常问题。",
+            "framing": "略高于坐姿眼高的中全景，保留林叔站姿、阿遥坐姿、桌面三杯与正中空椅椅背。",
+            "camera": "机位在桌子前侧偏阿遥一端，朝后墙拍摄；以此镜定义画左为门与林叔、画右为阿遥。固定机位，不越过两人连线。",
+            "composition": "阿遥占右侧较低位置，林叔在左侧靠门的较高位置；空椅位于桌后中央，但不做对称中心肖像。第三杯与空椅有清楚可读的前后关系。",
+            "movement": "相机固定，允许落杯后观众自行把注意力转向林叔，不替目光运动推镜。",
+            "foreground": "桌前沿形成低位前景，不遮杯底落点；不用额外装饰挡住关键关系。",
+            "action": "0—3秒阿遥完成第三只杯子的摆放，第一、第二只已在各自位置；3—4秒迟松手再收回。林叔在落杯后0.5秒察觉，眼睛经过空椅，再回到阿遥脸上，欲言而止。6—7.8秒问水，阿遥不抬头，收手后的细小整理意图停住。8.5秒她开始重新抬起右手。",
+            "cut_reason": "在右手重新抬起时切近，接续同一动作；观众此时已理解空间，接下来需要看她为何迟迟不收手。",
+            "motivation": "同框保留看见与不说破的因果，让问话带着关系分寸，不用空椅特写替角色宣布含义。",
+            "fov": "约40mm全画幅等效视角，桌面关系可读，无夸张透视。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 8.5,
+            "end_sec": 18,
+            "purpose": "让触杯、停留和短答成为同一条未完成的动作。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "靠近阿遥，把林叔保留为不施压的在场者。",
+            "viewer_experience": "看见她先用触觉停住，再开口回答；回答结束并不使手离开杯子。",
+            "framing": "阿遥脸与右手同框的中近景，保留第三杯及其后空椅椅背的一段，不只拍杯子。",
+            "camera": "在上一镜轴线同侧向桌边靠近，机位高度略降以同时看清脸和杯沿；阿遥仍在画右，林叔的衣袖边缘在画左。",
+            "composition": "阿遥的脸在右上，触杯手在偏中下方；空椅轮廓留在杯后，左缘林叔衣袖自然切边。焦点覆盖眼睛与手的阅读需要，不用突兀焦点转移制造揭示。",
+            "movement": "切入后固定，既不因回答推近，也不在停顿中绕拍。",
+            "foreground": "林叔衣袖仅在左缘窄幅入画，不遮阿遥的脸与第三杯；衣袖随自然呼吸微动。",
+            "action": "承接右手抬起，8.5—9.6秒阿遥眼睛先落到杯沿接触点，前臂跟随，9.6秒指腹轻搭杯沿。9.6—11.8秒手停住，林叔在左缘保持站立，不催促。11.8—13秒阿遥低头说‘还热’，指腹仍接触。约13.8秒林叔缓缓呼气，衣袖及肩线仅有细微回落。余下时间停在阿遥脸手关系上；不转杯、不拉椅。",
+            "cut_reason": "18秒在回答后仍未收手的持续状态结束本段，保留可接续的动作状态，不新增事件作为结束标点。",
+            "motivation": "靠近由她重新伸手触发，摄影只知道眼前的迟疑，不揭示缺席者，不替沉默补结论。",
+            "fov": "约55mm全画幅等效视角，避免手部近大远小失真。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "阿遥": {
+                "position": "坐在桌右侧椅子上",
+                "costume": "素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+                "right_hand": "右手握第三只杯子，位于桌右上方",
+                "left_hand": "左手留在腿上"
+              },
+              "林叔": {
+                "position": "站在桌左侧靠门处，未接触靠门椅子",
+                "costume": "素色长袖外衫，无新增污渍或损伤",
+                "hands": "双手自然垂在身侧"
+              }
+            },
+            "scene": {
+              "layout": "方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+              "time": "傍晚厨房"
+            },
+            "props": {
+              "cup_one": "桌右阿遥面前，杯底接触桌面",
+              "cup_two": "桌左靠门椅子前，杯底接触桌面",
+              "cup_three": "由阿遥右手握持于桌右上方，杯柄朝正中空椅方向",
+              "chairs": "阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动"
+            },
+            "axis": "两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+            "lighting": "右后窗外傍晚柔光，室内低反差，无光线突变"
+          },
+          "end": {
+            "characters": {
+              "阿遥": {
+                "position": "坐在桌右侧椅子上",
+                "costume": "素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+                "right_hand": "右手指腹轻搭第三只杯沿，未收回",
+                "left_hand": "左手留在腿上"
+              },
+              "林叔": {
+                "position": "站在桌左侧靠门处，未接触靠门椅子",
+                "costume": "素色长袖外衫，无新增污渍或损伤",
+                "hands": "双手自然垂在身侧"
+              }
+            },
+            "scene": {
+              "layout": "方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+              "time": "傍晚厨房"
+            },
+            "props": {
+              "cup_one": "桌右阿遥面前，杯底接触桌面",
+              "cup_two": "桌左靠门椅子前，杯底接触桌面",
+              "cup_three": "桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向",
+              "chairs": "阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动"
+            },
+            "axis": "两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+            "lighting": "右后窗外傍晚柔光，室内低反差，无光线突变"
+          },
+          "changes": [
+            {
+              "path": "props.cup_three",
+              "before": "由阿遥右手握持于桌右上方，杯柄朝正中空椅方向",
+              "after": "桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向",
+              "at_sec": 3,
+              "shot_id": "S01_01",
+              "reason": "右手平移杯子并减速放稳，保持杯柄朝向。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手握第三只杯子，位于桌右上方",
+              "after": "右手仍扶着已经落桌的第三只杯子",
+              "at_sec": 3,
+              "shot_id": "S01_01",
+              "reason": "落杯后指腹延迟释放，手与落点接续。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手仍扶着已经落桌的第三只杯子",
+              "after": "右手收回自己杯子旁",
+              "at_sec": 4,
+              "shot_id": "S01_01",
+              "reason": "松指后收回，未搬动其它杯子。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手收回自己杯子旁",
+              "after": "右手抬起，伸向第三只杯沿",
+              "at_sec": 8.5,
+              "shot_id": "S01_02",
+              "reason": "问话结束后延迟约0.7秒重新伸手，切镜匹配抬手起势。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手抬起，伸向第三只杯沿",
+              "after": "右手指腹轻搭第三只杯沿，未收回",
+              "at_sec": 9.6,
+              "shot_id": "S01_02",
+              "reason": "指腹触及杯沿后停留，接触跨越回答直到段尾。"
+            }
+          ],
+          "scene_lock": [
+            "原剧本事实：阿遥桌右坐，林叔左侧靠门站，第三只杯子对应正中空椅。",
+            "门左后、窗右后与三张椅子的具体布局属于当前方案的模型生成设定，并非已审阅的图片空间真值。两镜保持一致。",
+            "靠门椅子与正中空椅分开；本段所有椅子固定，起止快照采用完全相同的称谓。"
+          ],
+          "constraints": [
+            "character_ayao、character_linshu、scene_kitchen、prop_three_cups、prop_table_chairs、blocking_kitchen、style_reference均为MODEL_GENERATED；用户已确认无资产，不再索取，不伪造图片引用或视觉审阅。",
+            "角色按原剧情功能生成，商业动画造型中使用清楚的手部轮廓和克制表情；不从称呼新增亲属设定，两镜保持同一外观、服装与身体比例。",
+            "三只杯子采用手掌可握的带柄陶瓷杯尺度，稳定保留数量、落点及第三杯朝向；不额外摆放缺席者照片或身份线索。",
+            "开场承接摆三杯的最后一个动作，前两杯已落桌；不增加饮水、倒水或移杯事件。",
+            "两镜保持同侧轴线、阿遥画右和林叔画左；阿遥不抬眼，林叔看她的低垂面部，不构成互相对视。",
+            "不提前执行后续拉椅、转杯、推椅及车灯经过；本段第三杯不旋转。",
+            "禁止BGM、配乐和音乐，仅使用原台词、环境声与必要动作声音。",
+            "这是当前段导演讨论稿；作者自审不构成独立审查或用户确认，不输出Seedance最终提示词，不推进真实项目状态。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "总长18秒，两个镜头分别8.5秒与9.5秒；切点由重新伸手触发。",
+          "0—4秒完成最后一杯的落稳、迟松手和收回；3.5秒起林叔察觉，与收手动作部分重叠。",
+          "4—6秒林叔收住直接询问，6—7.8秒问‘水还热吗？’，不配手势。",
+          "8.5—9.6秒伸手触杯，9.6—11.8秒保持接触，11.8—13秒回答‘还热’。",
+          "13—18秒保留未收手的安静；13.8秒林叔才呼气，反应不与阿遥同步。时值用于动画排练，停顿中不补反复眨眼或重复手势。"
+        ],
+        "audio": {
+          "dialogue": [
+            "林叔：水还热吗？",
+            "阿遥：还热。"
+          ],
+          "ambience": [
+            "低而连续的厨房室内底噪，安静但不是突然抽空声音。"
+          ],
+          "sfx": [
+            "第三只陶瓷杯落桌的一声轻触，与3秒落稳同步。",
+            "问答之间自然可闻的轻微呼吸；林叔回答后的呼气不过度放大。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "先让观众在同一关系景里发现空位与林叔的察觉，再借阿遥重新伸手切近，使短答承载未结束的等待。手停住的时间比表情幅度更关键，不补缺席者身份，不把问答拍成解决问题。已删除无物理动作的椅子称谓变更，所有连续性变化均对应可见动作。",
+        "qc_passed": false,
+        "qc_review": {
+          "reviewer": "导演方案作者按冻结modules/09_QC_CHECKLIST.md逐项自审；非独立评审，未运行外部工具校验。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "阿遥保留空位，林叔试探交流而不说破，分别落实为落杯与改问水温。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "两人均写出由事件触发的唇部、下颌与目光变化，不用单一情绪标签。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "落杯有前倾、减速、迟松指和肩部收势；本段无爆发动作，不添加情绪高潮。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "林叔在摆杯时察觉，阿遥听问停住整理意图，林叔听答延迟呼气。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "察觉晚于落杯0.5秒，伸手晚于问完0.7秒，呼气晚于答完0.8秒。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "问话无独立手势，触杯在回答前开始并持续到回答之后。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "只强化手部停顿的可读性，未加入哭泣或夸张惊讶。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "第一镜客观呈现关系，第二镜半主观贴近阿遥的触杯迟疑。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "关系中全景接脸手中近景，无标准正反打循环。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "无POV、倾斜或极端机位；切近由角色伸手触发。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "本段没有攻击性动作高潮，触杯情绪重点由脸手同框保留。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "只呈现眼前两人与空位，不切缺席者或补回忆解释。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "回答后保留5秒固定镜头，允许接触持续而无新事件。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "阿遥始终桌右坐，林叔始终左侧靠门站，无拉椅或落座。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "两镜固定画左林叔、画右阿遥，第二镜左缘保留林叔衣袖。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "林叔按手、杯与空椅、阿遥脸的次序看；阿遥只看杯子，不新增对视。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "机位均在两人连线的桌前同侧。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "第三杯落桌与右手各阶段均有对应变化记录；前两杯及椅子起止文字完全相同，无仅称谓改变的伪动作。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "门左后、窗右后、桌后正中空椅作为方案生成锚点，两镜沿用。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "服装与袖口起止一致，无新增湿污、受伤或换装。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "登记没有AVAILABLE资产；未声称看图或引用不存在的图片。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "七项已确认无资产均在constraints明确标记MODEL_GENERATED并给出当前段约束。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "未沿用资产notes中过时的索取语句，没有重复索要素材。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "沉默者以察觉、停手、等待与延迟呼吸参与，安静保持明确目标。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "反应依信息接收顺序错开，不同步抬头、转身或松肩。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "镜头由动作接续分配，内部落杯、问话、触杯、回答和留白长短不同。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "站坐高度不等，脸手偏置，衣袖自然切边，不做对称海报构图。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "落杯后迟松指，触杯后未完成收手，避免每个动作干净结束。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "只在触杯起势切近，未设置镜头技巧配额。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "作者判断关系、动作接续与安静停顿可作为传统动画讨论稿；已修复椅子伪变更，此判断不代表专家或独立审查通过。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "仅两句原台词、室内底噪、落杯及自然呼吸。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，constraints明确禁止BGM、配乐和音乐。"
+            }
+          }
+        },
+        "user_decisions": [
+          "请确认当前S01导演设计稿，或提出修改；模型生成的具体布局也包含在本次方案确认范围内。确认前不生成最终Seedance Prompt。"
+        ]
+      }
+    },
+    {
+      "at": "2026-09-13T12:09:22.963441+00:00",
+      "action": "run_qc",
+      "segment": 1,
+      "passed": true,
+      "plan_hash": "e62ae47a675ab7fba1b489090b91430c486d766b88ec9c2ea93ddf34b2fd83fc"
+    },
+    {
+      "at": "2026-09-13T12:13:53.641746+00:00",
+      "action": "submit_plan",
+      "segment": 1,
+      "user_modification": null,
+      "revision_reason": "正常导演原QC/原硬校验自我修正",
+      "plan_revision": 3,
+      "plan_hash": "b81be8de2962d032eab488ef628885c78b3c71c5aa4f31249f118dcca4acc217",
+      "plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "通过第三只杯子揭示被保留的位置，让林叔避开点破的问话与阿遥触杯后的回答，共同建立尚未结束的等待。",
+        "emotion_curve": [
+          "日常安静，第三只杯子使空位显得有意",
+          "林叔察觉却不点破，关照中带着试探",
+          "阿遥触杯停留后回答，牵挂显露但仍未说破"
+        ],
+        "subtext": {
+          "阿遥": "把第三个人的位置留住；回答水温是她此刻能够承受的交流，不说明缺席者是谁或为何缺席。",
+          "林叔": "已经看懂空位有意被保留，却用日常问话试探她是否愿意交流；不把自己的理解强加给她。"
+        },
+        "performance": {
+          "阿遥": {
+            "goal": "摆好第三只杯子，保留空位，并以最短回答维持日常。",
+            "subtext": "只要杯子仍在这里，等待就还可以继续；这是表演解释，不说出口。",
+            "emotion_curve": [
+              "专注于摆杯的日常秩序",
+              "听见问话，整理动作停住",
+              "触杯确认后简短回答，仍不离开杯子"
+            ],
+            "action_chain": "开场第一、第二只杯子已经摆定，承接摆杯动作的最后一只。0—3秒右手把第三只杯子从桌右移至正中空椅子前，接近桌面时减速；杯底落稳后指腹晚一点松开。3—4秒右手收回自己杯子旁。听问话时不追加整理。问完约0.7秒，右手重新伸向第三只杯沿，指腹轻搭，原想离开的动作停在尚未抬指之前；停留后说‘还热’，到段尾仍接触杯沿，不转杯。",
+            "weight_and_body": "坐姿支点始终在椅面，摆杯时胸口随前臂小幅前倾，杯底落稳后肩部慢于手腕松下。触杯时只让前臂和少量胸腔前移，不突然全身扑向桌面。左手留在腿上，双脚不换位。",
+            "gaze_and_head": "眼睛跟随第三只杯子的落点，头部稍后低下。听问话时视线停在杯沿，触杯时眼睛先找到接触点；回答仍看杯子，不抬眼与林叔对视。",
+            "expression_change": "摆杯时唇部自然闭合；听到问话后下唇轻压、眨眼间隔拉长；摸到杯沿后下颌稍松，短暂开口回答；说完嘴唇合拢，眉间不夸张收紧，不补哭泣或释然微笑。",
+            "silent_reaction": "林叔开口时，原本将继续收拢的右手停止，呼吸短暂变浅；回答后的沉默继续由指腹停留与低垂视线承担，不以重复小动作填空。",
+            "reaction_delay_sec": 0.7
+          },
+          "林叔": {
+            "goal": "确认阿遥是否愿意回应，同时避免直接揭穿空位的含义。",
+            "subtext": "我注意到了，但你不必现在解释。",
+            "emotion_curve": [
+              "安静看她摆杯",
+              "认出杯子与空椅子的对应，收住将要说的话",
+              "改问水温，听完不追问"
+            ],
+            "action_chain": "站在左侧靠门处，不碰椅子。第三只杯子落稳约0.5秒后，目光从她的手移到杯子及其后空椅；嘴唇微分但不发声，随后轻合。视线转回她低着的脸，6—7.8秒平常地问‘水还热吗？’。问完保留位置，等她触杯和回答；答完约0.8秒才缓慢呼气，不点头示意事情已经解决。",
+            "weight_and_body": "两脚维持站位，重心稍偏靠门侧腿。察觉空位时胸腔原有的前倾趋向停止，双臂自然下垂，不抱胸、不插入劝慰手势；回答后仅肩部随呼气略松。",
+            "gaze_and_head": "先看落杯的手，再看杯与空椅的对应，眼睛先移、头部小幅跟随；问话前把目光落回阿遥的脸，之后不追迫她的视线。",
+            "expression_change": "起初眼周松弛；发现第三只杯子时目光停住，嘴唇微分；没有说破，唇线收平；问水时眉心稍松，回答后保留关注，不变成宽慰的笑脸。",
+            "silent_reaction": "阿遥触杯不马上答时，他不催促、不替她接话；在她说完后迟一点呼气，以延迟松肩回应，而不是与她同步动作。",
+            "reaction_delay_sec": 0.5
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 8.5,
+            "purpose": "把人物、空椅与第三只杯子的关系放在同一空间里，让问水成为看见之后的选择。",
+            "subjectivity": "objective",
+            "emotional_alignment": "保持对两人的体谅，让观众自行察觉空位。",
+            "viewer_experience": "先看见一个摆杯动作，再发现杯子对应无人落座的位置；看见林叔注意到却改问日常问题。",
+            "framing": "略高于坐姿眼高的中全景，保留林叔站姿、阿遥坐姿、桌面三杯与正中空椅椅背。",
+            "camera": "机位在桌子前侧偏阿遥一端，朝后墙拍摄；以此镜定义画左为门与林叔、画右为阿遥。固定机位，不越过两人连线。",
+            "composition": "阿遥占右侧较低位置，林叔在左侧靠门的较高位置；空椅位于桌后中央，但不做对称中心肖像。第三杯与空椅有清楚可读的前后关系。",
+            "movement": "相机固定，允许落杯后观众自行把注意力转向林叔，不替目光运动推镜。",
+            "foreground": "桌前沿形成低位前景，不遮杯底落点；不用额外装饰挡住关键关系。",
+            "action": "0—3秒阿遥完成第三只杯子的摆放，第一、第二只已在各自位置；3—4秒迟松手再收回。林叔在落杯后0.5秒察觉，眼睛经过空椅，再回到阿遥脸上，欲言而止。6—7.8秒问水，阿遥不抬头，收手后的细小整理意图停住。8.5秒她开始重新抬起右手。",
+            "cut_reason": "在右手重新抬起时切近，接续同一动作；观众此时已理解空间，接下来需要看她为何迟迟不收手。",
+            "motivation": "同框保留看见与不说破的因果，让问话带着关系分寸，不用空椅特写替角色宣布含义。",
+            "fov": "约40mm全画幅等效视角，桌面关系可读，无夸张透视。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 8.5,
+            "end_sec": 18,
+            "purpose": "让触杯、停留和短答成为同一条未完成的动作。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "靠近阿遥，把林叔保留为不施压的在场者。",
+            "viewer_experience": "看见她先用触觉停住，再开口回答；回答结束并不使手离开杯子。",
+            "framing": "阿遥脸与右手同框的中近景，保留第三杯及其后空椅椅背的一段，不只拍杯子。",
+            "camera": "在上一镜轴线同侧向桌边靠近，机位高度略降以同时看清脸和杯沿；阿遥仍在画右，林叔的衣袖边缘在画左。",
+            "composition": "阿遥的脸在右上，触杯手在偏中下方；空椅轮廓留在杯后，左缘林叔衣袖自然切边。焦点覆盖眼睛与手的阅读需要，不用突兀焦点转移制造揭示。",
+            "movement": "切入后固定，既不因回答推近，也不在停顿中绕拍。",
+            "foreground": "林叔衣袖仅在左缘窄幅入画，不遮阿遥的脸与第三杯；衣袖随自然呼吸微动。",
+            "action": "承接右手抬起，8.5—9.6秒阿遥眼睛先落到杯沿接触点，前臂跟随，9.6秒指腹轻搭杯沿。9.6—11.8秒手停住，林叔在左缘保持站立，不催促。11.8—13秒阿遥低头说‘还热’，指腹仍接触。约13.8秒林叔缓缓呼气，衣袖及肩线仅有细微回落。余下时间停在阿遥脸手关系上；不转杯、不拉椅。",
+            "cut_reason": "18秒在回答后仍未收手的持续状态结束本段，保留可接续的动作状态，不新增事件作为结束标点。",
+            "motivation": "靠近由她重新伸手触发，摄影只知道眼前的迟疑，不揭示缺席者，不替沉默补结论。",
+            "fov": "约55mm全画幅等效视角，避免手部近大远小失真。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "阿遥": {
+                "position": "坐在桌右侧椅子上",
+                "costume": "素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+                "right_hand": "右手握第三只杯子，位于桌右上方",
+                "left_hand": "左手留在腿上"
+              },
+              "林叔": {
+                "position": "站在桌左侧靠门处，未接触靠门椅子",
+                "costume": "素色长袖外衫，无新增污渍或损伤",
+                "hands": "双手自然垂在身侧"
+              }
+            },
+            "scene": {
+              "layout": "方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+              "time": "傍晚厨房"
+            },
+            "props": {
+              "cup_one": "桌右阿遥面前，杯底接触桌面",
+              "cup_two": "桌左靠门椅子前，杯底接触桌面",
+              "cup_three": "由阿遥右手握持于桌右上方，杯柄朝正中空椅方向",
+              "chairs": "阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动"
+            },
+            "axis": "两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+            "lighting": "右后窗外傍晚柔光，室内低反差，无光线突变"
+          },
+          "end": {
+            "characters": {
+              "阿遥": {
+                "position": "坐在桌右侧椅子上",
+                "costume": "素色长袖上衣，袖口在腕部，无新增污渍或损伤",
+                "right_hand": "右手指腹轻搭第三只杯沿，未收回",
+                "left_hand": "左手留在腿上"
+              },
+              "林叔": {
+                "position": "站在桌左侧靠门处，未接触靠门椅子",
+                "costume": "素色长袖外衫，无新增污渍或损伤",
+                "hands": "双手自然垂在身侧"
+              }
+            },
+            "scene": {
+              "layout": "方案生成布局：门在左后，窗在右后，桌后中央为空椅，靠门椅子位于桌左，与正中空椅分开",
+              "time": "傍晚厨房"
+            },
+            "props": {
+              "cup_one": "桌右阿遥面前，杯底接触桌面",
+              "cup_two": "桌左靠门椅子前，杯底接触桌面",
+              "cup_three": "桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向",
+              "chairs": "阿遥座椅在桌右；正中空椅在桌后中央；靠门椅子在桌左，均未移动"
+            },
+            "axis": "两人连线为轴，所有机位在桌前同一侧；画左林叔、画右阿遥",
+            "lighting": "右后窗外傍晚柔光，室内低反差，无光线突变"
+          },
+          "changes": [
+            {
+              "path": "props.cup_three",
+              "before": "由阿遥右手握持于桌右上方，杯柄朝正中空椅方向",
+              "after": "桌后中央空椅前，杯底接触桌面，杯柄朝正中空椅方向",
+              "at_sec": 3,
+              "shot_id": "S01_01",
+              "reason": "右手平移杯子并减速放稳，保持杯柄朝向。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手握第三只杯子，位于桌右上方",
+              "after": "右手仍扶着已经落桌的第三只杯子",
+              "at_sec": 3,
+              "shot_id": "S01_01",
+              "reason": "落杯后指腹延迟释放，手与落点接续。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手仍扶着已经落桌的第三只杯子",
+              "after": "右手收回自己杯子旁",
+              "at_sec": 4,
+              "shot_id": "S01_01",
+              "reason": "松指后收回，未搬动其它杯子。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手收回自己杯子旁",
+              "after": "右手抬起，伸向第三只杯沿",
+              "at_sec": 8.5,
+              "shot_id": "S01_02",
+              "reason": "问话结束后延迟约0.7秒重新伸手，切镜匹配抬手起势。"
+            },
+            {
+              "path": "characters.阿遥.right_hand",
+              "before": "右手抬起，伸向第三只杯沿",
+              "after": "右手指腹轻搭第三只杯沿，未收回",
+              "at_sec": 9.6,
+              "shot_id": "S01_02",
+              "reason": "指腹触及杯沿后停留，接触跨越回答直到段尾。"
+            }
+          ],
+          "scene_lock": [
+            "原剧本事实：阿遥桌右坐，林叔左侧靠门站，第三只杯子对应正中空椅。",
+            "门左后、窗右后与三张椅子的具体布局属于当前方案的模型生成设定，并非已审阅的图片空间真值。两镜保持一致。",
+            "靠门椅子与正中空椅分开；本段所有椅子固定，起止快照采用完全相同的称谓。"
+          ],
+          "constraints": [
+            "character_ayao、character_linshu、scene_kitchen、prop_three_cups、prop_table_chairs、blocking_kitchen、style_reference均为MODEL_GENERATED；用户已确认无资产，不再索取，不伪造图片引用或视觉审阅。",
+            "角色按原剧情功能生成，商业动画造型中使用清楚的手部轮廓和克制表情；不从称呼新增亲属设定，两镜保持同一外观、服装与身体比例。",
+            "三只杯子采用手掌可握的带柄陶瓷杯尺度，稳定保留数量、落点及第三杯朝向；不额外摆放缺席者照片或身份线索。",
+            "开场承接摆三杯的最后一个动作，前两杯已落桌；不增加饮水、倒水或移杯事件。",
+            "两镜保持同侧轴线、阿遥画右和林叔画左；阿遥不抬眼，林叔看她的低垂面部，不构成互相对视。",
+            "不提前执行后续拉椅、转杯、推椅及车灯经过；本段第三杯不旋转。后续转杯幅度与杯柄朝向的几何歧义仍保留，进入相关段落时解决，不以本段方案替代确认。",
+            "禁止BGM、配乐和音乐，仅使用原台词、环境声与必要动作声音。",
+            "这是当前段导演讨论稿；作者自审不构成独立审查或用户确认，不输出Seedance最终提示词，不推进真实项目状态。常规本版本确认由WAIT_USER_APPROVAL门禁单独处理。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "总长18秒，两个镜头分别8.5秒与9.5秒；切点由重新伸手触发。",
+          "0—4秒完成最后一杯的落稳、迟松手和收回；3.5秒起林叔察觉，与收手动作部分重叠。",
+          "4—6秒林叔收住直接询问，6—7.8秒问‘水还热吗？’，不配手势。",
+          "8.5—9.6秒伸手触杯，9.6—11.8秒保持接触，11.8—13秒回答‘还热’。",
+          "13—18秒保留未收手的安静；13.8秒林叔才呼气，反应不与阿遥同步。时值用于动画排练，停顿中不补反复眨眼或重复手势。"
+        ],
+        "audio": {
+          "dialogue": [
+            "林叔：水还热吗？",
+            "阿遥：还热。"
+          ],
+          "ambience": [
+            "低而连续的厨房室内底噪，安静但不是突然抽空声音。"
+          ],
+          "sfx": [
+            "第三只陶瓷杯落桌的一声轻触，与3秒落稳同步。",
+            "问答之间自然可闻的轻微呼吸；林叔回答后的呼气不过度放大。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "先让观众在同一关系景里发现空位与林叔的察觉，再借阿遥重新伸手切近，使短答承载未结束的等待。手停住的时间比表情幅度更关键，不补缺席者身份，不把问答拍成解决问题。当前模型生成布局是可供确认的方案选择，无另需先行回答的本段实质问题；本版本的普通确认由独立确认门处理。",
+        "qc_passed": false,
+        "qc_review": {
+          "reviewer": "导演方案作者按冻结modules/09_QC_CHECKLIST.md逐项自审；非独立评审，未运行外部工具校验。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "阿遥保留空位，林叔试探交流而不说破，分别落实为落杯与改问水温。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "两人均写出由事件触发的唇部、下颌与目光变化，不用单一情绪标签。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "落杯有前倾、减速、迟松指和肩部收势；本段无爆发动作，不添加情绪高潮。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "林叔在摆杯时察觉，阿遥听问停住整理意图，林叔听答延迟呼气。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "察觉晚于落杯0.5秒，伸手晚于问完0.7秒，呼气晚于答完0.8秒。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "问话无独立手势，触杯在回答前开始并持续到回答之后。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "只强化手部停顿的可读性，未加入哭泣或夸张惊讶。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "第一镜客观呈现关系，第二镜半主观贴近阿遥的触杯迟疑。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "关系中全景接脸手中近景，无标准正反打循环。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "无POV、倾斜或极端机位；切近由角色伸手触发。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "本段没有攻击性动作高潮，触杯情绪重点由脸手同框保留。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "只呈现眼前两人与空位，不切缺席者或补回忆解释。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "回答后保留5秒固定镜头，允许接触持续而无新事件。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "阿遥始终桌右坐，林叔始终左侧靠门站，无拉椅或落座。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "两镜固定画左林叔、画右阿遥，第二镜左缘保留林叔衣袖。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "林叔按手、杯与空椅、阿遥脸的次序看；阿遥只看杯子，不新增对视。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "机位均在两人连线的桌前同侧。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "第三杯落桌与右手各阶段均有对应变化记录；前两杯及椅子起止文字完全相同，无仅称谓改变的伪动作。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "门左后、窗右后、桌后正中空椅作为方案生成锚点，两镜沿用，不冒充已有空间图。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "服装与袖口起止一致，无新增湿污、受伤或换装。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "登记没有AVAILABLE资产；未声称看图或引用不存在的图片。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "七项已确认无资产均在constraints明确标记MODEL_GENERATED并给出当前段约束。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "未沿用资产notes中过时的索取语句，没有重复索要素材。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "沉默者以察觉、停手、等待与延迟呼吸参与，安静保持明确目标。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "反应依信息接收顺序错开，不同步抬头、转身或松肩。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "镜头由动作接续分配；镜长虽接近，内部落杯、问话、触杯、回答和留白依事件安排，不作景别轮换。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "站坐高度不等，脸手偏置，衣袖自然切边，不做对称海报构图。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "落杯后迟松指、肩部延迟收势，触杯后未完成收手，避免每个动作干净结束。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "只在触杯起势切近，未设置镜头技巧配额。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "作者判断关系、动作接续与安静停顿可作为传统动画讨论稿；此判断不代表专家或独立审查通过。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "仅两句原台词、室内底噪、落杯及自然呼吸。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，constraints明确禁止BGM、配乐和音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      }
+    },
+    {
+      "at": "2026-09-13T12:13:54.264857+00:00",
+      "action": "run_qc",
+      "segment": 1,
+      "passed": true,
+      "plan_hash": "771803e655012e00e305c0f135ca327d3e47ccfd6823c4f35dd184eb222ed03d"
+    },
+    {
+      "at": "2026-09-13T12:13:54.693516+00:00",
+      "action": "approve",
+      "segment": 1,
+      "user_text": "确认",
+      "plan_revision": 3,
+      "plan_hash": "771803e655012e00e305c0f135ca327d3e47ccfd6823c4f35dd184eb222ed03d"
+    },
+    {
+      "at": "2026-09-13T12:13:54.733465+00:00",
+      "action": "generate_prompt",
+      "segment": 1,
+      "plan_hash": "771803e655012e00e305c0f135ca327d3e47ccfd6823c4f35dd184eb222ed03d"
+    },
+    {
+      "at": "2026-09-13T12:13:54.774059+00:00",
+      "action": "next_segment",
+      "segment": 2
+    },
+    {
+      "at": "2026-09-13T12:13:55.213921+00:00",
+      "action": "check_segment_assets",
+      "segment": 2,
+      "pending": []
+    }
+  ],
+  "spatial_truth": []
+}

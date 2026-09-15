@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "project_state.schema.json",
+  "title": "project_state",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "state": {
+      "enum": [
+        "READ_SCRIPT",
+        "DIRECTOR_UNDERSTANDING",
+        "REQUEST_PROJECT_ASSETS",
+        "PROJECT_ASSET_DECISION",
+        "REVIEW_PROJECT_ASSETS",
+        "SEGMENT_SCRIPT",
+        "CHECK_SEGMENT_ASSETS",
+        "DIRECTOR_PLAN",
+        "HUMAN_FEEL_QC",
+        "WAIT_USER_APPROVAL",
+        "GENERATE_SEEDANCE_PROMPT",
+        "SEGMENT_COMPLETE",
+        "NEXT_SEGMENT",
+        "PROJECT_COMPLETE"
+      ]
+    },
+    "current_segment": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "approved_segments": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "uniqueItems": true
+    },
+    "max_duration_sec": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "project_id",
+    "state",
+    "current_segment",
+    "approved_segments",
+    "max_duration_sec",
+    "notes"
+  ]
+}

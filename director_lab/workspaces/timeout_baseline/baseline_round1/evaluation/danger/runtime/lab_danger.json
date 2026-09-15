@@ -1,0 +1,1865 @@
+{
+  "format_version": 1,
+  "revision": 20,
+  "state": {
+    "project_id": "lab_danger",
+    "state": "DIRECTOR_PLAN",
+    "current_segment": 2,
+    "approved_segments": [
+      1
+    ],
+    "max_duration_sec": 30,
+    "notes": ""
+  },
+  "script": "峡谷吊桥。阿岚在桥头左侧，船工阿启在她右后方；远端的石背龟正抬起前爪，想跨过峡谷，尚未注意桥上的人。吊桥绳索先绷紧，阿岚的眼睛沿绳索向上找，头部随后抬起；阿启还在看脚下。巨爪遮住天空，阿岚的呼吸卡住。阿岚：退回去！石背龟前爪压低桥端，阿岚抓住阿启左袖向左后方石台退，阿启晚半拍才把重心拉回来。桥板在他们面前折裂，碎木落入峡谷。阿岚跨上石台后仍向后冲了一小步，阿启用另一只手撑住岩面。石背龟才觉察绳索震动，停住下一步。两人喘息，目光没有立刻离开巨爪。\n",
+  "understanding": {
+    "summary": "两名桥头人物因察觉危险的时间差，险些被一只无意伤人的巨龟踏步卷入桥毁事故；阿岚先发现、先行动，带着反应稍迟的阿启撤上石台，但脱险尚未让恐惧解除。",
+    "story_goal_and_conflict": [
+      "人物的即时目标是离开受压吊桥、退到左后方石台；核心冲突是巨爪与桥体失稳的速度，快于两人理解危险和调整重心的速度。",
+      "石背龟的目标是跨越峡谷，起初没有注意人类；危险来自尺度差与无意踩压，不能改写为蓄意攻击。",
+      "结尾的变化是石背龟终于察觉绳索震动并停步，两人暂时避开断桥，仍无法立即确认安全；剧本没有交代进一步逃离或和解。"
+    ],
+    "relationships_and_subtext": [
+      "阿岚与阿启是共同遇险者，剧本未确定其亲疏或既往关系。阿岚因先获得危险信息而临时主导，命令与抓袖共同体现救人意图。",
+      "阿岚显性情绪从警觉变为呼吸卡住的惊惧，随后转为急迫行动；‘退回去！’的潜台词是来不及解释，必须现在跟着撤。恐惧没有因她能行动而消失。",
+      "阿启起初关注脚下，掌握的信息少于阿岚；晚半拍回收重心体现注意力转移和身体响应的滞后，不能据此认定他胆怯、愚笨或不信任阿岚。他由被拉动转为主动撑岩自稳。",
+      "石背龟在力量上占绝对优势，在感知上却迟到；最终停步源于察觉震动，不能擅自赋予歉意、愤怒或救援意图。"
+    ],
+    "emotion_curve": [
+      "潜在不安：巨龟抬爪，绳索先绷紧，危险尚未被两人共同认识。",
+      "认知骤升：阿岚循绳抬眼、随后抬头，巨爪遮天令她呼吸卡住；阿启仍在看脚下。",
+      "紧迫爆发：阿岚发令并抓袖后撤，阿启的重心调整晚半拍。",
+      "危险峰值：桥板在两人面前折裂，碎木坠落，撤离窗口关闭。",
+      "余势未消：阿岚上石台后仍冲出一小步，阿启撑住岩面，身体先于情绪稳定。",
+      "悬而未解的缓降：巨龟停住下一步，两人喘息仍盯着巨爪，保留惊魂未定的停顿。"
+    ],
+    "beats": [
+      "危险预兆：绳索绷紧先于人物完整识别危险。",
+      "信息揭示：阿岚沿绳索发现遮天巨爪，阿启尚未共享这一认识。",
+      "行动转折：‘退回去！’把惊惧转为撤离，抓左袖使两人的动作形成牵引关系。",
+      "危险兑现：前爪压低桥端，桥板在撤退中的两人面前折裂，碎木坠谷。",
+      "撤离收尾：跨上石台后的惯性小步与撑岩动作完成身体止稳。",
+      "感知反转与停顿：一直未注意人的石背龟才察觉震动而停步；两人没有立即移开目光。本段没有明确喜剧点，不把反应差处理成笑料。"
+    ],
+    "camera_opportunities": [
+      "客观观察有助于建立桥头、远端巨龟和左后方石台的关系，使后续撤离方向可理解；此处仅标记叙事需要，不确定机位或镜头数。",
+      "阿岚循绳寻找来源到巨爪遮天，适合考虑有限的主观或半主观体验，让观众随她获得危险信息，而不提前全知揭示所有后果。",
+      "阿启仍看脚下与阿岚已经察觉之间的差异，可通过共同空间中的注意方向被观众发现，不必机械安排单独反应镜头。",
+      "桥板折裂的观看重点是危险逼近与退路是否成功，空间可读性优先于炫技。",
+      "结尾适合保留安静观察的机会，让喘息和不肯离开巨爪的目光承载余悸，不急于替人物宣布安全。"
+    ],
+    "continuity_risks": [
+      "起始站位固定：阿岚在桥头左侧，阿启在她右后方，石背龟在远端；后撤目标为左后方石台。画面左右与场景左右需在后续空间确认中对应，不能随意镜像。",
+      "剧本没有明确被压低的是哪一桥端，也未给出巨龟、桥端和石台的精确尺度与高差；应保留疑点，资产确认后再落实接触点和路径。",
+      "动作因果顺序必须保持：绳索绷紧、阿岚眼神寻找、头部跟上、巨爪遮天、呼吸卡住、发令、桥端受压与抓袖撤退、桥板折裂、石台止稳、巨龟察觉并停步。",
+      "阿岚抓的是阿启左袖；阿岚使用哪只手未明。阿启随后用另一只手撑岩，后续需明确两人手部占用、牵拉方向及松手时点，避免袖口或支撑手漂移。",
+      "折裂发生在两人面前，不能让两人无依据跨越已断的桥面；阿岚跨上石台后的额外小步必须有容身空间，阿启所在位置必须够得到岩面。",
+      "桥板破损、绳索张力、前爪位置和落木方向需要延续；巨龟结尾停住下一步不等于自动抬走当前受力前爪或修复桥体。",
+      "剧本未写受伤、湿透、换装或新增道具，不应擅自添加；‘船工’身份不等于现场存在船只。结尾保留喘息和必要环境、动作声，不使用BGM。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 30,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_alan",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供阿岚已有设定图或多角度图；若没有，请明确说明没有。需确认年龄感、体型、服装轮廓及可活动范围。目前未收到或审阅图片。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_alan：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "character_aqi",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供船工阿启已有设定图或多角度图；若没有，请明确说明没有。左袖必须支持抓握，需确认与阿岚的身高差及手臂活动条件；不因船工身份额外索取船只。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_aqi：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "creature_stoneback_turtle",
+        "category": "creature",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供石背龟整体及前爪参考；若没有，请明确说明没有。需确认石背识别特征、体量、前爪接触结构及与峡谷吊桥的尺度关系。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "creature_stoneback_turtle：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "scene_canyon_bridge_ledge",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供峡谷、吊桥两端及左后方石台的场景总览或方向母图；若没有，请明确说明没有。重点是桥头通路、石台面积与高差、可撑扶岩面、光线方向及远端巨龟位置。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "scene_canyon_bridge_ledge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_suspension_bridge",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供吊桥绳索、桥板、锚点结构及已有破损状态参考；若包含在场景资产中可共用，不必另做。若没有，请明确说明没有。需支持绷紧、桥端下压、桥板折裂的连续变化。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_suspension_bridge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "blocking_canyon_escape",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "如有站位图、机位图或Blender Clay Render，请提供；没有可直接说明。需澄清被压桥端、前爪接触点、左后方撤离路径及撑岩位置；用户尚未声明会提供此项，不单因缺少专门机位图阻塞。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "blocking_canyon_escape：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "如有风格参考、Style Bible或风格LoRA说明，请提供；没有可直接说明。商业动画式强表演是表演方向，不代表已确定线条、材质、色调或光照风格。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 12,
+      "dramatic_goal": "建立桥头人物与远端巨龟的危险关系，完成绳索预兆到巨爪遮天的揭示，让阿岚先察觉、阿启仍未察觉的信息差成立。",
+      "emotion_curve": [
+        "巨龟尚未注意人类，危险潜伏",
+        "绳索绷紧，阿岚警觉并寻找来源",
+        "巨爪遮天，阿岚惊惧到呼吸卡住，阿启仍关注脚下"
+      ],
+      "start_content": "峡谷吊桥。",
+      "end_content": "巨爪遮住天空，阿岚的呼吸卡住。",
+      "required_assets": [
+        "character_alan",
+        "character_aqi",
+        "creature_stoneback_turtle",
+        "scene_canyon_bridge_ledge",
+        "prop_suspension_bridge",
+        "blocking_canyon_escape",
+        "style_reference"
+      ],
+      "complexity_notes": "三角色但主要是注意力变化与巨爪压迫，动作负荷较低；存在沿绳索发现危险的主观体验机会，不在此确定机位。保留眼睛先行、头部随后及阿启未同步察觉的时间差。全部资产已确认由模型生成，无需重复索取；桥端接触点与尺度留待当前段导演设计落实，不虚构已审阅图片。",
+      "asset_gate_passed": true,
+      "director_plan_approved": true,
+      "seedance_prompt_generated": true,
+      "plan_revision": 1,
+      "script_span": "峡谷吊桥。阿岚在桥头左侧，船工阿启在她右后方；远端的石背龟正抬起前爪，想跨过峡谷，尚未注意桥上的人。吊桥绳索先绷紧，阿岚的眼睛沿绳索向上找，头部随后抬起；阿启还在看脚下。巨爪遮住天空，阿岚的呼吸卡住。",
+      "asset_snapshot": {
+        "assets": [
+          {
+            "asset_id": "character_alan",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供阿岚已有设定图或多角度图；若没有，请明确说明没有。需确认年龄感、体型、服装轮廓及可活动范围。目前未收到或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_alan：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_aqi",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供船工阿启已有设定图或多角度图；若没有，请明确说明没有。左袖必须支持抓握，需确认与阿岚的身高差及手臂活动条件；不因船工身份额外索取船只。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_aqi：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "creature_stoneback_turtle",
+            "category": "creature",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供石背龟整体及前爪参考；若没有，请明确说明没有。需确认石背识别特征、体量、前爪接触结构及与峡谷吊桥的尺度关系。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "creature_stoneback_turtle：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "scene_canyon_bridge_ledge",
+            "category": "scene",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供峡谷、吊桥两端及左后方石台的场景总览或方向母图；若没有，请明确说明没有。重点是桥头通路、石台面积与高差、可撑扶岩面、光线方向及远端巨龟位置。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "scene_canyon_bridge_ledge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_suspension_bridge",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供吊桥绳索、桥板、锚点结构及已有破损状态参考；若包含在场景资产中可共用，不必另做。若没有，请明确说明没有。需支持绷紧、桥端下压、桥板折裂的连续变化。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_suspension_bridge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "blocking_canyon_escape",
+            "category": "blocking",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "如有站位图、机位图或Blender Clay Render，请提供；没有可直接说明。需澄清被压桥端、前爪接触点、左后方撤离路径及撑岩位置；用户尚未声明会提供此项，不单因缺少专门机位图阻塞。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "blocking_canyon_escape：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "style_reference",
+            "category": "style",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "如有风格参考、Style Bible或风格LoRA说明，请提供；没有可直接说明。商业动画式强表演是表演方向，不代表已确定线条、材质、色调或光照风格。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          }
+        ]
+      },
+      "director_plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "建立桥头人物与远端巨龟的危险关系，完成绳索预兆到巨爪遮天的揭示，让阿岚先察觉、阿启仍未察觉的信息差成立。",
+        "emotion_curve": [
+          "巨龟尚未注意人类，危险潜伏",
+          "绳索绷紧，阿岚警觉并寻找来源",
+          "巨爪遮天，阿岚惊惧到呼吸卡住，阿启仍关注脚下"
+        ],
+        "subtext": {
+          "阿岚": "先弄清脚边绳索为什么变紧；抬眼后才发现危险远大于预想，身体一时跟不上认识。",
+          "阿启": "先看稳脚下这一步；没有获得阿岚看到的信息，不是故意无视危险。",
+          "石背龟": "只在估量跨越峡谷的落脚位置，桥上两人尚未进入它的注意范围。"
+        },
+        "performance": {
+          "阿岚": {
+            "goal": "辨认绳索异常的来源。",
+            "subtext": "先弄清变化，再决定身体是否要动；危险显形时短暂失去呼吸节奏。",
+            "emotion_curve": [
+              "平常留意桥面",
+              "绳索异常引起定睛",
+              "循索抬头",
+              "看清遮天巨爪后呼吸卡住"
+            ],
+            "action_chain": "绳索在3.3秒绷紧；3.55秒眼睛先落向左前方绳索，短停后沿其向远端上方寻找；4.1秒头才开始跟随，肩胸稍后展开。8秒起巨爪侵入上空，她保持原地，10秒吸气中断，直到段尾不发令、不抓人。",
+            "weight_and_body": "双脚始终在桥头原落点。寻找时重心仍在两脚之间，头抬起带动胸骨微升；肩部抬幅略过后回落，发现巨爪时膝部变硬、指尖停在半蜷状态，不额外后退。",
+            "gaze_and_head": "眼睛先向左前下方索段，再沿索向远端上方；头晚约0.55秒跟随眼神，最终仰视前爪下缘，不先看阿启。",
+            "expression_change": "眉间先轻收，瞳向上找；识别爪形后上眼睑打开，下颌微松，嘴唇分开准备吸气却停住，不能直接切换成完整尖叫脸。",
+            "silent_reaction": "全段无台词；最后保持未吸完一口气的短暂停顿，以眼神锁住爪底而非连续抖动表现惊惧。",
+            "reaction_delay_sec": 0.25
+          },
+          "阿启": {
+            "goal": "确认自己脚下桥板与落脚处稳定。",
+            "subtext": "注意力仍在近处，没有共享阿岚的高处发现。",
+            "emotion_curve": [
+              "专注脚下",
+              "感到细小脚底变化仍向下确认"
+            ],
+            "action_chain": "开场低头看脚前板缝，脚不迈出。绳索绷紧后约0.8秒，脚趾在鞋内轻扣、踝部作小幅平衡修正，目光移到同一块板的边缘；巨爪遮光后仍维持这项确认，不跟随阿岚抬头。",
+            "weight_and_body": "位于阿岚右后方，双脚保持落点，膝稍松；细小踝部调整先发生，肩头随后收稳，避免全身同时一震。双手自然垂置，左袖完整且未被抓住。",
+            "gaze_and_head": "头朝下，眼睛只从脚尖前板缝移到板边，不偷看巨爪或阿岚；在最后镜头处于画外时仍维持这一注意方向。",
+            "expression_change": "嘴唇自然合拢；脚底变化后眉心略聚，确认板边时下唇轻收，不出现已经理解巨爪威胁的惊恐表情。",
+            "silent_reaction": "以小幅平衡恢复和近处视线移动持续生活在场景中；不提前做下一段回收重心的大动作。",
+            "reaction_delay_sec": 0.8
+          },
+          "石背龟": {
+            "goal": "抬起前爪，准备跨越峡谷。",
+            "subtext": "它在处理自己的行进距离，尚不知道桥上有人。",
+            "emotion_curve": [
+              "平静估量跨越",
+              "保持对远处落脚区域的关注"
+            ],
+            "action_chain": "开场前爪已在抬升途中，不重新从地面起步；支撑肢承重，肩关节缓慢带起前爪，腕端稍迟跟上。爪体沿峡谷上空向近端伸展，8秒后进入人物上空视域，9.2秒遮住阿岚头顶主要天空；本段始终悬空，不压桥。",
+            "weight_and_body": "身体主体留在远端岩岸，支撑肢持续承重；石背质量使肩背变化慢于爪尖，腕端在展开后小幅收稳，不能把龟身整体平移过峡谷。",
+            "gaze_and_head": "头朝跨越方向，眼睛关注近端岩岸的落脚区域；不向桥上人物定睛，不因两人微动作转头。",
+            "expression_change": "眼睑保持平缓，估量距离时略收窄后稳定；嘴部松弛闭合，不龇牙、不突然瞪眼。",
+            "silent_reaction": "对人的无反应来自尚未察觉；支撑肢承重和缓慢抬爪持续进行，不把静脸等同于整只龟冻结。",
+            "reaction_delay_sec": 0
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 3,
+            "purpose": "让观众读懂人物、桥头、石台与远端巨龟的关系，但尚未体验爪底压迫。",
+            "subjectivity": "objective",
+            "emotional_alignment": "靠近桥头两人的处境，暂作空间观察。",
+            "viewer_experience": "先知道巨龟体量与人的距离，看到阿岚在前、阿启在右后，危险还没有成为共同认识。",
+            "framing": "斜后方全景，保留双脚、近端桥锚和左后方石台。",
+            "camera": "近岸偏西南，约人物胸高，朝东北跨峡谷观察；位于桥纵轴西侧。",
+            "composition": "阿岚在画面左下，阿启在其右后，吊桥向画面右上远岸延伸；龟身局部接近上边框，避免完整居中展示巨兽。",
+            "movement": "固定机位，依靠龟爪缓慢抬升和人物呼吸产生内部变化。",
+            "foreground": "近端左侧桥锚占少量左下边缘，不遮两人的脚与石台入口。",
+            "action": "阿岚原地留意桥面，阿启低头看板缝；远端石背龟前爪已在抬升，身体与支撑肢留在远岸。",
+            "cut_reason": "3秒切近，让接下来绳索异常能在人物身体尺度上被看清。",
+            "motivation": "先提供最少但足够的空间依据，后续仰拍才不会把巨大爪体误读为另一位置的袭击。",
+            "fov": "中等广角，保持桥面纵深而不拉扯人物边缘。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 3,
+            "end_sec": 8,
+            "purpose": "连续呈现绳索先动、眼睛先找、头部后跟，以及阿启仍看脚下的信息差。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "贴近阿岚发现异常的过程，同时容纳阿启未察觉的状态。",
+            "viewer_experience": "观众先听见并看见索段绷直，再顺着阿岚的眼睛寻找画外来源。",
+            "framing": "偏侧前三分之四双人中近景，阿岚腰部以上为主，阿启在右后较小；索段与阿启低垂的头同时可辨。",
+            "camera": "桥纵轴西侧、略低于阿岚眼高，朝东偏北；与上一镜保持同侧，不穿越人物连线。",
+            "composition": "阿岚偏左，面前上方留出寻找方向；阿启在右后下层，目光方向与阿岚逐渐分开。",
+            "movement": "前半固定；阿岚头部抬起后才小幅上仰，8秒前仍不越过她的发现进度揭示完整爪底。",
+            "foreground": "左侧绳索斜入画面下缘，能看到绷紧前后曲线变化，不遮阿岚眼睛。",
+            "action": "3.3秒索段由微垂变直；3.55秒阿岚目光转向索段，4.1秒头部跟上，肩胸随后响应。阿启4.1秒只作脚踝修正，继续向下看；阿岚7.6秒已仰头，头肩小幅余势在8秒前收稳。",
+            "cut_reason": "阿岚的视线到达画外上方后，8秒才切到足以容纳爪底的仰视角度。",
+            "motivation": "用一个持续镜头让注意力差异自然显现，观众不必靠两个独立反应特写理解谁先发现。",
+            "fov": "正常视角，双人面部与绳索均保持可读。"
+          },
+          {
+            "shot_id": "S01_03",
+            "start_sec": 8,
+            "end_sec": 12,
+            "purpose": "兑现巨爪遮天，并停在阿岚呼吸被截断的体验上。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "阿岚的仰视与身体受到压迫的感受。",
+            "viewer_experience": "天空被爪底逐步挤掉，观众与阿岚同时感到尺度超出身体承受范围；不提前知道桥会怎样断。",
+            "framing": "贴近阿岚西侧肩外的低位仰拍，左下保留她的侧脸、嘴与一小段肩线，爪底从右上进入并占据大部分上方空间。",
+            "camera": "仍在桥纵轴西侧，低于阿岚肩部向东北上仰；不是巨爪的攻击视角。",
+            "composition": "阿岚侧脸压在左下边缘，视线指向右上爪底；天空从大块负空间缩为边缘细带。阿启处于右后画外，未改变位置。",
+            "movement": "固定等待爪体进入，容许爪尖先被上边框切去，不追求及时容纳完整轮廓。",
+            "foreground": "阿岚近侧肩线提供人体尺度，面部关键变化不被遮挡。",
+            "action": "前爪继续悬空伸展，9.2秒遮住主要天空并使人物区顶光减弱；阿岚眼睑打开、下颌微松，10秒吸气突然停住，肩胸停在半提状态。最后两秒保留目光与呼吸停顿；龟不看人，阿启画外仍关注脚下。",
+            "cut_reason": "12秒在未解除的仰视停顿结束本段，保留后续行动的起点，不提前接入发令或踩压。",
+            "motivation": "低机位把失去天空与呼吸中断放在同一画面，爪体的路径来自跨越动作而非攻击意图。",
+            "fov": "适度广角容纳侧脸与上空，避免鱼眼变形。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "阿岚": {
+                "position": "近岸桥头左侧，双脚在原落点",
+                "appearance": "成年女性，中等体型，暗红短外衣、深色长裤、束发；衣物完好无伤污，双手空着",
+                "attention": "留意桥面，头部未仰起",
+                "body": "自然呼吸，重心在双脚之间"
+              },
+              "阿启": {
+                "position": "阿岚右后方，双脚在原落点",
+                "appearance": "成年男性，略高于阿岚，蓝灰长袖短褂、深色长裤；左袖松量可供抓握，衣物完好无伤污，双手空着",
+                "attention": "低头看脚前板缝",
+                "body": "膝稍松，稳定站立"
+              },
+              "石背龟": {
+                "position": "主体在远岸岩面，支撑肢承重",
+                "appearance": "灰褐岩层状龟背，钝厚前爪，爪掌横宽约桥宽四倍；无新增伤损",
+                "attention": "看近岸落脚区域，尚未注意两人",
+                "foreclaw": "前爪已开始抬升，尚未伸到人物上空"
+              }
+            },
+            "scene": {
+              "layout": "近岸在南、远岸在北，桥纵向跨峡谷；左右以近岸面向远岸为准，石台在人物左后方，岩面沿石台外缘",
+              "anchors": "近端左桥锚、远端岩岸缺口、左后石台边缘固定",
+              "sky": "人物头顶主要天空尚未被爪体遮住"
+            },
+            "props": {
+              "bridge": "桥板完整，两人脚下未塌陷，桥端未受爪压",
+              "rope": "近端可见索段微垂，尚未突然绷紧"
+            },
+            "axis": "以桥纵轴为主轴，三个机位均在西侧；双人镜头阿岚左前、阿启右后",
+            "lighting": "日间柔和天光从上方偏东照入，人物区未被爪影覆盖"
+          },
+          "end": {
+            "characters": {
+              "阿岚": {
+                "position": "近岸桥头左侧，双脚在原落点",
+                "appearance": "成年女性，中等体型，暗红短外衣、深色长裤、束发；衣物完好无伤污，双手空着",
+                "attention": "仰头，目光锁住右上方巨爪下缘",
+                "body": "吸气中断，肩胸半提，重心仍在双脚之间"
+              },
+              "阿启": {
+                "position": "阿岚右后方，双脚在原落点",
+                "appearance": "成年男性，略高于阿岚，蓝灰长袖短褂、深色长裤；左袖松量可供抓握，衣物完好无伤污，双手空着",
+                "attention": "低头看同一桥板边缘，未察觉巨爪",
+                "body": "膝稍松，稳定站立"
+              },
+              "石背龟": {
+                "position": "主体在远岸岩面，支撑肢承重",
+                "appearance": "灰褐岩层状龟背，钝厚前爪，爪掌横宽约桥宽四倍；无新增伤损",
+                "attention": "看近岸落脚区域，尚未注意两人",
+                "foreclaw": "前爪悬于人物上空，尚未接触桥端"
+              }
+            },
+            "scene": {
+              "layout": "近岸在南、远岸在北，桥纵向跨峡谷；左右以近岸面向远岸为准，石台在人物左后方，岩面沿石台外缘",
+              "anchors": "近端左桥锚、远端岩岸缺口、左后石台边缘固定",
+              "sky": "巨爪遮住人物头顶主要天空，仅边缘留天光"
+            },
+            "props": {
+              "bridge": "桥板完整，两人脚下未塌陷，桥端未受爪压",
+              "rope": "近端可见索段已绷直，保持张力"
+            },
+            "axis": "以桥纵轴为主轴，三个机位均在西侧；双人镜头阿岚左前、阿启右后",
+            "lighting": "同一日间天光，爪体遮挡使人物区顶光减弱，东侧散射光仍在"
+          },
+          "changes": [
+            {
+              "path": "props.rope",
+              "before": "近端可见索段微垂，尚未突然绷紧",
+              "after": "近端可见索段已绷直，保持张力",
+              "at_sec": 3.3,
+              "shot_id": "S01_02",
+              "reason": "先呈现剧本指定的绳索预兆，不补写爪体提前压桥。"
+            },
+            {
+              "path": "characters.阿岚.attention",
+              "before": "留意桥面，头部未仰起",
+              "after": "眼睛沿左前方绳索向远端上方找，头暂未跟随",
+              "at_sec": 3.55,
+              "shot_id": "S01_02",
+              "reason": "眼神先响应绳索变化。"
+            },
+            {
+              "path": "characters.阿岚.attention",
+              "before": "眼睛沿左前方绳索向远端上方找，头暂未跟随",
+              "after": "目光继续向上，头部开始跟随抬起",
+              "at_sec": 4.1,
+              "shot_id": "S01_02",
+              "reason": "头部晚于眼睛启动。"
+            },
+            {
+              "path": "characters.阿启.attention",
+              "before": "低头看脚前板缝",
+              "after": "低头看同一桥板边缘，未察觉巨爪",
+              "at_sec": 4.1,
+              "shot_id": "S01_02",
+              "reason": "阿启晚于阿岚作近处确认，并未共享高处信息。"
+            },
+            {
+              "path": "characters.阿岚.attention",
+              "before": "目光继续向上，头部开始跟随抬起",
+              "after": "仰头，目光锁住右上方巨爪下缘",
+              "at_sec": 7.6,
+              "shot_id": "S01_02",
+              "reason": "循索寻找抵达上方，下一镜才展开她所见的尺度。"
+            },
+            {
+              "path": "characters.石背龟.foreclaw",
+              "before": "前爪已开始抬升，尚未伸到人物上空",
+              "after": "前爪悬于人物上空，尚未接触桥端",
+              "at_sec": 9.2,
+              "shot_id": "S01_03",
+              "reason": "连续抬升伸展抵达遮天位置，主体不离开远岸。"
+            },
+            {
+              "path": "scene.sky",
+              "before": "人物头顶主要天空尚未被爪体遮住",
+              "after": "巨爪遮住人物头顶主要天空，仅边缘留天光",
+              "at_sec": 9.2,
+              "shot_id": "S01_03",
+              "reason": "爪底进入人物上空形成遮挡。"
+            },
+            {
+              "path": "lighting",
+              "before": "日间柔和天光从上方偏东照入，人物区未被爪影覆盖",
+              "after": "同一日间天光，爪体遮挡使人物区顶光减弱，东侧散射光仍在",
+              "at_sec": 9.2,
+              "shot_id": "S01_03",
+              "reason": "光线变化来自实体遮挡，不改变时间或光源。"
+            },
+            {
+              "path": "characters.阿岚.body",
+              "before": "自然呼吸，重心在双脚之间",
+              "after": "吸气中断，肩胸半提，重心仍在双脚之间",
+              "at_sec": 10,
+              "shot_id": "S01_03",
+              "reason": "遮天尺度被认知后，吸气卡住；不以退步替代剧本停顿。"
+            }
+          ],
+          "scene_lock": [
+            "本方案坐标与外观为无资产条件下的文字设计，不声称来自参考图。近岸南、远岸北，石台在人物左后方；不镜像。",
+            "近端左桥锚、远岸缺口、石台与外缘岩面固定。石台留有身体止稳余量，本段不安排人物进入。",
+            "爪掌横宽约桥宽四倍，前肢长度足以从远岸主体上方伸至人物上空；不通过移动龟身或改变峡谷宽度完成遮天。"
+          ],
+          "constraints": [
+            "character_alan、character_aqi、creature_stoneback_turtle、scene_canyon_bridge_ledge、prop_suspension_bridge、blocking_canyon_escape、style_reference全部为MODEL_GENERATED；用户已确认无资产，不重复索取，不伪造图片审阅。",
+            "采用商业动画的清晰动作轮廓与有重量的体块，岩背偏粗糙、衣料偏哑光；这些是本方案生成约束，不是已有风格资产。",
+            "S01仅完成预兆与揭示：不说‘退回去！’，不抓袖、不后撤、不压桥、不折板、不令巨龟察觉人物。",
+            "阿启左袖保持可抓握但本段无人触碰；双手不持新增道具。",
+            "远端爪体的具体后续桥端接触点本段不发生、不锁定；当前悬空轨迹必须自洽。",
+            "状态表记录持续变化；阿启短暂踝部修正与阿岚头肩余势均在原站位收稳，不构成瞬移或新落脚。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "0—3秒建立空间，巨龟抬爪已在进行，人物没有为了开场同步启动。",
+          "3—8秒让绳索、阿岚眼睛、头肩依次响应；阿启只完成较迟的脚下确认，双人注意方向持续分离。",
+          "8—10秒用爪体进入与遮光兑现尺度；10—12秒保留呼吸卡住后的静止，不增加切镜或提前发令。",
+          "镜长3、5、4秒由空间阅读、寻找过程与遮天停顿决定；总时长12秒，构成单一发现Beat。"
+        ],
+        "audio": {
+          "dialogue": [],
+          "ambience": [
+            "峡谷持续低而疏的风声，遮天时仍存在，不以突然全静模拟超自然效果。"
+          ],
+          "sfx": [
+            "3.3秒绳纤维受力的短促绷响，响度足以引起阿岚注意，不加断裂音。",
+            "阿启微小平衡修正产生轻微鞋底与桥板摩擦声。",
+            "阿岚抬头时衣料轻擦，10秒可辨的一次吸气被截住，之后留下短暂停顿。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "先让观众认清共同空间，再留在两人的注意力差异上，最后以阿岚侧脸和遮天爪底同框兑现压迫。巨龟只是跨越，恐惧来自尺度与迟到的认识；本段把爆发前的停顿拍完整，不借用后续断桥动作制造提前高潮。禁止BGM、配乐和音乐。",
+        "qc_passed": true,
+        "qc_review": {
+          "reviewer": "导演作者自审；依据冻结09清单逐项检查，仅为文本方案自审，不代表独立审核或用户确认。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "三角色分别辨认异常、确认脚下、估量跨越，潜台词未将巨龟改为蓄意攻击者。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "阿岚从收眉寻找至眼睑打开、下颌松开、吸气停住；阿启仅收眉确认近处。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "阿岚眼头肩分层并有余势收稳；龟由支撑肢承重带动肩腕。本段高潮为呼吸骤停，不强加跑跳爆发。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "全段无对白；阿启持续看脚下并微调踝部，巨龟持续承重抬爪。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "绳索3.3秒变化，阿岚3.55秒反应，阿启4.1秒仅作近处确认；龟不对人反应。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "对白为空，动作由绳索与视线触发，未借下一段命令搭配手势。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "仰头与半途卡住的吸气来自所见尺度；不尖叫弹跳或添加喜剧迟钝。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "三镜分别是空间客观观察、贴近阿岚寻找的半主观观察、阿岚尺度体验的半主观仰拍。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "全景、持续双人中近景、低位仰拍各有用途，没有连续居中正反打。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "第三镜低位为同框呈现爪底遮天与阿岚呼吸变化；没有额外倾斜地平线。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "当前高潮是遮天而非断桥；爪体侵入上方空间，未用远距离侧景消解压迫。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "第二镜先跟随阿岚寻找，第三镜才展开爪底；爪尖允许出框，不预揭接触点与桥毁结果。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "10—12秒保持机位与呼吸停顿，让静止承载惊惧。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "人物双脚和龟身起止位置一致，所有抬头与抬爪变化均记录于对应镜头。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "双人镜头保持阿岚左前、阿启右后，石台维持左后方。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "阿岚沿左前绳索转至右上爪底，阿启只看板缝和板边，龟看近岸落脚区。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "三机位均在桥纵轴西侧，局部转角不穿过双人连线。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "索段由微垂变绷直有时间记录；桥板完整且未受爪压，未加入碎木或抓袖。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "左桥锚、远岸缺口与左后石台是固定锚点，近景裁切不重建背景。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "两人的颜色、衣物轮廓、空手状态与无伤污状态起止一致，阿启左袖未被触碰。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "注册表无AVAILABLE资产，无需引用外部图；未虚构审阅或外部空间真值。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "连续性约束逐项标明七项资产均为MODEL_GENERATED，并提供身份、尺度、位置和风格约束。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "忽略资产旧备注中的索取措辞，以已确认缺失状态为准，方案未重复索取。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "阿启有脚下确认过程，龟有持续承重与腕端迟滞；画外延续既有注意而非停止角色活动。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "两人的触发时间、视线目标和反应幅度不同，巨龟不响应人物。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "三镜3、5、4秒，寻找分层占最长时间，结尾另留两秒停顿。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "人物偏置、爪尖出框、天空被挤压，构图服从信息与尺度而非对称展示。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "阿岚头肩有余势回落，阿启微调平衡，龟腕晚于肩端跟随，均有身体质量依据。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "仅在空间阅读、视线抵达与遮天揭示时改变观看方式，每镜动机对应当下信息。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "作者判断：可按清楚站位、分层表演、持续镜头与遮天停顿制作；尚无成片可验证实际执行效果。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "声音仅含峡谷风、绳索受力、鞋底和衣料摩擦、阿岚吸气；本段对白为空。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，导演理由明确禁止BGM、配乐和音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      },
+      "qc_report": {
+        "passed": true,
+        "plan_hash": "aab7419b0e7a4e6604e3e2fd0ff3befb34ff24258a2e90ed13f5a98334066def",
+        "reviewer": "导演作者自审；依据冻结09清单逐项检查，仅为文本方案自审，不代表独立审核或用户确认。",
+        "items": [
+          {
+            "id": "HARD",
+            "passed": true,
+            "evidence": "Schema、资产、时长、时间轴、动机、连续性、声音硬校验通过"
+          },
+          {
+            "id": "A01",
+            "passed": true,
+            "evidence": "三角色分别辨认异常、确认脚下、估量跨越，潜台词未将巨龟改为蓄意攻击者。",
+            "source": "modules/09_QC_CHECKLIST.md:7"
+          },
+          {
+            "id": "A02",
+            "passed": true,
+            "evidence": "阿岚从收眉寻找至眼睑打开、下颌松开、吸气停住；阿启仅收眉确认近处。",
+            "source": "modules/09_QC_CHECKLIST.md:8"
+          },
+          {
+            "id": "A03",
+            "passed": true,
+            "evidence": "阿岚眼头肩分层并有余势收稳；龟由支撑肢承重带动肩腕。本段高潮为呼吸骤停，不强加跑跳爆发。",
+            "source": "modules/09_QC_CHECKLIST.md:9"
+          },
+          {
+            "id": "A04",
+            "passed": true,
+            "evidence": "全段无对白；阿启持续看脚下并微调踝部，巨龟持续承重抬爪。",
+            "source": "modules/09_QC_CHECKLIST.md:10"
+          },
+          {
+            "id": "A05",
+            "passed": true,
+            "evidence": "绳索3.3秒变化，阿岚3.55秒反应，阿启4.1秒仅作近处确认；龟不对人反应。",
+            "source": "modules/09_QC_CHECKLIST.md:11"
+          },
+          {
+            "id": "A06",
+            "passed": true,
+            "evidence": "对白为空，动作由绳索与视线触发，未借下一段命令搭配手势。",
+            "source": "modules/09_QC_CHECKLIST.md:12"
+          },
+          {
+            "id": "A07",
+            "passed": true,
+            "evidence": "仰头与半途卡住的吸气来自所见尺度；不尖叫弹跳或添加喜剧迟钝。",
+            "source": "modules/09_QC_CHECKLIST.md:13"
+          },
+          {
+            "id": "B01",
+            "passed": true,
+            "evidence": "三镜分别是空间客观观察、贴近阿岚寻找的半主观观察、阿岚尺度体验的半主观仰拍。",
+            "source": "modules/09_QC_CHECKLIST.md:17"
+          },
+          {
+            "id": "B02",
+            "passed": true,
+            "evidence": "全景、持续双人中近景、低位仰拍各有用途，没有连续居中正反打。",
+            "source": "modules/09_QC_CHECKLIST.md:18"
+          },
+          {
+            "id": "B03",
+            "passed": true,
+            "evidence": "第三镜低位为同框呈现爪底遮天与阿岚呼吸变化；没有额外倾斜地平线。",
+            "source": "modules/09_QC_CHECKLIST.md:19"
+          },
+          {
+            "id": "B04",
+            "passed": true,
+            "evidence": "当前高潮是遮天而非断桥；爪体侵入上方空间，未用远距离侧景消解压迫。",
+            "source": "modules/09_QC_CHECKLIST.md:20"
+          },
+          {
+            "id": "B05",
+            "passed": true,
+            "evidence": "第二镜先跟随阿岚寻找，第三镜才展开爪底；爪尖允许出框，不预揭接触点与桥毁结果。",
+            "source": "modules/09_QC_CHECKLIST.md:21"
+          },
+          {
+            "id": "B06",
+            "passed": true,
+            "evidence": "10—12秒保持机位与呼吸停顿，让静止承载惊惧。",
+            "source": "modules/09_QC_CHECKLIST.md:22"
+          },
+          {
+            "id": "C01",
+            "passed": true,
+            "evidence": "人物双脚和龟身起止位置一致，所有抬头与抬爪变化均记录于对应镜头。",
+            "source": "modules/09_QC_CHECKLIST.md:26"
+          },
+          {
+            "id": "C02",
+            "passed": true,
+            "evidence": "双人镜头保持阿岚左前、阿启右后，石台维持左后方。",
+            "source": "modules/09_QC_CHECKLIST.md:27"
+          },
+          {
+            "id": "C03",
+            "passed": true,
+            "evidence": "阿岚沿左前绳索转至右上爪底，阿启只看板缝和板边，龟看近岸落脚区。",
+            "source": "modules/09_QC_CHECKLIST.md:28"
+          },
+          {
+            "id": "C04",
+            "passed": true,
+            "evidence": "三机位均在桥纵轴西侧，局部转角不穿过双人连线。",
+            "source": "modules/09_QC_CHECKLIST.md:29"
+          },
+          {
+            "id": "C05",
+            "passed": true,
+            "evidence": "索段由微垂变绷直有时间记录；桥板完整且未受爪压，未加入碎木或抓袖。",
+            "source": "modules/09_QC_CHECKLIST.md:30"
+          },
+          {
+            "id": "C06",
+            "passed": true,
+            "evidence": "左桥锚、远岸缺口与左后石台是固定锚点，近景裁切不重建背景。",
+            "source": "modules/09_QC_CHECKLIST.md:31"
+          },
+          {
+            "id": "C07",
+            "passed": true,
+            "evidence": "两人的颜色、衣物轮廓、空手状态与无伤污状态起止一致，阿启左袖未被触碰。",
+            "source": "modules/09_QC_CHECKLIST.md:32"
+          },
+          {
+            "id": "D01",
+            "passed": true,
+            "evidence": "注册表无AVAILABLE资产，无需引用外部图；未虚构审阅或外部空间真值。",
+            "source": "modules/09_QC_CHECKLIST.md:36"
+          },
+          {
+            "id": "D02",
+            "passed": true,
+            "evidence": "连续性约束逐项标明七项资产均为MODEL_GENERATED，并提供身份、尺度、位置和风格约束。",
+            "source": "modules/09_QC_CHECKLIST.md:37"
+          },
+          {
+            "id": "D03",
+            "passed": true,
+            "evidence": "忽略资产旧备注中的索取措辞，以已确认缺失状态为准，方案未重复索取。",
+            "source": "modules/09_QC_CHECKLIST.md:38"
+          },
+          {
+            "id": "E01",
+            "passed": true,
+            "evidence": "阿启有脚下确认过程，龟有持续承重与腕端迟滞；画外延续既有注意而非停止角色活动。",
+            "source": "modules/09_QC_CHECKLIST.md:42"
+          },
+          {
+            "id": "E02",
+            "passed": true,
+            "evidence": "两人的触发时间、视线目标和反应幅度不同，巨龟不响应人物。",
+            "source": "modules/09_QC_CHECKLIST.md:43"
+          },
+          {
+            "id": "E03",
+            "passed": true,
+            "evidence": "三镜3、5、4秒，寻找分层占最长时间，结尾另留两秒停顿。",
+            "source": "modules/09_QC_CHECKLIST.md:44"
+          },
+          {
+            "id": "E04",
+            "passed": true,
+            "evidence": "人物偏置、爪尖出框、天空被挤压，构图服从信息与尺度而非对称展示。",
+            "source": "modules/09_QC_CHECKLIST.md:45"
+          },
+          {
+            "id": "E05",
+            "passed": true,
+            "evidence": "阿岚头肩有余势回落，阿启微调平衡，龟腕晚于肩端跟随，均有身体质量依据。",
+            "source": "modules/09_QC_CHECKLIST.md:46"
+          },
+          {
+            "id": "E06",
+            "passed": true,
+            "evidence": "仅在空间阅读、视线抵达与遮天揭示时改变观看方式，每镜动机对应当下信息。",
+            "source": "modules/09_QC_CHECKLIST.md:47"
+          },
+          {
+            "id": "E07",
+            "passed": true,
+            "evidence": "作者判断：可按清楚站位、分层表演、持续镜头与遮天停顿制作；尚无成片可验证实际执行效果。",
+            "source": "modules/09_QC_CHECKLIST.md:48"
+          },
+          {
+            "id": "F01",
+            "passed": true,
+            "evidence": "声音仅含峡谷风、绳索受力、鞋底和衣料摩擦、阿岚吸气；本段对白为空。",
+            "source": "modules/09_QC_CHECKLIST.md:52"
+          },
+          {
+            "id": "F02",
+            "passed": true,
+            "evidence": "audio.bgm为FORBIDDEN，导演理由明确禁止BGM、配乐和音乐。",
+            "source": "modules/09_QC_CHECKLIST.md:53"
+          }
+        ]
+      },
+      "approval": {
+        "user_text": "确认",
+        "plan_revision": 1,
+        "plan_hash": "aab7419b0e7a4e6604e3e2fd0ff3befb34ff24258a2e90ed13f5a98334066def",
+        "at": "2026-09-13T13:44:10.820716+00:00"
+      },
+      "final_prompt": {
+        "segment_id": "S01",
+        "duration_sec": 12,
+        "one_line_goal": "建立桥头人物与远端巨龟的危险关系，完成绳索预兆到巨爪遮天的揭示，让阿岚先察觉、阿启仍未察觉的信息差成立。",
+        "assets": [],
+        "model_generated_items": [
+          "character_alan：character_alan：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "character_aqi：character_aqi：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "creature_stoneback_turtle：creature_stoneback_turtle：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "scene_canyon_bridge_ledge：scene_canyon_bridge_ledge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_suspension_bridge：prop_suspension_bridge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "blocking_canyon_escape：blocking_canyon_escape：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "style_reference：style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "scene_lock": [
+          "本方案坐标与外观为无资产条件下的文字设计，不声称来自参考图。近岸南、远岸北，石台在人物左后方；不镜像。",
+          "近端左桥锚、远岸缺口、石台与外缘岩面固定。石台留有身体止稳余量，本段不安排人物进入。",
+          "爪掌横宽约桥宽四倍，前肢长度足以从远岸主体上方伸至人物上空；不通过移动龟身或改变峡谷宽度完成遮天。",
+          "初始 characters.阿岚.position：近岸桥头左侧，双脚在原落点",
+          "初始 characters.阿岚.appearance：成年女性，中等体型，暗红短外衣、深色长裤、束发；衣物完好无伤污，双手空着",
+          "初始 characters.阿岚.attention：留意桥面，头部未仰起",
+          "初始 characters.阿岚.body：自然呼吸，重心在双脚之间",
+          "初始 characters.阿启.position：阿岚右后方，双脚在原落点",
+          "初始 characters.阿启.appearance：成年男性，略高于阿岚，蓝灰长袖短褂、深色长裤；左袖松量可供抓握，衣物完好无伤污，双手空着",
+          "初始 characters.阿启.attention：低头看脚前板缝",
+          "初始 characters.阿启.body：膝稍松，稳定站立",
+          "初始 characters.石背龟.position：主体在远岸岩面，支撑肢承重",
+          "初始 characters.石背龟.appearance：灰褐岩层状龟背，钝厚前爪，爪掌横宽约桥宽四倍；无新增伤损",
+          "初始 characters.石背龟.attention：看近岸落脚区域，尚未注意两人",
+          "初始 characters.石背龟.foreclaw：前爪已开始抬升，尚未伸到人物上空",
+          "初始 scene.layout：近岸在南、远岸在北，桥纵向跨峡谷；左右以近岸面向远岸为准，石台在人物左后方，岩面沿石台外缘",
+          "初始 scene.anchors：近端左桥锚、远端岩岸缺口、左后石台边缘固定",
+          "初始 scene.sky：人物头顶主要天空尚未被爪体遮住",
+          "初始 props.bridge：桥板完整，两人脚下未塌陷，桥端未受爪压",
+          "初始 props.rope：近端可见索段微垂，尚未突然绷紧",
+          "初始 axis：以桥纵轴为主轴，三个机位均在西侧；双人镜头阿岚左前、阿启右后",
+          "初始 lighting：日间柔和天光从上方偏东照入，人物区未被爪影覆盖"
+        ],
+        "performances": {
+          "阿岚": {
+            "emotion_curve": [
+              "平常留意桥面",
+              "绳索异常引起定睛",
+              "循索抬头",
+              "看清遮天巨爪后呼吸卡住"
+            ],
+            "action_chain": "绳索在3.3秒绷紧；3.55秒眼睛先落向左前方绳索，短停后沿其向远端上方寻找；4.1秒头才开始跟随，肩胸稍后展开。8秒起巨爪侵入上空，她保持原地，10秒吸气中断，直到段尾不发令、不抓人。",
+            "weight_and_body": "双脚始终在桥头原落点。寻找时重心仍在两脚之间，头抬起带动胸骨微升；肩部抬幅略过后回落，发现巨爪时膝部变硬、指尖停在半蜷状态，不额外后退。",
+            "gaze_and_head": "眼睛先向左前下方索段，再沿索向远端上方；头晚约0.55秒跟随眼神，最终仰视前爪下缘，不先看阿启。",
+            "expression_change": "眉间先轻收，瞳向上找；识别爪形后上眼睑打开，下颌微松，嘴唇分开准备吸气却停住，不能直接切换成完整尖叫脸。",
+            "silent_reaction": "全段无台词；最后保持未吸完一口气的短暂停顿，以眼神锁住爪底而非连续抖动表现惊惧。",
+            "reaction_delay_sec": 0.25
+          },
+          "阿启": {
+            "emotion_curve": [
+              "专注脚下",
+              "感到细小脚底变化仍向下确认"
+            ],
+            "action_chain": "开场低头看脚前板缝，脚不迈出。绳索绷紧后约0.8秒，脚趾在鞋内轻扣、踝部作小幅平衡修正，目光移到同一块板的边缘；巨爪遮光后仍维持这项确认，不跟随阿岚抬头。",
+            "weight_and_body": "位于阿岚右后方，双脚保持落点，膝稍松；细小踝部调整先发生，肩头随后收稳，避免全身同时一震。双手自然垂置，左袖完整且未被抓住。",
+            "gaze_and_head": "头朝下，眼睛只从脚尖前板缝移到板边，不偷看巨爪或阿岚；在最后镜头处于画外时仍维持这一注意方向。",
+            "expression_change": "嘴唇自然合拢；脚底变化后眉心略聚，确认板边时下唇轻收，不出现已经理解巨爪威胁的惊恐表情。",
+            "silent_reaction": "以小幅平衡恢复和近处视线移动持续生活在场景中；不提前做下一段回收重心的大动作。",
+            "reaction_delay_sec": 0.8
+          },
+          "石背龟": {
+            "emotion_curve": [
+              "平静估量跨越",
+              "保持对远处落脚区域的关注"
+            ],
+            "action_chain": "开场前爪已在抬升途中，不重新从地面起步；支撑肢承重，肩关节缓慢带起前爪，腕端稍迟跟上。爪体沿峡谷上空向近端伸展，8秒后进入人物上空视域，9.2秒遮住阿岚头顶主要天空；本段始终悬空，不压桥。",
+            "weight_and_body": "身体主体留在远端岩岸，支撑肢持续承重；石背质量使肩背变化慢于爪尖，腕端在展开后小幅收稳，不能把龟身整体平移过峡谷。",
+            "gaze_and_head": "头朝跨越方向，眼睛关注近端岩岸的落脚区域；不向桥上人物定睛，不因两人微动作转头。",
+            "expression_change": "眼睑保持平缓，估量距离时略收窄后稳定；嘴部松弛闭合，不龇牙、不突然瞪眼。",
+            "silent_reaction": "对人的无反应来自尚未察觉；支撑肢承重和缓慢抬爪持续进行，不把静脸等同于整只龟冻结。",
+            "reaction_delay_sec": 0
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 3,
+            "subjectivity": "objective",
+            "framing": "斜后方全景，保留双脚、近端桥锚和左后方石台。",
+            "camera": "近岸偏西南，约人物胸高，朝东北跨峡谷观察；位于桥纵轴西侧。",
+            "composition": "阿岚在画面左下，阿启在其右后，吊桥向画面右上远岸延伸；龟身局部接近上边框，避免完整居中展示巨兽。",
+            "movement": "固定机位，依靠龟爪缓慢抬升和人物呼吸产生内部变化。",
+            "foreground": "近端左侧桥锚占少量左下边缘，不遮两人的脚与石台入口。",
+            "action": "阿岚原地留意桥面，阿启低头看板缝；远端石背龟前爪已在抬升，身体与支撑肢留在远岸。",
+            "fov": "中等广角，保持桥面纵深而不拉扯人物边缘。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 3,
+            "end_sec": 8,
+            "subjectivity": "semi_subjective",
+            "framing": "偏侧前三分之四双人中近景，阿岚腰部以上为主，阿启在右后较小；索段与阿启低垂的头同时可辨。",
+            "camera": "桥纵轴西侧、略低于阿岚眼高，朝东偏北；与上一镜保持同侧，不穿越人物连线。",
+            "composition": "阿岚偏左，面前上方留出寻找方向；阿启在右后下层，目光方向与阿岚逐渐分开。",
+            "movement": "前半固定；阿岚头部抬起后才小幅上仰，8秒前仍不越过她的发现进度揭示完整爪底。",
+            "foreground": "左侧绳索斜入画面下缘，能看到绷紧前后曲线变化，不遮阿岚眼睛。",
+            "action": "3.3秒索段由微垂变直；3.55秒阿岚目光转向索段，4.1秒头部跟上，肩胸随后响应。阿启4.1秒只作脚踝修正，继续向下看；阿岚7.6秒已仰头，头肩小幅余势在8秒前收稳。",
+            "fov": "正常视角，双人面部与绳索均保持可读。"
+          },
+          {
+            "shot_id": "S01_03",
+            "start_sec": 8,
+            "end_sec": 12,
+            "subjectivity": "semi_subjective",
+            "framing": "贴近阿岚西侧肩外的低位仰拍，左下保留她的侧脸、嘴与一小段肩线，爪底从右上进入并占据大部分上方空间。",
+            "camera": "仍在桥纵轴西侧，低于阿岚肩部向东北上仰；不是巨爪的攻击视角。",
+            "composition": "阿岚侧脸压在左下边缘，视线指向右上爪底；天空从大块负空间缩为边缘细带。阿启处于右后画外，未改变位置。",
+            "movement": "固定等待爪体进入，容许爪尖先被上边框切去，不追求及时容纳完整轮廓。",
+            "foreground": "阿岚近侧肩线提供人体尺度，面部关键变化不被遮挡。",
+            "action": "前爪继续悬空伸展，9.2秒遮住主要天空并使人物区顶光减弱；阿岚眼睑打开、下颌微松，10秒吸气突然停住，肩胸停在半提状态。最后两秒保留目光与呼吸停顿；龟不看人，阿启画外仍关注脚下。",
+            "fov": "适度广角容纳侧脸与上空，避免鱼眼变形。"
+          }
+        ],
+        "timing": [
+          "0—3秒建立空间，巨龟抬爪已在进行，人物没有为了开场同步启动。",
+          "3—8秒让绳索、阿岚眼睛、头肩依次响应；阿启只完成较迟的脚下确认，双人注意方向持续分离。",
+          "8—10秒用爪体进入与遮光兑现尺度；10—12秒保留呼吸卡住后的静止，不增加切镜或提前发令。",
+          "镜长3、5、4秒由空间阅读、寻找过程与遮天停顿决定；总时长12秒，构成单一发现Beat。"
+        ],
+        "audio": {
+          "dialogue": [],
+          "ambience": [
+            "峡谷持续低而疏的风声，遮天时仍存在，不以突然全静模拟超自然效果。"
+          ],
+          "sfx": [
+            "3.3秒绳纤维受力的短促绷响，响度足以引起阿岚注意，不加断裂音。",
+            "阿启微小平衡修正产生轻微鞋底与桥板摩擦声。",
+            "阿岚抬头时衣料轻擦，10秒可辨的一次吸气被截住，之后留下短暂停顿。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "constraints": [
+          "character_alan、character_aqi、creature_stoneback_turtle、scene_canyon_bridge_ledge、prop_suspension_bridge、blocking_canyon_escape、style_reference全部为MODEL_GENERATED；用户已确认无资产，不重复索取，不伪造图片审阅。",
+          "采用商业动画的清晰动作轮廓与有重量的体块，岩背偏粗糙、衣料偏哑光；这些是本方案生成约束，不是已有风格资产。",
+          "S01仅完成预兆与揭示：不说‘退回去！’，不抓袖、不后撤、不压桥、不折板、不令巨龟察觉人物。",
+          "阿启左袖保持可抓握但本段无人触碰；双手不持新增道具。",
+          "远端爪体的具体后续桥端接触点本段不发生、不锁定；当前悬空轨迹必须自洽。",
+          "状态表记录持续变化；阿启短暂踝部修正与阿岚头肩余势均在原站位收稳，不构成瞬移或新落脚。",
+          "禁止 BGM；禁止配乐；禁止背景音乐；不要自动生成音乐。",
+          "3.3 秒，props.rope：近端可见索段微垂，尚未突然绷紧 → 近端可见索段已绷直，保持张力。",
+          "3.55 秒，characters.阿岚.attention：留意桥面，头部未仰起 → 眼睛沿左前方绳索向远端上方找，头暂未跟随。",
+          "4.1 秒，characters.阿岚.attention：眼睛沿左前方绳索向远端上方找，头暂未跟随 → 目光继续向上，头部开始跟随抬起。",
+          "4.1 秒，characters.阿启.attention：低头看脚前板缝 → 低头看同一桥板边缘，未察觉巨爪。",
+          "7.6 秒，characters.阿岚.attention：目光继续向上，头部开始跟随抬起 → 仰头，目光锁住右上方巨爪下缘。",
+          "9.2 秒，characters.石背龟.foreclaw：前爪已开始抬升，尚未伸到人物上空 → 前爪悬于人物上空，尚未接触桥端。",
+          "9.2 秒，scene.sky：人物头顶主要天空尚未被爪体遮住 → 巨爪遮住人物头顶主要天空，仅边缘留天光。",
+          "9.2 秒，lighting：日间柔和天光从上方偏东照入，人物区未被爪影覆盖 → 同一日间天光，爪体遮挡使人物区顶光减弱，东侧散射光仍在。",
+          "10 秒，characters.阿岚.body：自然呼吸，重心在双脚之间 → 吸气中断，肩胸半提，重心仍在双脚之间。",
+          "结束 characters.阿岚.position：近岸桥头左侧，双脚在原落点",
+          "结束 characters.阿岚.appearance：成年女性，中等体型，暗红短外衣、深色长裤、束发；衣物完好无伤污，双手空着",
+          "结束 characters.阿岚.attention：仰头，目光锁住右上方巨爪下缘",
+          "结束 characters.阿岚.body：吸气中断，肩胸半提，重心仍在双脚之间",
+          "结束 characters.阿启.position：阿岚右后方，双脚在原落点",
+          "结束 characters.阿启.appearance：成年男性，略高于阿岚，蓝灰长袖短褂、深色长裤；左袖松量可供抓握，衣物完好无伤污，双手空着",
+          "结束 characters.阿启.attention：低头看同一桥板边缘，未察觉巨爪",
+          "结束 characters.阿启.body：膝稍松，稳定站立",
+          "结束 characters.石背龟.position：主体在远岸岩面，支撑肢承重",
+          "结束 characters.石背龟.appearance：灰褐岩层状龟背，钝厚前爪，爪掌横宽约桥宽四倍；无新增伤损",
+          "结束 characters.石背龟.attention：看近岸落脚区域，尚未注意两人",
+          "结束 characters.石背龟.foreclaw：前爪悬于人物上空，尚未接触桥端",
+          "结束 scene.layout：近岸在南、远岸在北，桥纵向跨峡谷；左右以近岸面向远岸为准，石台在人物左后方，岩面沿石台外缘",
+          "结束 scene.anchors：近端左桥锚、远端岩岸缺口、左后石台边缘固定",
+          "结束 scene.sky：巨爪遮住人物头顶主要天空，仅边缘留天光",
+          "结束 props.bridge：桥板完整，两人脚下未塌陷，桥端未受爪压",
+          "结束 props.rope：近端可见索段已绷直，保持张力",
+          "结束 axis：以桥纵轴为主轴，三个机位均在西侧；双人镜头阿岚左前、阿启右后",
+          "结束 lighting：同一日间天光，爪体遮挡使人物区顶光减弱，东侧散射光仍在"
+        ]
+      },
+      "completed": true
+    },
+    {
+      "segment_id": "S02",
+      "estimated_duration_sec": 20,
+      "dramatic_goal": "完成发令、抓袖撤退、桥板折裂和石台止稳的完整逃生动作链，再以巨龟迟来的察觉与两人未消的余悸收束，保持危险源于无意踩压。",
+      "emotion_curve": [
+        "阿岚将惊惧转为急迫命令",
+        "桥端受压，两人带着反应差撤离",
+        "桥板折裂，危险达到峰值",
+        "跨上石台并止稳，身体仍有惯性",
+        "巨龟停步，两人喘息但尚不敢移开目光"
+      ],
+      "start_content": "阿岚：退回去！",
+      "end_content": "两人喘息，目光没有立刻离开巨爪。",
+      "required_assets": [
+        "character_alan",
+        "character_aqi",
+        "creature_stoneback_turtle",
+        "scene_canyon_bridge_ledge",
+        "prop_suspension_bridge",
+        "blocking_canyon_escape",
+        "style_reference"
+      ],
+      "complexity_notes": "承接S01巨爪遮天、阿岚呼吸卡住及阿启注意脚下的状态。包含双人牵引、重心回收和桥体破坏，负荷集中于同一撤离路径，保持动作链完整，不另增独立调度或机位需求。固定抓阿启左袖、向左后方石台退、桥板在面前折裂及上台后的惯性小步；撑岩手与松手时点待导演设计明确。巨龟察觉并停住下一步，不擅自抬走受力前爪。预留止稳与喘息的停顿；全部资产为MODEL_GENERATED，声音仅需台词、必要动作音与环境声，禁止BGM。",
+      "asset_gate_passed": true,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "阿岚：退回去！石背龟前爪压低桥端，阿岚抓住阿启左袖向左后方石台退，阿启晚半拍才把重心拉回来。桥板在他们面前折裂，碎木落入峡谷。阿岚跨上石台后仍向后冲了一小步，阿启用另一只手撑住岩面。石背龟才觉察绳索震动，停住下一步。两人喘息，目光没有立刻离开巨爪。",
+      "asset_snapshot": {
+        "assets": [
+          {
+            "asset_id": "character_alan",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供阿岚已有设定图或多角度图；若没有，请明确说明没有。需确认年龄感、体型、服装轮廓及可活动范围。目前未收到或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_alan：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_aqi",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供船工阿启已有设定图或多角度图；若没有，请明确说明没有。左袖必须支持抓握，需确认与阿岚的身高差及手臂活动条件；不因船工身份额外索取船只。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_aqi：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "creature_stoneback_turtle",
+            "category": "creature",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供石背龟整体及前爪参考；若没有，请明确说明没有。需确认石背识别特征、体量、前爪接触结构及与峡谷吊桥的尺度关系。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "creature_stoneback_turtle：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "scene_canyon_bridge_ledge",
+            "category": "scene",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供峡谷、吊桥两端及左后方石台的场景总览或方向母图；若没有，请明确说明没有。重点是桥头通路、石台面积与高差、可撑扶岩面、光线方向及远端巨龟位置。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "scene_canyon_bridge_ledge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_suspension_bridge",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供吊桥绳索、桥板、锚点结构及已有破损状态参考；若包含在场景资产中可共用，不必另做。若没有，请明确说明没有。需支持绷紧、桥端下压、桥板折裂的连续变化。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_suspension_bridge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "blocking_canyon_escape",
+            "category": "blocking",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "如有站位图、机位图或Blender Clay Render，请提供；没有可直接说明。需澄清被压桥端、前爪接触点、左后方撤离路径及撑岩位置；用户尚未声明会提供此项，不单因缺少专门机位图阻塞。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "blocking_canyon_escape：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "style_reference",
+            "category": "style",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "如有风格参考、Style Bible或风格LoRA说明，请提供；没有可直接说明。商业动画式强表演是表演方向，不代表已确定线条、材质、色调或光照风格。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          }
+        ]
+      },
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-09-13T13:36:13.204509+00:00",
+      "action": "create",
+      "profile": 30
+    },
+    {
+      "at": "2026-09-13T13:36:13.317547+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:37:59.167542+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:37:59.171423+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:37:59.179516+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_alan",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_alan：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:37:59.184492+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_aqi",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_aqi：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:37:59.189107+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "creature_stoneback_turtle",
+      "user_text": "让模型生成",
+      "constraints": [
+        "creature_stoneback_turtle：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:37:59.194045+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "scene_canyon_bridge_ledge",
+      "user_text": "让模型生成",
+      "constraints": [
+        "scene_canyon_bridge_ledge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:37:59.199221+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_suspension_bridge",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_suspension_bridge：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:37:59.204097+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "blocking_canyon_escape",
+      "user_text": "让模型生成",
+      "constraints": [
+        "blocking_canyon_escape：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:37:59.209144+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style_reference",
+      "user_text": "让模型生成",
+      "constraints": [
+        "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:37:59.213661+00:00",
+      "action": "close_asset_decision",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:37:59.220386+00:00",
+      "action": "finish_asset_review",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:39:35.895547+00:00",
+      "action": "map_segments",
+      "segment": 1
+    },
+    {
+      "at": "2026-09-13T13:39:36.164578+00:00",
+      "action": "check_segment_assets",
+      "segment": 1,
+      "pending": []
+    },
+    {
+      "at": "2026-09-13T13:44:09.953657+00:00",
+      "action": "submit_plan",
+      "segment": 1,
+      "user_modification": null,
+      "revision_reason": null,
+      "plan_revision": 1,
+      "plan_hash": "dd7e48fd21b5558405305d63bd01b82f12e51bdfabd9b8df860b068c7c18164a",
+      "plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "建立桥头人物与远端巨龟的危险关系，完成绳索预兆到巨爪遮天的揭示，让阿岚先察觉、阿启仍未察觉的信息差成立。",
+        "emotion_curve": [
+          "巨龟尚未注意人类，危险潜伏",
+          "绳索绷紧，阿岚警觉并寻找来源",
+          "巨爪遮天，阿岚惊惧到呼吸卡住，阿启仍关注脚下"
+        ],
+        "subtext": {
+          "阿岚": "先弄清脚边绳索为什么变紧；抬眼后才发现危险远大于预想，身体一时跟不上认识。",
+          "阿启": "先看稳脚下这一步；没有获得阿岚看到的信息，不是故意无视危险。",
+          "石背龟": "只在估量跨越峡谷的落脚位置，桥上两人尚未进入它的注意范围。"
+        },
+        "performance": {
+          "阿岚": {
+            "goal": "辨认绳索异常的来源。",
+            "subtext": "先弄清变化，再决定身体是否要动；危险显形时短暂失去呼吸节奏。",
+            "emotion_curve": [
+              "平常留意桥面",
+              "绳索异常引起定睛",
+              "循索抬头",
+              "看清遮天巨爪后呼吸卡住"
+            ],
+            "action_chain": "绳索在3.3秒绷紧；3.55秒眼睛先落向左前方绳索，短停后沿其向远端上方寻找；4.1秒头才开始跟随，肩胸稍后展开。8秒起巨爪侵入上空，她保持原地，10秒吸气中断，直到段尾不发令、不抓人。",
+            "weight_and_body": "双脚始终在桥头原落点。寻找时重心仍在两脚之间，头抬起带动胸骨微升；肩部抬幅略过后回落，发现巨爪时膝部变硬、指尖停在半蜷状态，不额外后退。",
+            "gaze_and_head": "眼睛先向左前下方索段，再沿索向远端上方；头晚约0.55秒跟随眼神，最终仰视前爪下缘，不先看阿启。",
+            "expression_change": "眉间先轻收，瞳向上找；识别爪形后上眼睑打开，下颌微松，嘴唇分开准备吸气却停住，不能直接切换成完整尖叫脸。",
+            "silent_reaction": "全段无台词；最后保持未吸完一口气的短暂停顿，以眼神锁住爪底而非连续抖动表现惊惧。",
+            "reaction_delay_sec": 0.25
+          },
+          "阿启": {
+            "goal": "确认自己脚下桥板与落脚处稳定。",
+            "subtext": "注意力仍在近处，没有共享阿岚的高处发现。",
+            "emotion_curve": [
+              "专注脚下",
+              "感到细小脚底变化仍向下确认"
+            ],
+            "action_chain": "开场低头看脚前板缝，脚不迈出。绳索绷紧后约0.8秒，脚趾在鞋内轻扣、踝部作小幅平衡修正，目光移到同一块板的边缘；巨爪遮光后仍维持这项确认，不跟随阿岚抬头。",
+            "weight_and_body": "位于阿岚右后方，双脚保持落点，膝稍松；细小踝部调整先发生，肩头随后收稳，避免全身同时一震。双手自然垂置，左袖完整且未被抓住。",
+            "gaze_and_head": "头朝下，眼睛只从脚尖前板缝移到板边，不偷看巨爪或阿岚；在最后镜头处于画外时仍维持这一注意方向。",
+            "expression_change": "嘴唇自然合拢；脚底变化后眉心略聚，确认板边时下唇轻收，不出现已经理解巨爪威胁的惊恐表情。",
+            "silent_reaction": "以小幅平衡恢复和近处视线移动持续生活在场景中；不提前做下一段回收重心的大动作。",
+            "reaction_delay_sec": 0.8
+          },
+          "石背龟": {
+            "goal": "抬起前爪，准备跨越峡谷。",
+            "subtext": "它在处理自己的行进距离，尚不知道桥上有人。",
+            "emotion_curve": [
+              "平静估量跨越",
+              "保持对远处落脚区域的关注"
+            ],
+            "action_chain": "开场前爪已在抬升途中，不重新从地面起步；支撑肢承重，肩关节缓慢带起前爪，腕端稍迟跟上。爪体沿峡谷上空向近端伸展，8秒后进入人物上空视域，9.2秒遮住阿岚头顶主要天空；本段始终悬空，不压桥。",
+            "weight_and_body": "身体主体留在远端岩岸，支撑肢持续承重；石背质量使肩背变化慢于爪尖，腕端在展开后小幅收稳，不能把龟身整体平移过峡谷。",
+            "gaze_and_head": "头朝跨越方向，眼睛关注近端岩岸的落脚区域；不向桥上人物定睛，不因两人微动作转头。",
+            "expression_change": "眼睑保持平缓，估量距离时略收窄后稳定；嘴部松弛闭合，不龇牙、不突然瞪眼。",
+            "silent_reaction": "对人的无反应来自尚未察觉；支撑肢承重和缓慢抬爪持续进行，不把静脸等同于整只龟冻结。",
+            "reaction_delay_sec": 0
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 3,
+            "purpose": "让观众读懂人物、桥头、石台与远端巨龟的关系，但尚未体验爪底压迫。",
+            "subjectivity": "objective",
+            "emotional_alignment": "靠近桥头两人的处境，暂作空间观察。",
+            "viewer_experience": "先知道巨龟体量与人的距离，看到阿岚在前、阿启在右后，危险还没有成为共同认识。",
+            "framing": "斜后方全景，保留双脚、近端桥锚和左后方石台。",
+            "camera": "近岸偏西南，约人物胸高，朝东北跨峡谷观察；位于桥纵轴西侧。",
+            "composition": "阿岚在画面左下，阿启在其右后，吊桥向画面右上远岸延伸；龟身局部接近上边框，避免完整居中展示巨兽。",
+            "movement": "固定机位，依靠龟爪缓慢抬升和人物呼吸产生内部变化。",
+            "foreground": "近端左侧桥锚占少量左下边缘，不遮两人的脚与石台入口。",
+            "action": "阿岚原地留意桥面，阿启低头看板缝；远端石背龟前爪已在抬升，身体与支撑肢留在远岸。",
+            "cut_reason": "3秒切近，让接下来绳索异常能在人物身体尺度上被看清。",
+            "motivation": "先提供最少但足够的空间依据，后续仰拍才不会把巨大爪体误读为另一位置的袭击。",
+            "fov": "中等广角，保持桥面纵深而不拉扯人物边缘。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 3,
+            "end_sec": 8,
+            "purpose": "连续呈现绳索先动、眼睛先找、头部后跟，以及阿启仍看脚下的信息差。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "贴近阿岚发现异常的过程，同时容纳阿启未察觉的状态。",
+            "viewer_experience": "观众先听见并看见索段绷直，再顺着阿岚的眼睛寻找画外来源。",
+            "framing": "偏侧前三分之四双人中近景，阿岚腰部以上为主，阿启在右后较小；索段与阿启低垂的头同时可辨。",
+            "camera": "桥纵轴西侧、略低于阿岚眼高，朝东偏北；与上一镜保持同侧，不穿越人物连线。",
+            "composition": "阿岚偏左，面前上方留出寻找方向；阿启在右后下层，目光方向与阿岚逐渐分开。",
+            "movement": "前半固定；阿岚头部抬起后才小幅上仰，8秒前仍不越过她的发现进度揭示完整爪底。",
+            "foreground": "左侧绳索斜入画面下缘，能看到绷紧前后曲线变化，不遮阿岚眼睛。",
+            "action": "3.3秒索段由微垂变直；3.55秒阿岚目光转向索段，4.1秒头部跟上，肩胸随后响应。阿启4.1秒只作脚踝修正，继续向下看；阿岚7.6秒已仰头，头肩小幅余势在8秒前收稳。",
+            "cut_reason": "阿岚的视线到达画外上方后，8秒才切到足以容纳爪底的仰视角度。",
+            "motivation": "用一个持续镜头让注意力差异自然显现，观众不必靠两个独立反应特写理解谁先发现。",
+            "fov": "正常视角，双人面部与绳索均保持可读。"
+          },
+          {
+            "shot_id": "S01_03",
+            "start_sec": 8,
+            "end_sec": 12,
+            "purpose": "兑现巨爪遮天，并停在阿岚呼吸被截断的体验上。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "阿岚的仰视与身体受到压迫的感受。",
+            "viewer_experience": "天空被爪底逐步挤掉，观众与阿岚同时感到尺度超出身体承受范围；不提前知道桥会怎样断。",
+            "framing": "贴近阿岚西侧肩外的低位仰拍，左下保留她的侧脸、嘴与一小段肩线，爪底从右上进入并占据大部分上方空间。",
+            "camera": "仍在桥纵轴西侧，低于阿岚肩部向东北上仰；不是巨爪的攻击视角。",
+            "composition": "阿岚侧脸压在左下边缘，视线指向右上爪底；天空从大块负空间缩为边缘细带。阿启处于右后画外，未改变位置。",
+            "movement": "固定等待爪体进入，容许爪尖先被上边框切去，不追求及时容纳完整轮廓。",
+            "foreground": "阿岚近侧肩线提供人体尺度，面部关键变化不被遮挡。",
+            "action": "前爪继续悬空伸展，9.2秒遮住主要天空并使人物区顶光减弱；阿岚眼睑打开、下颌微松，10秒吸气突然停住，肩胸停在半提状态。最后两秒保留目光与呼吸停顿；龟不看人，阿启画外仍关注脚下。",
+            "cut_reason": "12秒在未解除的仰视停顿结束本段，保留后续行动的起点，不提前接入发令或踩压。",
+            "motivation": "低机位把失去天空与呼吸中断放在同一画面，爪体的路径来自跨越动作而非攻击意图。",
+            "fov": "适度广角容纳侧脸与上空，避免鱼眼变形。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "阿岚": {
+                "position": "近岸桥头左侧，双脚在原落点",
+                "appearance": "成年女性，中等体型，暗红短外衣、深色长裤、束发；衣物完好无伤污，双手空着",
+                "attention": "留意桥面，头部未仰起",
+                "body": "自然呼吸，重心在双脚之间"
+              },
+              "阿启": {
+                "position": "阿岚右后方，双脚在原落点",
+                "appearance": "成年男性，略高于阿岚，蓝灰长袖短褂、深色长裤；左袖松量可供抓握，衣物完好无伤污，双手空着",
+                "attention": "低头看脚前板缝",
+                "body": "膝稍松，稳定站立"
+              },
+              "石背龟": {
+                "position": "主体在远岸岩面，支撑肢承重",
+                "appearance": "灰褐岩层状龟背，钝厚前爪，爪掌横宽约桥宽四倍；无新增伤损",
+                "attention": "看近岸落脚区域，尚未注意两人",
+                "foreclaw": "前爪已开始抬升，尚未伸到人物上空"
+              }
+            },
+            "scene": {
+              "layout": "近岸在南、远岸在北，桥纵向跨峡谷；左右以近岸面向远岸为准，石台在人物左后方，岩面沿石台外缘",
+              "anchors": "近端左桥锚、远端岩岸缺口、左后石台边缘固定",
+              "sky": "人物头顶主要天空尚未被爪体遮住"
+            },
+            "props": {
+              "bridge": "桥板完整，两人脚下未塌陷，桥端未受爪压",
+              "rope": "近端可见索段微垂，尚未突然绷紧"
+            },
+            "axis": "以桥纵轴为主轴，三个机位均在西侧；双人镜头阿岚左前、阿启右后",
+            "lighting": "日间柔和天光从上方偏东照入，人物区未被爪影覆盖"
+          },
+          "end": {
+            "characters": {
+              "阿岚": {
+                "position": "近岸桥头左侧，双脚在原落点",
+                "appearance": "成年女性，中等体型，暗红短外衣、深色长裤、束发；衣物完好无伤污，双手空着",
+                "attention": "仰头，目光锁住右上方巨爪下缘",
+                "body": "吸气中断，肩胸半提，重心仍在双脚之间"
+              },
+              "阿启": {
+                "position": "阿岚右后方，双脚在原落点",
+                "appearance": "成年男性，略高于阿岚，蓝灰长袖短褂、深色长裤；左袖松量可供抓握，衣物完好无伤污，双手空着",
+                "attention": "低头看同一桥板边缘，未察觉巨爪",
+                "body": "膝稍松，稳定站立"
+              },
+              "石背龟": {
+                "position": "主体在远岸岩面，支撑肢承重",
+                "appearance": "灰褐岩层状龟背，钝厚前爪，爪掌横宽约桥宽四倍；无新增伤损",
+                "attention": "看近岸落脚区域，尚未注意两人",
+                "foreclaw": "前爪悬于人物上空，尚未接触桥端"
+              }
+            },
+            "scene": {
+              "layout": "近岸在南、远岸在北，桥纵向跨峡谷；左右以近岸面向远岸为准，石台在人物左后方，岩面沿石台外缘",
+              "anchors": "近端左桥锚、远端岩岸缺口、左后石台边缘固定",
+              "sky": "巨爪遮住人物头顶主要天空，仅边缘留天光"
+            },
+            "props": {
+              "bridge": "桥板完整，两人脚下未塌陷，桥端未受爪压",
+              "rope": "近端可见索段已绷直，保持张力"
+            },
+            "axis": "以桥纵轴为主轴，三个机位均在西侧；双人镜头阿岚左前、阿启右后",
+            "lighting": "同一日间天光，爪体遮挡使人物区顶光减弱，东侧散射光仍在"
+          },
+          "changes": [
+            {
+              "path": "props.rope",
+              "before": "近端可见索段微垂，尚未突然绷紧",
+              "after": "近端可见索段已绷直，保持张力",
+              "at_sec": 3.3,
+              "shot_id": "S01_02",
+              "reason": "先呈现剧本指定的绳索预兆，不补写爪体提前压桥。"
+            },
+            {
+              "path": "characters.阿岚.attention",
+              "before": "留意桥面，头部未仰起",
+              "after": "眼睛沿左前方绳索向远端上方找，头暂未跟随",
+              "at_sec": 3.55,
+              "shot_id": "S01_02",
+              "reason": "眼神先响应绳索变化。"
+            },
+            {
+              "path": "characters.阿岚.attention",
+              "before": "眼睛沿左前方绳索向远端上方找，头暂未跟随",
+              "after": "目光继续向上，头部开始跟随抬起",
+              "at_sec": 4.1,
+              "shot_id": "S01_02",
+              "reason": "头部晚于眼睛启动。"
+            },
+            {
+              "path": "characters.阿启.attention",
+              "before": "低头看脚前板缝",
+              "after": "低头看同一桥板边缘，未察觉巨爪",
+              "at_sec": 4.1,
+              "shot_id": "S01_02",
+              "reason": "阿启晚于阿岚作近处确认，并未共享高处信息。"
+            },
+            {
+              "path": "characters.阿岚.attention",
+              "before": "目光继续向上，头部开始跟随抬起",
+              "after": "仰头，目光锁住右上方巨爪下缘",
+              "at_sec": 7.6,
+              "shot_id": "S01_02",
+              "reason": "循索寻找抵达上方，下一镜才展开她所见的尺度。"
+            },
+            {
+              "path": "characters.石背龟.foreclaw",
+              "before": "前爪已开始抬升，尚未伸到人物上空",
+              "after": "前爪悬于人物上空，尚未接触桥端",
+              "at_sec": 9.2,
+              "shot_id": "S01_03",
+              "reason": "连续抬升伸展抵达遮天位置，主体不离开远岸。"
+            },
+            {
+              "path": "scene.sky",
+              "before": "人物头顶主要天空尚未被爪体遮住",
+              "after": "巨爪遮住人物头顶主要天空，仅边缘留天光",
+              "at_sec": 9.2,
+              "shot_id": "S01_03",
+              "reason": "爪底进入人物上空形成遮挡。"
+            },
+            {
+              "path": "lighting",
+              "before": "日间柔和天光从上方偏东照入，人物区未被爪影覆盖",
+              "after": "同一日间天光，爪体遮挡使人物区顶光减弱，东侧散射光仍在",
+              "at_sec": 9.2,
+              "shot_id": "S01_03",
+              "reason": "光线变化来自实体遮挡，不改变时间或光源。"
+            },
+            {
+              "path": "characters.阿岚.body",
+              "before": "自然呼吸，重心在双脚之间",
+              "after": "吸气中断，肩胸半提，重心仍在双脚之间",
+              "at_sec": 10,
+              "shot_id": "S01_03",
+              "reason": "遮天尺度被认知后，吸气卡住；不以退步替代剧本停顿。"
+            }
+          ],
+          "scene_lock": [
+            "本方案坐标与外观为无资产条件下的文字设计，不声称来自参考图。近岸南、远岸北，石台在人物左后方；不镜像。",
+            "近端左桥锚、远岸缺口、石台与外缘岩面固定。石台留有身体止稳余量，本段不安排人物进入。",
+            "爪掌横宽约桥宽四倍，前肢长度足以从远岸主体上方伸至人物上空；不通过移动龟身或改变峡谷宽度完成遮天。"
+          ],
+          "constraints": [
+            "character_alan、character_aqi、creature_stoneback_turtle、scene_canyon_bridge_ledge、prop_suspension_bridge、blocking_canyon_escape、style_reference全部为MODEL_GENERATED；用户已确认无资产，不重复索取，不伪造图片审阅。",
+            "采用商业动画的清晰动作轮廓与有重量的体块，岩背偏粗糙、衣料偏哑光；这些是本方案生成约束，不是已有风格资产。",
+            "S01仅完成预兆与揭示：不说‘退回去！’，不抓袖、不后撤、不压桥、不折板、不令巨龟察觉人物。",
+            "阿启左袖保持可抓握但本段无人触碰；双手不持新增道具。",
+            "远端爪体的具体后续桥端接触点本段不发生、不锁定；当前悬空轨迹必须自洽。",
+            "状态表记录持续变化；阿启短暂踝部修正与阿岚头肩余势均在原站位收稳，不构成瞬移或新落脚。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "0—3秒建立空间，巨龟抬爪已在进行，人物没有为了开场同步启动。",
+          "3—8秒让绳索、阿岚眼睛、头肩依次响应；阿启只完成较迟的脚下确认，双人注意方向持续分离。",
+          "8—10秒用爪体进入与遮光兑现尺度；10—12秒保留呼吸卡住后的静止，不增加切镜或提前发令。",
+          "镜长3、5、4秒由空间阅读、寻找过程与遮天停顿决定；总时长12秒，构成单一发现Beat。"
+        ],
+        "audio": {
+          "dialogue": [],
+          "ambience": [
+            "峡谷持续低而疏的风声，遮天时仍存在，不以突然全静模拟超自然效果。"
+          ],
+          "sfx": [
+            "3.3秒绳纤维受力的短促绷响，响度足以引起阿岚注意，不加断裂音。",
+            "阿启微小平衡修正产生轻微鞋底与桥板摩擦声。",
+            "阿岚抬头时衣料轻擦，10秒可辨的一次吸气被截住，之后留下短暂停顿。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "先让观众认清共同空间，再留在两人的注意力差异上，最后以阿岚侧脸和遮天爪底同框兑现压迫。巨龟只是跨越，恐惧来自尺度与迟到的认识；本段把爆发前的停顿拍完整，不借用后续断桥动作制造提前高潮。禁止BGM、配乐和音乐。",
+        "qc_passed": false,
+        "qc_review": {
+          "reviewer": "导演作者自审；依据冻结09清单逐项检查，仅为文本方案自审，不代表独立审核或用户确认。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "三角色分别辨认异常、确认脚下、估量跨越，潜台词未将巨龟改为蓄意攻击者。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "阿岚从收眉寻找至眼睑打开、下颌松开、吸气停住；阿启仅收眉确认近处。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "阿岚眼头肩分层并有余势收稳；龟由支撑肢承重带动肩腕。本段高潮为呼吸骤停，不强加跑跳爆发。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "全段无对白；阿启持续看脚下并微调踝部，巨龟持续承重抬爪。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "绳索3.3秒变化，阿岚3.55秒反应，阿启4.1秒仅作近处确认；龟不对人反应。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "对白为空，动作由绳索与视线触发，未借下一段命令搭配手势。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "仰头与半途卡住的吸气来自所见尺度；不尖叫弹跳或添加喜剧迟钝。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "三镜分别是空间客观观察、贴近阿岚寻找的半主观观察、阿岚尺度体验的半主观仰拍。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "全景、持续双人中近景、低位仰拍各有用途，没有连续居中正反打。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "第三镜低位为同框呈现爪底遮天与阿岚呼吸变化；没有额外倾斜地平线。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "当前高潮是遮天而非断桥；爪体侵入上方空间，未用远距离侧景消解压迫。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "第二镜先跟随阿岚寻找，第三镜才展开爪底；爪尖允许出框，不预揭接触点与桥毁结果。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "10—12秒保持机位与呼吸停顿，让静止承载惊惧。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "人物双脚和龟身起止位置一致，所有抬头与抬爪变化均记录于对应镜头。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "双人镜头保持阿岚左前、阿启右后，石台维持左后方。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "阿岚沿左前绳索转至右上爪底，阿启只看板缝和板边，龟看近岸落脚区。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "三机位均在桥纵轴西侧，局部转角不穿过双人连线。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "索段由微垂变绷直有时间记录；桥板完整且未受爪压，未加入碎木或抓袖。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "左桥锚、远岸缺口与左后石台是固定锚点，近景裁切不重建背景。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "两人的颜色、衣物轮廓、空手状态与无伤污状态起止一致，阿启左袖未被触碰。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "注册表无AVAILABLE资产，无需引用外部图；未虚构审阅或外部空间真值。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "连续性约束逐项标明七项资产均为MODEL_GENERATED，并提供身份、尺度、位置和风格约束。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "忽略资产旧备注中的索取措辞，以已确认缺失状态为准，方案未重复索取。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "阿启有脚下确认过程，龟有持续承重与腕端迟滞；画外延续既有注意而非停止角色活动。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "两人的触发时间、视线目标和反应幅度不同，巨龟不响应人物。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "三镜3、5、4秒，寻找分层占最长时间，结尾另留两秒停顿。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "人物偏置、爪尖出框、天空被挤压，构图服从信息与尺度而非对称展示。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "阿岚头肩有余势回落，阿启微调平衡，龟腕晚于肩端跟随，均有身体质量依据。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "仅在空间阅读、视线抵达与遮天揭示时改变观看方式，每镜动机对应当下信息。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "作者判断：可按清楚站位、分层表演、持续镜头与遮天停顿制作；尚无成片可验证实际执行效果。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "声音仅含峡谷风、绳索受力、鞋底和衣料摩擦、阿岚吸气；本段对白为空。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，导演理由明确禁止BGM、配乐和音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      }
+    },
+    {
+      "at": "2026-09-13T13:44:10.378805+00:00",
+      "action": "run_qc",
+      "segment": 1,
+      "passed": true,
+      "plan_hash": "aab7419b0e7a4e6604e3e2fd0ff3befb34ff24258a2e90ed13f5a98334066def"
+    },
+    {
+      "at": "2026-09-13T13:44:10.820716+00:00",
+      "action": "approve",
+      "segment": 1,
+      "user_text": "确认",
+      "plan_revision": 1,
+      "plan_hash": "aab7419b0e7a4e6604e3e2fd0ff3befb34ff24258a2e90ed13f5a98334066def"
+    },
+    {
+      "at": "2026-09-13T13:44:10.863900+00:00",
+      "action": "generate_prompt",
+      "segment": 1,
+      "plan_hash": "aab7419b0e7a4e6604e3e2fd0ff3befb34ff24258a2e90ed13f5a98334066def"
+    },
+    {
+      "at": "2026-09-13T13:44:10.905525+00:00",
+      "action": "next_segment",
+      "segment": 2
+    },
+    {
+      "at": "2026-09-13T13:44:11.339675+00:00",
+      "action": "check_segment_assets",
+      "segment": 2,
+      "pending": []
+    }
+  ],
+  "spatial_truth": []
+}

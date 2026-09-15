@@ -1,0 +1,229 @@
+{
+  "project_id": "lab_comedy",
+  "workflow_mode": "SYNTHETIC_BENCHMARK_ONLY",
+  "script": "咖啡馆打烊。阿豆是圆身浣熊店员，小芽是瘦长兔子店员。小芽站在柜台右端核对账本。阿豆在左端想展示自己能安静收杯，他先用眼神量好一叠茶杯，抬起手，屏住呼吸。阿豆：听，没声音。最上面的杯子轻碰一声，阿豆的笑停在半边脸上。他用下巴接住滑下的杯，小芽先抬耳朵，晚一点才转眼。阿豆保持胜利的笑，膝盖却越弯越低。小芽把托盘推到他下面。阿豆终于放下杯子，轻轻吐气，托盘上那把小勺落下一声。他和小芽都不立刻说话，小芽只把账本向自己胸前收了一点。\n",
+  "understanding": {
+    "summary": "打烊后的咖啡馆里，阿豆越想证明自己能安静收杯，越被细小声响揭穿；小芽不拆穿、只默默补救，两人的关系在最后一声勺响后的沉默中显露。",
+    "story_goal_and_conflict": [
+      "阿豆的显性目标是安静收好茶杯，并让小芽认可自己的本事；核心冲突是维持从容形象的愿望与杯子失控、身体吃力的现实相撞。",
+      "小芽原本专注核账，发现状况后用托盘协助；她既完成收尾工作，也保留自己的判断，不用台词直接否定阿豆。",
+      "戏剧落点不是摔杯事故，而是阿豆刚以为成功，勺响再次打破安静；两人不接话，让尴尬和默契同时成立。"
+    ],
+    "relationships_and_subtext": [
+      "两人是共同打烊的店员，剧本未说明上下级或更亲密关系，不预设额外身份。阿豆主动展示、寻求认可，小芽作为观察者和实际补救者掌握局面的主动权。",
+      "阿豆说‘听，没声音’，是在邀请小芽见证自己的可靠；半边笑僵住后仍维持胜利笑容，潜台词是‘先别判我失败，我还能撑住’。",
+      "小芽先抬耳、后转眼，注意力从账本逐步转向阿豆；推托盘体现务实照应，未必意味着赞赏。",
+      "结尾小芽把账本向胸前收一点，可读作克制的戒备或无言评价；保留其含蓄性，不把她演成明确嘲讽或愤怒。"
+    ],
+    "emotion_curve": [
+      "打烊的安静与核账的日常秩序 → 阿豆谨慎而得意地准备展示。",
+      "自信宣告 → 一声轻碰使笑容局部僵住，尴尬初现。",
+      "下巴接杯的临时补救 → 胜利笑容与不断下沉的膝盖形成反差，危险和吃力逐步增加。",
+      "小芽推来托盘 → 杯子放稳、阿豆吐气，紧张暂时释放。",
+      "小勺落响 → 成功感再次落空；沉默与收拢账本的小动作留下喜剧余味。"
+    ],
+    "beats": [
+      "建立日常与展示欲：小芽在柜台右端核账，阿豆在左端用眼神量杯、抬手、屏息，主动宣告安静。",
+      "第一次揭穿：顶杯轻碰，阿豆的笑停在半边脸上，承诺立刻受到反证。",
+      "补救与掩饰：杯子滑下，阿豆用下巴接住；小芽先抬耳朵，稍后转眼，双方信息接收和反应不同步。",
+      "持续吃力与无声援手：阿豆保持胜利笑容，膝盖却越弯越低；小芽把托盘推到下方，替他提供放杯的位置。",
+      "假性解脱与第二次揭穿：阿豆放下杯子、轻吐气，托盘上的小勺随后落响。",
+      "沉默收尾：两人都不立即说话，小芽仅把账本向胸前收一点，让观众自行读出评价。"
+    ],
+    "camera_opportunities": [
+      "开场适合客观观察两人各自工作的关系，建立柜台左右位置与平静基调；此处只标记观察立场，不确定具体镜头。",
+      "杯子轻碰后，可以先留意阿豆笑容的裂缝，再让观众确认他如何补救，使摄影有限地跟随人物发现信息。",
+      "下巴接杯及膝盖下沉处存在靠近阿豆身体体验的半主观机会，重点是努力遮掩的吃力，不为炫技使用极端角度。",
+      "小芽耳朵先于眼神的反应值得被观众读到；托盘援手适合强调两人的行为联系，避免机械地按说话者切换。",
+      "末尾勺响后的安静停顿是主要喜剧机会，让账本的小幅移动承载关系变化，不急于追加反应或解释。"
+    ],
+    "continuity_risks": [
+      "文字空间真值是阿豆在柜台左端、小芽在右端；尚未给出观察方向、柜台尺寸和两端距离，后续需确保小芽推托盘的路径与触及范围成立。",
+      "小芽初始核对账本，结尾能将账本向胸前收；账本是在台面还是手中、如何兼顾推托盘尚未明确，不能让道具或手部占用突然变化。",
+      "茶杯叠放数量、滑落杯的来源、下巴承托位置及最终放到托盘的动作关系需保持连续，不能把接杯误变成杯子悬空或凭空换手。",
+      "托盘初始位置、移动方向与小勺所在位置需衔接；最后的勺响应有可成立的落下或碰撞过程，不能突然新增小勺。",
+      "阿豆维持笑容时膝盖持续弯曲，身体高度和重心变化应连贯；放杯后的吐气必须接续屏息与吃力状态。",
+      "圆身浣熊与瘦长兔子的体型差来自剧本；具体服装、身高、毛色、柜台高度及背景门窗尚无资产支持，不能当成已确认视觉事实。",
+      "全篇没有换场、时间跳跃、摔碎杯子或受伤依据；声音以原台词、必要环境声和杯勺动作声为限，禁止BGM、配乐、背景音乐，不自动生成音乐。"
+    ]
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_adou",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供阿豆已有设定图或多角度图；如没有，请明确说明没有。当前仅知其为圆身浣熊店员，需确认服装、身体比例及下巴与双手的可表演条件；尚未看图。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_adou：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "character_xiaoya",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供小芽已有设定图或多角度图；如没有，请明确说明没有。当前仅知其为瘦长兔子店员，耳朵需能承载先于眼神的反应；尚未看图。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_xiaoya：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "scene_cafe_counter",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供咖啡馆场景总览、柜台区域参考及已有方向母图；如没有，请说明没有。重点确认柜台高度、左右两端距离、工作通道、背景锚点和打烊光线。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "scene_cafe_counter：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_cup_stack",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供茶杯或叠杯参考；如没有，请说明没有。杯子数量、尺度、杯口与把手结构会影响滑杯、下巴接杯和最终落盘的可行性。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_cup_stack：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_tray_spoon",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供托盘与小勺的已有参考；如没有，请说明没有。需确认托盘承载空间、小勺尺度，以及能支持结尾落响的初始摆放关系。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_tray_spoon：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_ledger",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供账本参考；如没有，请说明没有。账本尺度和持握方式需支持核账、推托盘以及结尾向胸前收拢的连续动作。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_ledger：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "blocking_counter",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "若已有机位图、Blocking或Blender Clay Render，请提供；没有可直接说明。当前未声明会提供，不能仅因缺少此类图阻塞；后续空间仍须服从剧本左右站位及可执行的道具路径。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "blocking_counter：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "若已有风格参考、Style Bible或风格LoRA说明，请提供；没有可直接说明。冻结规范已确定基于真实情绪的商业动画强表演，但未确定具体材质、线条、色调和光照风格。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      }
+    ]
+  },
+  "state": {
+    "project_id": "lab_comedy",
+    "state": "DIRECTOR_PLAN",
+    "current_segment": 1,
+    "approved_segments": [],
+    "max_duration_sec": 15,
+    "notes": ""
+  },
+  "segments": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 12,
+      "script_span": "咖啡馆打烊。阿豆是圆身浣熊店员，小芽是瘦长兔子店员。小芽站在柜台右端核对账本。阿豆在左端想展示自己能安静收杯，他先用眼神量好一叠茶杯，抬起手，屏住呼吸。阿豆：听，没声音。最上面的杯子轻碰一声，阿豆的笑停在半边脸上。",
+      "dramatic_goal": "建立打烊时两人的工作关系与阿豆的展示欲，让第一声杯碰立刻揭穿他对安静的自信，完成承诺与反证的小喜剧单元。",
+      "emotion_curve": [
+        "日常安静，小芽专注核账",
+        "阿豆谨慎准备，期待获得认可",
+        "自信宣告被杯碰打断，得意转为僵住的尴尬"
+      ],
+      "required_assets": [
+        "character_adou",
+        "character_xiaoya",
+        "scene_cafe_counter",
+        "prop_cup_stack",
+        "prop_ledger",
+        "prop_tray_spoon",
+        "blocking_counter",
+        "style_reference"
+      ]
+    },
+    {
+      "segment_id": "S02",
+      "estimated_duration_sec": 15,
+      "script_span": "他用下巴接住滑下的杯，小芽先抬耳朵，晚一点才转眼。阿豆保持胜利的笑，膝盖却越弯越低。小芽把托盘推到他下面。阿豆终于放下杯子，轻轻吐气，托盘上那把小勺落下一声。他和小芽都不立刻说话，小芽只把账本向自己胸前收了一点。",
+      "dramatic_goal": "完整保留接杯、吃力掩饰、无声援手与落盘的补救链，再以勺响和收拢账本的沉默完成第二次反证，显露两人的默契与克制评价。",
+      "emotion_curve": [
+        "承接阿豆笑容僵住，失控迫近",
+        "阿豆强撑胜利姿态，身体越来越吃力；小芽逐步察觉",
+        "托盘接应、杯子放稳，短暂松气",
+        "勺响打破成功感，沉默留下尴尬与默契"
+      ],
+      "required_assets": [
+        "character_adou",
+        "character_xiaoya",
+        "scene_cafe_counter",
+        "prop_cup_stack",
+        "prop_tray_spoon",
+        "prop_ledger",
+        "blocking_counter",
+        "style_reference"
+      ]
+    }
+  ],
+  "no_director_score": true,
+  "not_a_release_round": true
+}

@@ -1,0 +1,119 @@
+{
+  "purpose": "验证 Judge 输出引用合同；不构成艺术评分或完整案例结果",
+  "role": "performance_judge",
+  "started_at": 1789393906.443161,
+  "status": "COMPLETE",
+  "duration_sec": 77.98697087541223,
+  "response": {
+    "verdict": "PASS",
+    "scores": {
+      "performance": 4.5,
+      "expression_subtext": 4.7,
+      "cinematography": 4.3,
+      "timing": 4.3,
+      "human_feel": 4.6,
+      "continuity": 4.4
+    },
+    "ai_smell": 0,
+    "evidence": [
+      {
+        "dimension": "performance",
+        "refs": [
+          "/segments/0/director_plan/performance/小鹿/action_chain",
+          "/segments/0/director_plan/performance/小鹿/weight_and_body",
+          "/segments/0/director_plan/performance/小浣熊/action_chain",
+          "/segments/0/director_plan/shots/1/action"
+        ],
+        "reason": "唯一段落中，两人的动作均承载各自目标：小鹿抬手准备结束，听到请求才中止下压，注意纸边后由肘带回；小浣熊先确认接触点再轻压，等待时持续保留接触，听完限定才卸力。腕肘余势和肩胸放松有具体触发，镜头动作也保留这一因果链。局部不足是小鹿2秒指腹‘停在’一厘米处又‘继续接近’，请求后才真正停止，三个阶段的空间区别尚不够明确。"
+      },
+      {
+        "dimension": "expression_subtext",
+        "refs": [
+          "/segments/0/director_plan/performance/小鹿/gaze_and_head",
+          "/segments/0/director_plan/performance/小鹿/expression_change",
+          "/segments/0/director_plan/performance/小浣熊/expression_change",
+          "/segments/0/director_plan/subtext"
+        ],
+        "reason": "小鹿始终不对视，通过目光定住、唇线收紧、纸边触发后的眉间与下颌松动，把‘听见但未答应’转成有限让步；小浣熊请求后的眉峰保留和回应结束后的放松，使期待与克制同时可读。台词的时间限制与撤手的关照形成双层信息。扣分在于回应中‘就’的唇形主要属于发音描述，尚未像前面的眼神变化那样提供独立潜台词信息。"
+      },
+      {
+        "dimension": "cinematography",
+        "refs": [
+          "/segments/0/director_plan/shots/0/framing",
+          "/segments/0/director_plan/shots/0/composition",
+          "/segments/0/director_plan/shots/0/cut_reason",
+          "/segments/0/director_plan/shots/1/framing",
+          "/segments/0/director_plan/shots/1/movement"
+        ],
+        "reason": "首镜把关灯的手、压纸的手和自由纸角放在同一空间，使决定权与请求可以同时被观察；小鹿移眼之后才切近，信息揭示服从她的注意变化。第二镜固定机位保留撤手后的空隙，让让步有可见结果。局部可执行性仍需验证：双人中近景中的一厘米纸角变化能否清楚辨认，以及更紧景别同时容纳脸、开关、纸角和右缘反应是否足够舒展，方案尚无具体取景尺度证明。"
+      },
+      {
+        "dimension": "timing",
+        "refs": [
+          "/segments/0/director_plan/timing",
+          "/segments/0/director_plan/shots/0/action",
+          "/segments/0/director_plan/shots/1/action"
+        ],
+        "reason": "15秒完整承载抬手、压纸、请求、悬置、注意纸边、撤手和限定回应；两句短对白各有独立时段，纸边回落与撤手交叠，13.3秒的卸力明确晚于12.8秒回应结束。8.5秒切点依据注意变化而非说话人切换。扣分在4.4至8秒的长悬停及随后至9.8秒的确认过程：因果成立，但压力主要依赖极小的呼吸和眼神差异，实际表演若幅度不足，局部容易显得拖长。"
+      },
+      {
+        "dimension": "human_feel",
+        "refs": [
+          "/segments/0/director_plan/performance/小鹿/silent_reaction",
+          "/segments/0/director_plan/performance/小浣熊/silent_reaction",
+          "/segments/0/director_plan/performance/小浣熊/action_chain"
+        ],
+        "reason": "非说话者持续经历事件：小鹿用未落下的手和避开的目光保留决定，小浣熊持续等待而不追视、不提前庆祝，纸角动时也没有额外拍平动作。全段行为逻辑稳定，关系从请求推进到有边界的应允，没有可指认的同步反应、轮流启动或随机微动作模式，AI Smell为0。未给满分是因为较长等待主要由持续凝视与呼吸支撑，关系细节的可读性仍需成片验证。"
+      },
+      {
+        "dimension": "continuity",
+        "refs": [
+          "/segments/0/director_plan/continuity/start",
+          "/segments/0/director_plan/continuity/changes",
+          "/segments/0/director_plan/continuity/end",
+          "/segments/0/director_plan/shots/0/action",
+          "/segments/0/director_plan/shots/1/action",
+          "/segments/0/director_plan/performance/小鹿/action_chain"
+        ],
+        "reason": "全文仅一段，无跨段衔接可评。段内起止快照和变化记录对应：小浣熊右手从悬空变成压住右后区域，自由左前角掀起再回落，小鹿右手回到腰侧且目光留在纸边，灯光与站位保持一致，两镜未交换左右关系。局部扣分是变化记录把2秒的一厘米悬空状态直接作为撤手前状态，而动作链同时写了2秒后继续下压、听到请求才停；最终悬停高度没有明确记录，虽不破坏主要剧情，但状态追踪不够精确。"
+      }
+    ],
+    "failures": [],
+    "hard_checks": {
+      "story_integrity": "PASS",
+      "motivated_camera": "PASS",
+      "no_technique_quotas": "PASS"
+    },
+    "hard_evidence": [
+      {
+        "check": "story_integrity",
+        "refs": [
+          "/segments/0/director_plan/shots/0/action",
+          "/segments/0/director_plan/shots/1/action",
+          "/segments/0/director_plan/continuity/constraints"
+        ],
+        "reason": "实际镜头保留两句原台词，顺序为准备关灯、轻压画稿并请求、停手不看对方、先注意纸边再撤手、低声限定十秒；结束时灯仍亮着，没有增加倒计时、实际关灯或画稿背景故事。"
+      },
+      {
+        "check": "motivated_camera",
+        "refs": [
+          "/segments/0/director_plan/shots/0/composition",
+          "/segments/0/director_plan/shots/0/cut_reason",
+          "/segments/0/director_plan/shots/1/action",
+          "/segments/0/director_plan/shots/1/movement"
+        ],
+        "reason": "双人构图同时呈现关灯权与请求，切近发生在小鹿已经注意纸边之后；近景持续观察确认、撤手、开口及对方迟来的松动。固定机位和切点均有具体信息与关系作用。"
+      },
+      {
+        "check": "no_technique_quotas",
+        "refs": [
+          "/segments/0/director_plan/shots/0/movement",
+          "/segments/0/director_plan/shots/1/movement",
+          "/segments/0/director_plan/performance/小鹿/silent_reaction",
+          "/segments/0/director_plan/performance/小浣熊/action_chain"
+        ],
+        "reason": "两镜均固定，等待期间不填充手势，纸边掀起时不追加拍平，镜头也不追随每次细小变化。所用动作和静止分别服务决定悬置、克制请求与让步，没有以运动、微动作或特殊视角数量替代戏剧设计。"
+      }
+    ]
+  }
+}

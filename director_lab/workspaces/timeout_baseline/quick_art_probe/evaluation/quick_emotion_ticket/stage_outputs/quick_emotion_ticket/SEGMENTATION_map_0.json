@@ -1,0 +1,25 @@
+{
+  "mapping": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 15,
+      "dramatic_goal": "完整保留欲撕、风声打断、重新看票、折回收好与最后停顿的选择变化，让未能割舍落在保存车票的动作和动作之后的余韵中。",
+      "emotion_curve": [
+        "压住牵挂，准备割舍",
+        "风声触发迟疑，毁弃动作悬置",
+        "重新看票，留恋显露",
+        "折回收好，仍未放下"
+      ],
+      "start_content": "【空站台】小兔从口袋里摸出一张旧车票，拇指已经捏住票角准备撕掉。",
+      "end_content": "她没有哭，只在手离开口袋后停了半拍。",
+      "required_assets": [
+        "rabbit_character",
+        "empty_platform_scene",
+        "old_ticket_prop",
+        "platform_blocking",
+        "project_style"
+      ],
+      "complexity_notes": "单角色、单场景、单道具，无复杂调度；完整动作链可在15秒内自然承载，不拆开欲撕与收回的转变。看票有贴近人物注意力的机会，此阶段不指定机位。保留手离开口袋后的半拍，不增加哭泣、实际撕裂或列车入画；声音采用远处列车风声及必要环境、动作声，禁止BGM。所需资产均已确认由模型生成，无需重复索取。"
+    }
+  ]
+}

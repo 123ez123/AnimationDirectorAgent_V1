@@ -1,0 +1,39 @@
+{
+  "status": "STOPPED_FOR_EXECUTION_CONTRACT_FIX",
+  "stopped_at": "2026-09-14T13:50:26.518382+00:00",
+  "reason": "用户要求控制额度；Judge 输出证据引用合同与本地验证器不一致，先停止，避免无效重试。",
+  "cancelled_active_events": [
+    {
+      "case_id": "quick_comedy_jar",
+      "stage": "PERFORMANCE_JUDGE",
+      "key": "PERFORMANCE_JUDGE:review",
+      "attempt": 3
+    },
+    {
+      "case_id": "quick_comedy_jar",
+      "stage": "HUMAN_FEEL_JUDGE",
+      "key": "HUMAN_FEEL_JUDGE:review",
+      "attempt": 3
+    },
+    {
+      "case_id": "quick_comedy_jar",
+      "stage": "CINEMATOGRAPHY_JUDGE",
+      "key": "CINEMATOGRAPHY_JUDGE:review",
+      "attempt": 3
+    },
+    {
+      "case_id": "quick_danger_crane",
+      "stage": "SCRIPT_ANALYSIS",
+      "key": "SCRIPT_ANALYSIS:prepare",
+      "attempt": 1
+    },
+    {
+      "case_id": "quick_quiet_cup",
+      "stage": "SCRIPT_ANALYSIS",
+      "key": "SCRIPT_ANALYSIS:prepare",
+      "attempt": 1
+    }
+  ],
+  "art_scores_valid": false,
+  "must_not_be_reported_as_quality_result": true
+}

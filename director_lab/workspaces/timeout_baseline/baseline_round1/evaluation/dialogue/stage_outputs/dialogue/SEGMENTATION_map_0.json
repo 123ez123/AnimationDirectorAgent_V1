@@ -1,0 +1,192 @@
+{
+  "mapping": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 26,
+      "dramatic_goal": "建立七分钟记录空白的核查目标，以及老周主导、小唐防御、阿禾回避的关系起点。",
+      "emotion_curve": [
+        "克制核查",
+        "空白记录使压力具体化",
+        "小唐以交班误判自辩"
+      ],
+      "start_content": "雨夜的值班室。",
+      "end_content": "小唐：我以为那一班已经交了。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_clock_umbrella",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "三人同场，动作负荷低；保留压表、接头停在半圈和先看钟再收回视线的完整关系链。建立桌左、桌右与靠门侧的位置关系；墙钟不证明昨晚时间。全部所需资产已确认由模型生成，不重复索取。"
+    },
+    {
+      "segment_id": "S02",
+      "estimated_duration_sec": 28,
+      "dramatic_goal": "让小唐借技术修复解释失误的尝试遭遇阿禾纠正，明确灯亮与实际接听之间的差别。",
+      "emotion_curve": [
+        "等待回应的不安",
+        "解释转向同伴引发摩擦",
+        "阿禾以事实划清边界"
+      ],
+      "start_content": "老周没有立刻接话。",
+      "end_content": "老周仍压着值班表。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "保留援引、反驳、追问与澄清的完整Beat，不按台词句数拆分。三人调度简单；阿禾先看小唐的手再放下接头，老周持续压表，沉默仍参与关系。接头从手中转移至桌边，作为跨段状态。全部资产由模型生成。"
+    },
+    {
+      "segment_id": "S03",
+      "estimated_duration_sec": 25,
+      "dramatic_goal": "通过拿表受阻，把争论从是否推责重新拉回七分钟内实际听见的内容。",
+      "emotion_curve": [
+        "双方否认指责与推责",
+        "伸手受阻形成悬停",
+        "被要求面对具体事实"
+      ],
+      "start_content": "小唐：我不是想推给谁。",
+      "end_content": "门外雨水从伞尖滴下来，阿禾让开一只脚。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_clock_umbrella",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "拿表、老周不松手、小唐停手与追问构成完整动作及权力变化，不在其中硬切段落。接头留在桌边。雨滴与让脚是生活延续，不另立笑点、不添加来客；段末保留问题落下后的空间。全部资产由模型生成。"
+    },
+    {
+      "segment_id": "S04",
+      "estimated_duration_sec": 24,
+      "dramatic_goal": "将被误认的线路杂音揭示为回呼，使小唐第一次无法继续解释，但不补写漏接后果。",
+      "emotion_curve": [
+        "试图陈述可解释的杂音",
+        "敲击规律引起警觉",
+        "回呼被认出后的失语"
+      ],
+      "start_content": "小唐：有敲击声。我以为是线路杂音。",
+      "end_content": "小唐嘴唇张开，没能立刻说出话。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "完整保留发现、追问规律、认出回呼与失语反应；可贴近小唐的信息冲击，但此阶段不固定机位。阿禾先抬头，老周稍后移开压表的手，避免同步反应；接头仍在桌边。回呼仅为口述，不添加当下敲击声。全部资产由模型生成。"
+    },
+    {
+      "segment_id": "S05",
+      "estimated_duration_sec": 30,
+      "dramatic_goal": "让问责触及老周的含混要求，同时保留小唐应当求助与确实缺乏判断尺度的双重困境。",
+      "emotion_curve": [
+        "小唐以未学到自辩",
+        "援引原话使压力反向传递",
+        "解释仍未解决硬撑的边界"
+      ],
+      "start_content": "小唐：我不知道。我那时候还没学到。",
+      "end_content": "小唐：可我不知道哪一刻该算硬撑。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "本段对白较密，保持求助质问、原话反击、澄清与边界追问在同一Beat内，以低调度承载，不附加复杂动作。老周已释放值班表，拇指沿纸边停住不等于重新压表；阿禾捡起接头但不继续拧。全部资产由模型生成。"
+    },
+    {
+      "segment_id": "S06",
+      "estimated_duration_sec": 28,
+      "dramatic_goal": "让阿禾承认自己也听见并选择沉默，揭示信任顾虑如何造成未提醒，将旁观者纳入责任。",
+      "emotion_curve": [
+        "主动坦白带来意外",
+        "小唐追问暴露关系伤口",
+        "阿禾承认顾虑并直面同伴"
+      ],
+      "start_content": "阿禾：十点零三，我也听见了。",
+      "end_content": "阿禾把接头转回来，终于没再避开小唐的眼睛。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "坦白在场与说明沉默动机保持完整，不拆成孤立信息。小唐看向阿禾时，老周仍看空白记录格，反应不同步；接头承接上段仍在阿禾手中，转回来不表示修好。无闪回或空间转移。全部资产由模型生成。"
+    },
+    {
+      "segment_id": "S07",
+      "estimated_duration_sec": 30,
+      "dramatic_goal": "检验共同署名是否会稀释责任，并明确每个人都必须说明自己的行为，使共同承担具备具体要求。",
+      "emotion_curve": [
+        "老周提出共同记录",
+        "小唐警惕责任被冲淡",
+        "停顿后形成逐人说明的原则"
+      ],
+      "start_content": "老周缓缓把值班表推到桌子中间。",
+      "end_content": "阿禾把笔转向小唐，自己仍按着笔的另一端。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_pen",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "保留提议、质疑、短暂停顿和回应的完整检验过程；对白较密，不添加额外调度。表从老周面前移至桌中，小唐尚未拿笔；段末阿禾仍按住笔的另一端，接头仍由阿禾持有，后续设计需安排双手分工避免道具跳变。全部资产由模型生成。"
+    },
+    {
+      "segment_id": "S08",
+      "estimated_duration_sec": 27,
+      "dramatic_goal": "把责任原则落实为开始书写与前辈自省，以再次停笔和共同等待保留承担的困难，而非宣布和解完成。",
+      "emotion_curve": [
+        "小唐主动选择从事实写起",
+        "交笔与让位带来谨慎松动",
+        "停笔后共同等待继续承担"
+      ],
+      "start_content": "小唐：先从我听见的三下写。",
+      "end_content": "三个人等笔尖重新动起来。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_pen",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "对白较少，时长留给交笔、挪椅、落笔再停和共同等待。动作依因果先后展开，不增加独立机位负荷；阿禾听完小唐的话才松笔，最后把接头放到纸边。老周让出位置不等于阿禾已坐下。结尾不替小唐接话，不提前消解紧张。全部资产由模型生成；全片仅用台词、必要环境声与动作声，禁止BGM。"
+    }
+  ]
+}

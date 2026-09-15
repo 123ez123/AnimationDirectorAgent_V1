@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "segment_state.schema.json",
+  "title": "segment_state",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "segment_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "estimated_duration_sec": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "dramatic_goal": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "emotion_curve": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 2
+    },
+    "start_content": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "end_content": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "required_assets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "complexity_notes": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "asset_gate_passed": {
+      "type": "boolean"
+    },
+    "director_plan_approved": {
+      "type": "boolean"
+    },
+    "seedance_prompt_generated": {
+      "type": "boolean"
+    },
+    "plan_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "director_plan": {
+      "anyOf": [
+        {
+          "$ref": "director_plan.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "qc_report": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "approval": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "user_text",
+            "plan_hash",
+            "plan_revision",
+            "at"
+          ],
+          "properties": {
+            "user_text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "plan_hash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "plan_revision": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "at": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "final_prompt": {
+      "anyOf": [
+        {
+          "$ref": "seedance_prompt.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "completed": {
+      "type": "boolean"
+    },
+    "asset_snapshot": {
+      "anyOf": [
+        {
+          "$ref": "asset_manifest.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "script_span": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "segment_id",
+    "estimated_duration_sec",
+    "dramatic_goal",
+    "emotion_curve",
+    "start_content",
+    "end_content",
+    "required_assets",
+    "complexity_notes",
+    "asset_gate_passed",
+    "director_plan_approved",
+    "seedance_prompt_generated",
+    "plan_revision",
+    "director_plan",
+    "qc_report",
+    "approval",
+    "final_prompt",
+    "completed",
+    "asset_snapshot",
+    "script_span"
+  ]
+}

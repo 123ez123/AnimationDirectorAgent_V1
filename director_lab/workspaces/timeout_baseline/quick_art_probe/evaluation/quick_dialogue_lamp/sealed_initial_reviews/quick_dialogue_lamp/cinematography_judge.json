@@ -1,0 +1,109 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.4,
+    "expression_subtext": 4.6,
+    "cinematography": 4.3,
+    "timing": 4.3,
+    "human_feel": 4.5,
+    "continuity": 4.4
+  },
+  "ai_smell": 0,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/action_chain",
+        "/segments/0/director_plan/performance/小鹿/weight_and_body",
+        "/segments/0/director_plan/performance/小浣熊/action_chain"
+      ],
+      "reason": "抬手、停手、眼睛先移、肘带撤手构成可执行的决定过程；压纸后持续接触及回应后的延迟卸力，使等待者始终参与事件。扣分在于小鹿2秒已距按钮约一厘米却继续接近，直到3秒之后听到请求才停，剩余行程与减速安排不够清楚。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/gaze_and_head",
+        "/segments/0/director_plan/performance/小鹿/expression_change",
+        "/segments/0/director_plan/performance/小浣熊/expression_change"
+      ],
+      "reason": "不回看请求者、先看纸边再松开眉间，使让步与关系边界同时可读；请求者句末保留等待，听完才放松，避免把同意提前表演出来。尚未到最高档：眉间松开与下颌卸力主要表达释然，限定意味较依赖台词和持续避开对视。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing",
+        "/segments/0/director_plan/shots/1/foreground"
+      ],
+      "reason": "第一镜将开关、悬手、压纸手和自由纸角放在共同空间，观众能直接理解决定权与挽留；纸边出现后先让小鹿注意，再切近她的选择，摄影立场变化有因果。第二镜保留请求者局部反应，避免对白正反打。扣分在于双人中近景内约一厘米的纸角变化，以及近景同时容纳脸、开关、纸角和另一角色肩脸的尺度关系仍需构图验证；视角数值本身不能保证细节可读。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/timing/1"
+      ],
+      "reason": "请求后留出悬停压力，纸边、注意、撤手、回应严格先后；纸角回落与撤手交叠，回应后半拍卸力提供释放，两镜切点不随说话者轮换。扣分在于4.4至8秒主要依靠呼吸维持悬置，对这个极小请求而言停顿偏重；结合前段缓慢接近按钮，存在让关灯动作显得刻意延宕的风险。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/silent_reaction",
+        "/segments/0/director_plan/performance/小浣熊/silent_reaction",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "小鹿听见但暂不答应，小浣熊等待且不追视、不抢先庆祝，两人的静止均承载目标；微动作由信息接收触发，没有可指认的随机抖动、同步反应或模板切镜，AI Smell评0。扣分主要是悬停和确认阶段被拉得较长，生活中的即时犹豫略带展示感，但未破坏关系可信度。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/shots/0/camera",
+        "/segments/0/director_plan/shots/1/camera",
+        "/segments/0/director_plan/continuity/start/props",
+        "/segments/0/director_plan/continuity/end/props",
+        "/segments/0/director_plan/continuity/changes/4",
+        "/segments/0/director_plan/continuity/changes/6",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "全篇仅此一段，两机位均在人物轴线南侧，左右关系延续；纸角掀起与回落有对应时点，压纸手不换位，起止灯光与纸张整体位置一致，未增加关灯结果。扣分在于切近后的脸、手与桌面垂直关系缺少更具体的空间尺度，撤手回腰是否完整留在画内也未明确；主要状态仍可追踪。"
+    }
+  ],
+  "failures": [],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "保留准备关灯、轻压画稿及原句请求、停手不对视、纸边触发、撤手后原句回应的顺序；段末灯仍亮着，没有添加倒计时、关灯或画稿故事。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/composition"
+      ],
+      "reason": "共同画面先呈现开关控制权与请求者的等待，在小鹿已经注意纸边后切近，将观众关注推进至她的决定；右缘保留请求者肩部，使回应的关系后果仍可见。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "两镜固定观察，撤手后保留开关旁的空隙，不追手或为对白增加切镜；镜头数量与变化由注意和决定驱动，未以技巧配额替代戏剧设计。以上判断限于方案文本，未据此推定成片生成成功。"
+    }
+  ]
+}

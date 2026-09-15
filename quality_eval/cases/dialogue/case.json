@@ -1,0 +1,30 @@
+{
+  "case_id": "dialogue",
+  "title": "夜班交接",
+  "category": "多角色长对话文戏",
+  "origin": "本轮原创实战候选，不是用户既有事实、真实拍摄记录或专家通过案例",
+  "profile": 30,
+  "characters": [
+    "老周",
+    "小唐",
+    "阿禾"
+  ],
+  "focus": "检验三人长期倾听、抢话前欲言又止、权力关系及跨 8 段接戏；不在 S01 预拍后续段。",
+  "assumptions": [
+    "图像资产待用户明确决定；不虚构看图结果",
+    "时长是导演初步估计，需要对白试读/表演试演核实",
+    "是否接近传统动画须人工评审，不能由结构合规直接下结论"
+  ],
+  "method_sources": [
+    "AGENT.md",
+    "modules/01_SCRIPT_ANALYSIS.md",
+    "modules/03_SEGMENTATION.md",
+    "modules/04_PERFORMANCE_DIRECTING.md",
+    "modules/05_CAMERA_DIRECTING.md",
+    "modules/06_CONTINUITY_BLOCKING.md",
+    "modules/07_HUMAN_FEEL_RULES.md"
+  ],
+  "scene": "值班室",
+  "beat_count": 8,
+  "estimated_total_sec": 196
+}

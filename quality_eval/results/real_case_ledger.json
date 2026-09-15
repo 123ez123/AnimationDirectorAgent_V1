@@ -1,0 +1,128 @@
+{
+  "snapshot_time": "2026-09-13T04:56:47.254834+00:00",
+  "case_origin": "ORIGINAL_CANDIDATES",
+  "real_human_approvals": 0,
+  "completed_current_human_reviews": 0,
+  "cases_with_completed_current_video_review": 0,
+  "cases": [
+    {
+      "case_id": "comedy",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [
+        "阿豆",
+        "小芽",
+        "咖啡馆",
+        "茶杯",
+        "托盘",
+        "小勺",
+        "账本"
+      ],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "danger",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [
+        "阿岚",
+        "阿启",
+        "石背龟",
+        "峡谷吊桥",
+        "桥绳",
+        "桥板"
+      ],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "dialogue",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [
+        "老周",
+        "小唐",
+        "阿禾",
+        "值班室",
+        "值班表",
+        "旧接头",
+        "笔"
+      ],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "emotion",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [
+        "父亲",
+        "阿宁",
+        "修表铺",
+        "旧钥匙",
+        "擦表布",
+        "行李箱"
+      ],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "quiet",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [
+        "阿遥",
+        "林叔",
+        "厨房",
+        "杯子",
+        "空椅子"
+      ],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    }
+  ],
+  "completed_case_count": 0,
+  "traditional_animation_quality_claim": "UNPROVEN",
+  "note": "当前段评测计数不代表长文戏全部段落已评完，也不自动声明五类导演能力稳定。"
+}

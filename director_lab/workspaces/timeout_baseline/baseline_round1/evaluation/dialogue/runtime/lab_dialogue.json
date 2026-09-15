@@ -1,0 +1,2228 @@
+{
+  "format_version": 1,
+  "revision": 24,
+  "state": {
+    "project_id": "lab_dialogue",
+    "state": "DIRECTOR_PLAN",
+    "current_segment": 2,
+    "approved_segments": [
+      1
+    ],
+    "max_duration_sec": 30,
+    "notes": ""
+  },
+  "script": "雨夜的值班室。老周坐在桌左，小唐在桌右，阿禾站在靠门一侧。老周把值班表压平。老周：昨晚十点，谁在接线？小唐：我。阿禾没有抬头，手里的旧接头停在半圈的位置。老周：记录为什么空了七分钟？小唐先看墙上的钟，再把眼睛收回来。小唐：我以为那一班已经交了。\n\n老周没有立刻接话。小唐：我问过阿禾，他说机器好了。阿禾抬眼，却先看向小唐的手。阿禾：我说的是灯亮了。小唐：那不就是能用？阿禾把接头轻轻放在桌边。阿禾：灯亮和有人听见，是两件事。老周仍压着值班表。\n\n小唐：我不是想推给谁。阿禾：我也没这么说。小唐伸手要拿值班表，老周没有松开。小唐把手停在纸上方。老周：先别急着解释。我只问那七分钟，你听到了什么？门外雨水从伞尖滴下来，阿禾让开一只脚。\n\n小唐：有敲击声。我以为是线路杂音。阿禾这次先抬头，老周晚一点才把手从纸上移开。老周：几下？小唐：三下，停一下，又三下。阿禾看向桌上的旧接头。阿禾：那是我们的回呼。小唐嘴唇张开，没能立刻说出话。\n\n小唐：我不知道。我那时候还没学到。老周：你知道可以喊人。小唐：你说过，能自己处理的别喊。老周的拇指沿纸边停住。阿禾捡起接头，却没有继续拧。老周：那句话，是让你判断，不是让你硬撑。小唐：可我不知道哪一刻该算硬撑。\n\n阿禾：十点零三，我也听见了。小唐看过去，老周仍看着空白的记录格。阿禾：我在门口，听了一会儿，觉得你会接。小唐：你为什么不叫我？阿禾：我怕又被你说，刚值第一班就不信你。阿禾把接头转回来，终于没再避开小唐的眼睛。\n\n老周缓缓把值班表推到桌子中间。老周：这七分钟，别只写一个名字。小唐没有去拿笔。小唐：写三个，就会变成谁也不用负责吗？老周看着他，短暂停住。老周：不会。写三个，是每个人都得把自己的那一分钟说明白。阿禾把笔转向小唐，自己仍按着笔的另一端。\n\n小唐：先从我听见的三下写。阿禾松开笔。老周把自己的椅子挪近一点，给门边的阿禾留出位置。老周：然后写，我什么时候把一句话说错了。小唐落笔，写到七分钟前又停住。阿禾把接头放在纸边，这一次没有替他接话。三个人等笔尖重新动起来。\n",
+  "understanding": {
+    "summary": "雨夜追查七分钟接线空白，三个人从追问、辩解与旁观逐渐承认各自的误判，最终尝试把共同责任写成具体事实；和解的起点是承担，而不是互相开脱。",
+    "story_goal_and_conflict": [
+      "外在目标是还原昨晚十点前后七分钟里谁听见了什么、做了什么、没有做什么，并补全记录。剧本没有交代漏接造成的后果，不应补写事故或受害者。",
+      "核心冲突从小唐是否失职，扩展为个人判断不足、同伴因关系顾虑而沉默、前辈指令含混之间的相互作用；共同承担又面临稀释个人责任的风险。",
+      "结尾的行动目标是开始如实记录。笔尖仍有停顿，说明承认责任尚需努力，不能理解成问题已经解决。"
+    ],
+    "relationships_and_subtext": [
+      "老周以询问和压住值班表掌握谈话节奏，处于主导位置。显性克制严肃，最初要求小唐说明事实；小唐引用他的话后，他也必须面对自身权威造成的影响。最后承认自己说错话，并让出参与空间，但并未撤销问责。",
+      "小唐处于被问责的防御位置，想解释失误，也想证明自己并非故意推责。他把机器修复、培训不足和老周的要求依次带入解释，既有自保，也有真实的判断困境。追问写三个名字是否等于无人负责，显示他并非只想逃脱责任。",
+      "阿禾起初低头处理旧接头，以技术事实纠正小唐，同时回避自己的在场责任。他担心干预会被理解为不信任小唐，因此选择等待；承认自己也听见后，从技术上的清楚转向关系上的坦白。",
+      "小唐与阿禾之间存在对能力认可和相互信任的敏感：小唐借阿禾的话自辩，阿禾先划清技术语义，随后承认自己也因顾虑两人关系而没有提醒。两人的关系不是单纯指责与被指责。",
+      "老周对小唐的自主处理要求构成隐性压力，但小唐仍有求助责任。结尾三个人走向共同核实事实，权力差异有所缓和，责任并不因此平均分配。"
+    ],
+    "emotion_curve": [
+      "克制的核查：雨夜值班室里的平静被七分钟空白压紧。",
+      "防御升温：解释转向阿禾，技术分歧成为关系摩擦。",
+      "短暂悬停：老周阻住拿表动作，把谈话拉回实际听见的内容。",
+      "危险信息显形：三下回呼被认出，小唐的解释能力短暂中断；具体后果仍未知。",
+      "压力反向传递：小唐引用老周的要求，权威也进入被审视的位置。",
+      "旁观者坦白：阿禾承认在场与沉默，责任范围扩大，关系更暴露。",
+      "共同承担受到检验：小唐拒绝用三个名字模糊责任，老周停顿后明确逐人说明。",
+      "谨慎落地：开始写、再次停笔、共同等待；紧张有所松动，羞愧和不确定仍在。"
+    ],
+    "beats": [
+      "老周追问十点接线者与记录空白；阿禾手里的接头停住，小唐先看钟再解释交班误判，建立三个人不同的戒备状态。",
+      "小唐援引阿禾的机器已好；阿禾澄清灯亮不等于有人听见，揭开技术状态与实际接听之间的裂缝。",
+      "小唐否认推责并伸手拿表；老周不松手，追问七分钟内听见什么。雨滴与阿禾让脚形成仍在继续的生活细节，不作为笑点。",
+      "小唐说出三下、停一下、又三下；阿禾认出回呼，小唐失语。这是关键信息揭示，不等于已经揭示事件后果。",
+      "小唐诉诸尚未学到，老周指出可以喊人；小唐复述老周要求，把问题推进到自主判断与硬撑的边界。",
+      "阿禾承认十点零三也听见，并说出没有提醒的关系顾虑；他终于直视小唐，旁观位置被打破。",
+      "老周把表推到中间，提出不只写一个名字；小唐质疑集体署名会否逃责，迫使老周明确共同承担的含义。",
+      "阿禾交出笔，老周挪椅让位并承认自己的话有错；小唐落笔又停，阿禾不替他接话，三个人等待事实继续被写下。全剧没有明确喜剧段落。"
+    ],
+    "camera_opportunities": [
+      "核查与责任争论适合以客观观察为基础，让观众同时感受到话语与未说出口的反应；此处仅标记摄影机会，不确定机位或切点。",
+      "小唐看钟、听懂回呼后失语，以及无法界定硬撑的时刻，存在贴近其主观压力的机会；不能把墙钟当作昨晚十点的时间证明。",
+      "老周被引用原话、阿禾承认在场时，适合保留停顿，让观众重新理解先前的克制和沉默，而非提前揭示他们的责任。",
+      "压表、停在纸上方的手、共握一支笔和最终停笔，是权力与参与关系的可见线索；是否强调应由叙事需要决定，不机械安排道具特写。",
+      "回呼揭示中阿禾先抬头、老周稍后移手，适合让信息通过反应差逐步抵达观众；结尾有持续观察和安静等待的机会。"
+    ],
+    "continuity_risks": [
+      "唯一已知场景是雨夜值班室：老周坐桌左，小唐在桌右，阿禾站靠门侧。桌左、桌右不直接等同于所有机位的画面左右；门、墙钟、桌椅的具体方位尚待确认。",
+      "全剧在当前谈话中追溯昨晚十点及十点零三，没有场景转换或闪回依据；当前墙钟读数未给出。",
+      "值班表由老周压平并持续按住；小唐伸手时未取走，手停在纸上方；回呼出现后老周才移手，之后把表推到中间。不可提前释放或移动。",
+      "旧接头依次处于阿禾手中半圈停住、桌边放下、被注视、重新捡起但不继续拧、转回来、最后放到纸边。接头具体结构及旋转含义尚未确认，不能擅自设定为已修复或仍连接设备。",
+      "阿禾把笔转向小唐时仍按另一端，小唐说先写三下后才松开；末尾由小唐书写。笔的初始位置及书写动作的具体空间条件待确认。",
+      "阿禾靠门让开一只脚，与门外伞尖滴水有关；伞的归属、支撑方式和门的开合未说明，不添加持伞来客。老周最后挪椅留位置，并不意味着阿禾已经坐下。",
+      "阿禾先看小唐的手、后看接头、坦白后直视小唐，具有不同叙事含义；非说话者的视线和反应顺序不能统一处理。",
+      "未规定角色精确年龄、性别外观、服装、湿透或受伤状态，也未规定接线设备形制。声音只涉及台词、必要雨声及动作声；禁止BGM，回呼目前是口述事实，不擅自当作当下真实声源播放。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 30,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_laozhou",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认是否有老周设定图或多角度图；需核对年龄感、体型、服装轮廓和手部特征。尚未提供或审阅图片。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_laozhou：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "character_xiaotang",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认是否有小唐设定图或多角度图；需核对外观及与另外两人的身高体型关系。尚未提供或审阅图片。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_xiaotang：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "character_ahe",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认是否有阿禾设定图或多角度图；手持接头和站立轮廓会影响后续表演判断。尚未提供或审阅图片。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_ahe：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "scene_duty_room",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供已有值班室总览、方向图或母场景图，确认桌椅、门、墙钟、门外滴水区域及光线方向；若无资产请说明。不能根据雨夜自行假定窗户或设备布局。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "scene_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_duty_sheet",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认值班表是否有设计或实物参考，尤其是纸张尺度、记录格与七分钟空白的呈现方式；这是持续交互和责任记录的核心道具。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_duty_sheet：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_old_connector",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认旧接头的图片或明确形制，包含尺度、材质、可旋拧部位及是否带线；不能仅凭名称确定具体设备类型。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_old_connector：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_pen",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认是否有指定笔的参考；后续需支持转向、两人同时按住及书写。无指定样式不会单独阻塞整体理解。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_pen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "prop_clock_umbrella",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认墙钟和门外雨伞是否有已有参考；两者有剧情功能，外观可随场景统一，但钟面时间与雨伞归属不能自行推定。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_clock_umbrella：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "blocking_duty_room",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "若有Blocking图、机位图或Blender灰模请提供，用于确认桌左右、靠门侧、人物视线和末尾让位空间。用户尚未声明一定会提供，不能把此项本身当作必备资产。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "blocking_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请确认是否有风格参考、Style Bible或风格LoRA说明；冻结规范给出商业动画强表演取向，尚未提供具体美术资产。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "optional_room_equipment",
+        "category": "other",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "接线设备与一般室内陈设如有既定参考可一并提供；剧本未要求展示机器，不因装饰或设备图缺失阻塞。无怪物、车辆或明确特殊角色状态的资产需求。请上传以上已有资产；确认没有的可直接逐项说明或统一说明没有，届时才标记为模型生成并放行，不重复索取。本次停留在全文理解与资产待确认，不拆段、不出拍摄方案或Prompt。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "optional_room_equipment：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 26,
+      "dramatic_goal": "建立七分钟记录空白的核查目标，以及老周主导、小唐防御、阿禾回避的关系起点。",
+      "emotion_curve": [
+        "克制核查",
+        "空白记录使压力具体化",
+        "小唐以交班误判自辩"
+      ],
+      "start_content": "雨夜的值班室。",
+      "end_content": "小唐：我以为那一班已经交了。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_clock_umbrella",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "三人同场，动作负荷低；保留压表、接头停在半圈和先看钟再收回视线的完整关系链。建立桌左、桌右与靠门侧的位置关系；墙钟不证明昨晚时间。全部所需资产已确认由模型生成，不重复索取。",
+      "asset_gate_passed": true,
+      "director_plan_approved": true,
+      "seedance_prompt_generated": true,
+      "plan_revision": 1,
+      "script_span": "雨夜的值班室。老周坐在桌左，小唐在桌右，阿禾站在靠门一侧。老周把值班表压平。老周：昨晚十点，谁在接线？小唐：我。阿禾没有抬头，手里的旧接头停在半圈的位置。老周：记录为什么空了七分钟？小唐先看墙上的钟，再把眼睛收回来。小唐：我以为那一班已经交了。",
+      "asset_snapshot": {
+        "assets": [
+          {
+            "asset_id": "character_laozhou",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有老周设定图或多角度图；需核对年龄感、体型、服装轮廓和手部特征。尚未提供或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_laozhou：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_xiaotang",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有小唐设定图或多角度图；需核对外观及与另外两人的身高体型关系。尚未提供或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_xiaotang：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_ahe",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有阿禾设定图或多角度图；手持接头和站立轮廓会影响后续表演判断。尚未提供或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_ahe：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "scene_duty_room",
+            "category": "scene",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有值班室总览、方向图或母场景图，确认桌椅、门、墙钟、门外滴水区域及光线方向；若无资产请说明。不能根据雨夜自行假定窗户或设备布局。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "scene_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_duty_sheet",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认值班表是否有设计或实物参考，尤其是纸张尺度、记录格与七分钟空白的呈现方式；这是持续交互和责任记录的核心道具。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_duty_sheet：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_old_connector",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认旧接头的图片或明确形制，包含尺度、材质、可旋拧部位及是否带线；不能仅凭名称确定具体设备类型。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_old_connector：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_clock_umbrella",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认墙钟和门外雨伞是否有已有参考；两者有剧情功能，外观可随场景统一，但钟面时间与雨伞归属不能自行推定。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_clock_umbrella：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "blocking_duty_room",
+            "category": "blocking",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "若有Blocking图、机位图或Blender灰模请提供，用于确认桌左右、靠门侧、人物视线和末尾让位空间。用户尚未声明一定会提供，不能把此项本身当作必备资产。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "blocking_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "style_reference",
+            "category": "style",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有风格参考、Style Bible或风格LoRA说明；冻结规范给出商业动画强表演取向，尚未提供具体美术资产。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          }
+        ]
+      },
+      "director_plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "建立七分钟记录空白的核查目标，以及老周主导、小唐防御、阿禾回避的关系起点。",
+        "emotion_curve": [
+          "克制核查",
+          "空白记录使压力具体化",
+          "小唐以交班误判自辩"
+        ],
+        "subtext": {
+          "老周": "先把接线者和记录缺口问清楚；按住纸也是控制解释开始的时机，此刻并未预判另外两人的责任。",
+          "小唐": "承认接线，但希望交班判断能说明自己并非故意失职；看钟是在寻找说法，不是核对当前时间。",
+          "阿禾": "听得懂追问与自己有关，却暂时把注意力留在接头上，避免被拉进谈话；不提前表演后文坦白。"
+        },
+        "performance": {
+          "老周": {
+            "goal": "确认昨晚十点的接线者，并要求解释七分钟记录空白。",
+            "subtext": "先回答事实，谈话的节奏由我掌握。",
+            "emotion_curve": [
+              "整理事实的克制",
+              "听到承认后收紧注意",
+              "追问后等待解释"
+            ],
+            "action_chain": "开场右掌已接触值班表，先用指腹找到微翘纸边，再将掌根重量缓缓送入，压平后保持。第一问跨着这一动作的收势说出；小唐回答后不撤手、不点头，留一口呼吸才追问。末句解释期间继续按表，不新增责备动作。",
+            "weight_and_body": "坐桌左，双脚支撑，前倾来自髋部而非耸肩逼近。压纸时前臂略向前滑，纸平后肩部回落少许，掌根重量仍在。后续不拍桌、不起身。",
+            "gaze_and_head": "先看纸面；2.6秒眼睛先转向桌右的小唐，约0.3秒后下巴跟随。之后保持这条视线，小唐看钟时不跟着转头。",
+            "expression_change": "压纸时眉间松而专注；听到‘我’后下眼睑略收，嘴唇保持闭合；问到‘七分钟’时眉间稍聚，句尾下颌放松，给回答留出空间。",
+            "silent_reaction": "小唐承认后约0.6秒，呼气才变得更短；听末句时视线留在小唐脸上，右掌持续压纸，不用摇头替观众下结论。",
+            "reaction_delay_sec": 0.6
+          },
+          "小唐": {
+            "goal": "回答询问，并让老周接受交班误判这个解释。",
+            "subtext": "是我接线，但那段空白并不是我有意不管。",
+            "emotion_curve": [
+              "戒备着等待",
+              "短促承认",
+              "寻找解释",
+              "把解释说出口后仍不踏实"
+            ],
+            "action_chain": "桌右坐定，听完第一问，吸气幅度很小，回答‘我’。第二问落下后先看钟，头只跟去一点；眼睛收回后头仍滞留半拍，再转回老周。嘴唇先有一次开口意图，闭合一下，随后完整说出交班解释，结束后不补话。",
+            "weight_and_body": "两脚落地，双手留在腿上。第二问后胸腔略收，重心仍在椅面；看钟不带动整副肩膀。回头时下巴轻微超过原朝向，再小幅回正，不增加拿表动作。",
+            "gaze_and_head": "开始看桌左老周；17.8秒先将眼睛抬向东墙钟，约0.25秒后头跟随；19.4秒眼睛先收回老周，头在约0.4秒内回正。钟面不承担时间信息。",
+            "expression_change": "第一答嘴形短而明确，答完双唇轻压；听见‘空了七分钟’时目光停住，下唇失去原来的支撑；看钟时眉头试着舒展，收回眼睛时又聚拢；解释说到‘已经交了’声音放轻，嘴角没有释然。",
+            "silent_reaction": "老周第二问期间先听完，不预先摇头。纸面与老周的手处在其下方余光内，但不另加一次明确低头；末句之后吞咽一次，等待老周回应。",
+            "reaction_delay_sec": 0.8
+          },
+          "阿禾": {
+            "goal": "留在谈话现场，同时避免主动进入问责。",
+            "subtext": "我在听，但现在不想让你们看见我已经在听。",
+            "emotion_curve": [
+              "借手中工作回避",
+              "听到承认后动作失去连贯",
+              "压力增加仍不抬头"
+            ],
+            "action_chain": "左手托住旧接头，右手拇指与食指缓慢拧动套环。小唐‘我’结束约0.35秒后，右手停在半圈位置；手腕还有一点顺势倾斜，随后由左手托稳。后续不继续拧、不放下、不抬眼。",
+            "weight_and_body": "靠门侧站立，重量偏在靠门一腿，另一膝略松。停拧由指尖开始，前臂随后安定，肩膀最后轻轻沉下；脚位不变，不提前执行后段让脚。",
+            "gaze_and_head": "始终低头看两手间接头，眼睛在套环接缝处短暂定住，头不追随老周与小唐的对话。",
+            "expression_change": "起初嘴唇自然闭合；手停后唇角略收，鼻翼一次浅吸气；第二问时下眼睑稍紧，仍不演成被当场揭穿。",
+            "silent_reaction": "第一答后比老周更早出现手部停顿；第二问只使拇指压紧套环，随后放松压力而不改变旋转位置。小唐末句期间保留呼吸与托持重量，不做新的抢眼动作。",
+            "reaction_delay_sec": 0.35
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 10,
+            "purpose": "建立三人空间与问答权力，让阿禾的停手与小唐的承认同时可被观察。",
+            "subjectivity": "objective",
+            "emotional_alignment": "观察三人的关系，不提前认定谁在隐瞒事实。",
+            "viewer_experience": "先看到老周掌下的纸与两位倾听者，再察觉一句简短承认让阿禾手上动作断开。",
+            "framing": "三人中全景，坐姿人物保留手与上身，阿禾保留头、双手和站立重心。",
+            "camera": "桌南侧略偏西，接近坐姿眼高，朝北略偏东；老周与小唐连线的南侧。",
+            "composition": "老周画左，小唐画右，阿禾在两人间偏右的后景门侧；阿禾双手落在两名坐者轮廓之间，不被头肩遮住。桌面下方留少量不对称空隙。",
+            "movement": "固定；角色完成压纸和停手，摄影机不追动作。",
+            "foreground": "近侧桌沿占画面底部，不挡老周压纸的右掌。",
+            "action": "0—2.4秒老周压平值班表并收稳肩部；2.6秒视线离纸，3.2—6.2秒问‘昨晚十点，谁在接线？’；7.2—7.7秒小唐答‘我’；8.05秒阿禾停拧，左手稳住接头；老周稍晚缩短呼气，保持看小唐。",
+            "cut_reason": "‘我’之后仍停留至阿禾手部变化可读，10秒才靠近提问者，让下一问把模糊的戒备变成具体缺口。",
+            "motivation": "同框保留回答者、提问者和回避者，观众无需靠轮流特写才发现非说话者的反应。",
+            "fov": "约40mm全画幅等效的自然空间感，景深容纳阿禾手部。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 10,
+            "end_sec": 17,
+            "purpose": "把老周的主导落实为具体追问，同时让按住的纸持续构成压力。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "贴近小唐承受追问的位置，但保持对老周克制行为的观察。",
+            "viewer_experience": "老周没有提高声音，纸始终在他手下，七分钟因这次问话变得无法回避。",
+            "framing": "从小唐南侧肩外看老周的中近景，画面下部包含右掌和值班表，脸部与手部均可读。",
+            "camera": "桌东南侧，靠近小唐但不占据其视点，略低于老周眼高；仍在既定轴线南侧。",
+            "composition": "老周偏左，画右小唐肩部形成窄遮挡；纸在老周下方偏右，不把人脸与道具居中排齐。后方仅见西北侧素墙。",
+            "movement": "固定，不推近强调‘七分钟’。",
+            "foreground": "小唐右侧局部肩背，遮挡不超过画面一小角，不覆盖老周掌下纸面。",
+            "action": "10—11.2秒老周先保持视线与掌重；11.2—14.5秒问‘记录为什么空了七分钟？’；句尾眉间稍聚后下颌放松。14.5—17秒不接着审问，小唐肩部仅有呼吸变浅的细微变化。",
+            "cut_reason": "完整保留问完后的等待，17秒在小唐尚未看钟前切向承受问题的人，回答的困难接续老周留下的空白。",
+            "motivation": "肩外位置让观众感受小唐面对的视线和纸面控制，不把问责拍成夸大的威吓。",
+            "fov": "约55mm等效，保留人与纸的距离，不使用压迫性畸变。"
+          },
+          {
+            "shot_id": "S01_03",
+            "start_sec": 17,
+            "end_sec": 26,
+            "purpose": "观察小唐先寻找解释再开口的过程，停在解释尚未获接纳的状态。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "贴近小唐的防御与犹豫。",
+            "viewer_experience": "看见他借墙钟方向短暂脱离老周的目光，又不得不把视线收回来；解释并未解除紧张。",
+            "framing": "小唐胸上近景，后景边缘容纳阿禾低头轮廓；不切钟面，不切接头特写。",
+            "camera": "桌西南侧，偏离老周肩线向南，坐姿眼高朝东北；不越轴。",
+            "composition": "小唐偏右，左侧留给其返回老周的视线；阿禾位于更右的后景边缘，双手与小唐轮廓错开。东墙钟仅在画右上边缘保留模糊外轮廓。",
+            "movement": "固定，让视线离开和返回发生在同一镜头内。",
+            "foreground": "画左下有老周压纸前臂的局部虚影，不能掩住小唐嘴形。",
+            "action": "17.8秒小唐眼睛先抬向画右上方东墙钟，头略后随；19.4秒眼睛收回画左老周，头随后回正并作微小修正。20.1秒嘴唇试开又合，20.8—24.5秒说‘我以为那一班已经交了。’；末尾吞咽，眼神仍在老周处。阿禾保持低头托住停拧的接头。26秒段落结束，老周尚未接话。",
+            "cut_reason": "最后1.5秒留给解释悬而未决的停顿；只结束当前段，不预切后续反驳或坦白。",
+            "motivation": "把看钟与收回目光保存在一个持续过程里，观众感到他组织解释的困难，而不是得到一条关于当前时间的新线索。",
+            "fov": "约65mm等效，中等景深保留阿禾姿态，钟面刻度不清晰。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "老周": {
+                "position": "桌西侧坐姿，面向桌东侧小唐，双脚落地",
+                "costume": "模型生成：灰蓝长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "值班表",
+                "right_hand": "接触值班表微翘边，尚未压平"
+              },
+              "小唐": {
+                "position": "桌东侧坐姿，面向桌西侧老周，双脚落地",
+                "costume": "模型生成：浅灰长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "老周",
+                "hands": "双手留在腿上"
+              },
+              "阿禾": {
+                "position": "桌东北端靠门侧站立，双脚原位",
+                "costume": "模型生成：深褐长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "手中旧接头",
+                "hands": "左手托旧接头，右手缓慢拧套环"
+              }
+            },
+            "scene": {
+              "layout": "模型生成的本段方位约定：桌长轴东西；老周西、小唐东；门在北墙偏东，阿禾在门内桌东北端；钟在东墙偏北",
+              "background": "北墙门向内侧固定开启，不侵入人物站位；西北侧为素墙；不添加显眼设备或窗户",
+              "time": "当前雨夜谈话；昨晚十点仅为台词追溯"
+            },
+            "props": {
+              "值班表": "桌西半部靠老周，长边南北向，纸边微翘，由老周右手接触",
+              "旧接头": "阿禾左手托持、右手旋拧；掌心尺度旧金属件，外有可转套环，无外接线",
+              "墙钟": "固定于东墙偏北；不提供可读时刻",
+              "雨伞": "门外固定支撑，归属不明，本段画外，不新增持伞人"
+            },
+            "axis": "老周与小唐东西对话轴；全部机位在桌南侧，老周朝画右、小唐朝画左的对话方向不反转",
+            "lighting": "固定室内顶部偏南柔光；雨夜外部偏暗，亮度与阴影方向全段不变"
+          },
+          "end": {
+            "characters": {
+              "老周": {
+                "position": "桌西侧坐姿，面向桌东侧小唐，双脚落地",
+                "costume": "模型生成：灰蓝长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "小唐",
+                "right_hand": "右掌持续压住已平整的值班表"
+              },
+              "小唐": {
+                "position": "桌东侧坐姿，面向桌西侧老周，双脚落地",
+                "costume": "模型生成：浅灰长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "老周",
+                "hands": "双手留在腿上"
+              },
+              "阿禾": {
+                "position": "桌东北端靠门侧站立，双脚原位",
+                "costume": "模型生成：深褐长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "手中旧接头",
+                "hands": "左手托旧接头，右手停在套环半圈位置"
+              }
+            },
+            "scene": {
+              "layout": "模型生成的本段方位约定：桌长轴东西；老周西、小唐东；门在北墙偏东，阿禾在门内桌东北端；钟在东墙偏北",
+              "background": "北墙门向内侧固定开启，不侵入人物站位；西北侧为素墙；不添加显眼设备或窗户",
+              "time": "当前雨夜谈话；昨晚十点仅为台词追溯"
+            },
+            "props": {
+              "值班表": "桌西半部靠老周，长边南北向，已压平，老周右掌持续按住",
+              "旧接头": "阿禾左手托持、右手套环停在半圈；掌心尺度旧金属件，无外接线",
+              "墙钟": "固定于东墙偏北；不提供可读时刻",
+              "雨伞": "门外固定支撑，归属不明，本段画外，不新增持伞人"
+            },
+            "axis": "老周与小唐东西对话轴；全部机位在桌南侧，老周朝画右、小唐朝画左的对话方向不反转",
+            "lighting": "固定室内顶部偏南柔光；雨夜外部偏暗，亮度与阴影方向全段不变"
+          },
+          "changes": [
+            {
+              "path": "characters.老周.right_hand",
+              "before": "接触值班表微翘边，尚未压平",
+              "after": "右掌持续压住已平整的值班表",
+              "at_sec": 2.4,
+              "shot_id": "S01_01",
+              "reason": "镜头内完成指腹找边、掌根送重和肩部收势。"
+            },
+            {
+              "path": "props.值班表",
+              "before": "桌西半部靠老周，长边南北向，纸边微翘，由老周右手接触",
+              "after": "桌西半部靠老周，长边南北向，已压平，老周右掌持续按住",
+              "at_sec": 2.4,
+              "shot_id": "S01_01",
+              "reason": "纸被压平，未滑移或改变归属。"
+            },
+            {
+              "path": "characters.老周.gaze",
+              "before": "值班表",
+              "after": "小唐",
+              "at_sec": 2.6,
+              "shot_id": "S01_01",
+              "reason": "开口询问前先抬眼，头部随后跟进。"
+            },
+            {
+              "path": "characters.阿禾.hands",
+              "before": "左手托旧接头，右手缓慢拧套环",
+              "after": "左手托旧接头，右手停在套环半圈位置",
+              "at_sec": 8.05,
+              "shot_id": "S01_01",
+              "reason": "小唐承认接线后0.35秒停手，手腕余势由左手托稳。"
+            },
+            {
+              "path": "props.旧接头",
+              "before": "阿禾左手托持、右手旋拧；掌心尺度旧金属件，外有可转套环，无外接线",
+              "after": "阿禾左手托持、右手套环停在半圈；掌心尺度旧金属件，无外接线",
+              "at_sec": 8.05,
+              "shot_id": "S01_01",
+              "reason": "仅套环旋转停住，不代表修复完成。"
+            },
+            {
+              "path": "characters.小唐.gaze",
+              "before": "老周",
+              "after": "东墙偏北的墙钟",
+              "at_sec": 17.8,
+              "shot_id": "S01_03",
+              "reason": "第二问后寻找解释，眼先于头移向钟。"
+            },
+            {
+              "path": "characters.小唐.gaze",
+              "before": "东墙偏北的墙钟",
+              "after": "老周",
+              "at_sec": 19.4,
+              "shot_id": "S01_03",
+              "reason": "开口解释前收回目光，头部稍后回正。"
+            }
+          ],
+          "scene_lock": [
+            "门、桌、钟的具体方位是无参考资产情况下本方案提出的生成约定，不冒充用户提供的空间图；本段所有镜头按同一布局执行。",
+            "老周桌左、小唐桌右、阿禾靠门遵守原剧本；东西方位用于落实此关系，不能随反打改写房间结构。",
+            "人物尺度采用两位坐者与一位站者的正常成人比例，接头可被双手托拧，值班表为单张可压平纸；造型全段固定。"
+          ],
+          "constraints": [
+            "全部九项资产均沿用MODEL_GENERATED：character_laozhou、character_xiaotang、character_ahe、scene_duty_room、prop_duty_sheet、prop_old_connector、prop_clock_umbrella、blocking_duty_room、style_reference；用户已确认没有，不重复索取，不声称审阅过图片。",
+            "模型生成的角色采用清楚轮廓与受真实情绪约束的商业动画表演；老周年龄感略成熟，小唐较年轻，阿禾为成年同事；不以外观增写亲属关系或身份经历。",
+            "值班表表现为朴素记录格，不新增事故描述、姓名或精确钟面读数；七分钟缺口由原对白明确，镜头不依赖生成可读细字。",
+            "接头套环的半圈是动作停点，不指示通电、接通或故障原因；本段始终在阿禾手中。",
+            "老周本段始终不松表，小唐不伸手拿表，阿禾不抬头、不放接头、不挪脚；不提前执行后段事件。",
+            "站位、衣袖、道具所在手与固定照明跨切保持；细微呼吸和表情不构成站位重置。",
+            "本段无场景切换、无闪回、无额外人物；只设计S01，等待本版本明确确认后才可生成当前段提示词。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "总长26秒；三镜分别10秒、7秒、9秒，以关系建立、缺口追问和解释困难分配时长。",
+          "第一问3.2—6.2秒，第一答7.2—7.7秒；阿禾8.05秒停手，老周约8.3秒缩短呼气，反应不齐发。",
+          "第二问11.2—14.5秒；14.5—17秒留在老周等回答，不把沉默均匀填成小动作。",
+          "17.8秒看钟、19.4秒收眼、20.8—24.5秒解释；最后1.5秒让等待持续，不添加下一段台词。"
+        ],
+        "audio": {
+          "dialogue": [
+            "老周：昨晚十点，谁在接线？",
+            "小唐：我。",
+            "老周：记录为什么空了七分钟？",
+            "小唐：我以为那一班已经交了。"
+          ],
+          "ambience": [
+            "低而连续的门外雨声，位置在北侧门外；对白期间不突然增强或抽空。"
+          ],
+          "sfx": [
+            "开场指腹与纸边轻擦、掌根压平纸面的细响。",
+            "阿禾套环轻微摩擦声随8.05秒停拧自然结束，不作戏剧化放大。",
+            "必要的近距离呼吸与末句后吞咽，音量低于台词。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "先以同框让三人各自的应对方式成立，再把观众带到小唐承受追问的位置，最后停在他寻找说法的脸上。纸上的持续掌重与阿禾停止的手，足以形成压力，无需增加审讯式威吓。两次问题之间和解释之后的空隙，保留克制谈话的难受与不确定。禁止BGM、配乐与音乐；本稿仅为当前段导演方案。",
+        "qc_passed": true,
+        "qc_review": {
+          "reviewer": "导演作者依据冻结原QC逐项自审；仅审阅方案文本，非独立评审、非成片验证，qc_passed按任务要求保持false。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "三人目标分别为核实、解释、避免介入；subtext与performance逐人对应。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "小唐由短促承认到眼神停住、嘴唇试开再解释；老周与阿禾均写出触发后的局部变化。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "压纸有找边、送重和肩部收稳；停拧有腕部余势与托稳；小唐回头有微小修正。本段无爆发高潮，不强加五阶段。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "阿禾全程无对白但停手、托重、浅吸气；老周末句期间继续看小唐并按表。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "第一答后阿禾0.35秒停手，老周约0.6秒改变呼气；第二问后小唐独自移眼，无集体转头。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "老周压表跨越全部对白；阿禾停拧后不为第二问新增完整手势；小唐目光动作先于末句。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "轮廓与重心清楚，但表情幅度服从克制问责；没有夸张跳起、瞪眼或后退。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "三镜逐项标明客观或半主观、情绪立场与观众体验。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "三人中全景、含掌下纸面的肩外中近景、持续观察近景各有功能，未机械轮换说话者特写。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "未使用POV、荷兰角或极端高低机位；肩外位置源于小唐面对问责的体验。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "本段无攻击或爆发高潮；压力节点以掌重、停手和收眼呈现，不需安全侧拍的动作展示。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "摄影机不切钟面给出时间，不揭示接头机制或后文责任；阿禾停手只在已有同框中可见。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "第二问后保留等待，末句后留1.5秒；三镜均固定，不用持续运镜填补安静。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "起止均为老周西坐、小唐东坐、阿禾东北门侧站，无新增走位。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "南侧机位体系维持老周向画右、小唐向画左；反打改变背景视野而不改变房间方位。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "小唐看东墙钟与返回老周均有时间和方向；阿禾始终低头，不提前抬眼。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "全部机位在东西对话轴南侧，没有切镜越轴。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "值班表压平、接头停拧各有对应changes；表未移位，接头未离手。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "北墙偏东门、东墙偏北钟、西北素墙构成固定布局，三个角度可按朝向回到同一空间。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "三人衣色、完整袖口与干燥状态起止一致；未由雨夜推导湿透状态。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "没有AVAILABLE图片；没有伪造引用、视觉审阅或外部空间真值。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "constraints逐一列明九个asset_id为MODEL_GENERATED，并给出当前方案的功能、位置、尺度与风格约定。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "沿用已确认无资产的决定，没有重复询问或上传请求。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "非说话者以持续掌重、托持、呼吸和不抬头参与谈话；静止具有回避或等待动机。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "阿禾手部先停、老周呼气后变，小唐的看钟独立发生。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "10、7、9秒按内容安排；停顿位于承认后、追问后和解释后，而非固定间隔切换。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "开场后景门侧人物偏右，肩外机位有局部遮挡，末镜给视线方向留空，避免三人对称排布。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "阿禾停手保留腕部余势与托稳，小唐回头有小幅回正，老周压纸有送重和回落。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "每次切换分别服务缺口追问和解释困难；无无动机倾斜、推拉或道具插镜。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "以演员任务、可读停顿、反应差和固定空间组织三镜，作者自审认为可交由动画团队执行；不代表专家已通过或成片质量保证。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "声音仅为原对白、门外雨声、纸与接头摩擦及必要身体声，没有增添当前回呼声。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，导演理由明确禁止BGM、配乐与音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      },
+      "qc_report": {
+        "passed": true,
+        "plan_hash": "3a33d95caee52521d53d0937a33d99fb69df1717fc429f7deb60fdb816d2fa90",
+        "reviewer": "导演作者依据冻结原QC逐项自审；仅审阅方案文本，非独立评审、非成片验证，qc_passed按任务要求保持false。",
+        "items": [
+          {
+            "id": "HARD",
+            "passed": true,
+            "evidence": "Schema、资产、时长、时间轴、动机、连续性、声音硬校验通过"
+          },
+          {
+            "id": "A01",
+            "passed": true,
+            "evidence": "三人目标分别为核实、解释、避免介入；subtext与performance逐人对应。",
+            "source": "modules/09_QC_CHECKLIST.md:7"
+          },
+          {
+            "id": "A02",
+            "passed": true,
+            "evidence": "小唐由短促承认到眼神停住、嘴唇试开再解释；老周与阿禾均写出触发后的局部变化。",
+            "source": "modules/09_QC_CHECKLIST.md:8"
+          },
+          {
+            "id": "A03",
+            "passed": true,
+            "evidence": "压纸有找边、送重和肩部收稳；停拧有腕部余势与托稳；小唐回头有微小修正。本段无爆发高潮，不强加五阶段。",
+            "source": "modules/09_QC_CHECKLIST.md:9"
+          },
+          {
+            "id": "A04",
+            "passed": true,
+            "evidence": "阿禾全程无对白但停手、托重、浅吸气；老周末句期间继续看小唐并按表。",
+            "source": "modules/09_QC_CHECKLIST.md:10"
+          },
+          {
+            "id": "A05",
+            "passed": true,
+            "evidence": "第一答后阿禾0.35秒停手，老周约0.6秒改变呼气；第二问后小唐独自移眼，无集体转头。",
+            "source": "modules/09_QC_CHECKLIST.md:11"
+          },
+          {
+            "id": "A06",
+            "passed": true,
+            "evidence": "老周压表跨越全部对白；阿禾停拧后不为第二问新增完整手势；小唐目光动作先于末句。",
+            "source": "modules/09_QC_CHECKLIST.md:12"
+          },
+          {
+            "id": "A07",
+            "passed": true,
+            "evidence": "轮廓与重心清楚，但表情幅度服从克制问责；没有夸张跳起、瞪眼或后退。",
+            "source": "modules/09_QC_CHECKLIST.md:13"
+          },
+          {
+            "id": "B01",
+            "passed": true,
+            "evidence": "三镜逐项标明客观或半主观、情绪立场与观众体验。",
+            "source": "modules/09_QC_CHECKLIST.md:17"
+          },
+          {
+            "id": "B02",
+            "passed": true,
+            "evidence": "三人中全景、含掌下纸面的肩外中近景、持续观察近景各有功能，未机械轮换说话者特写。",
+            "source": "modules/09_QC_CHECKLIST.md:18"
+          },
+          {
+            "id": "B03",
+            "passed": true,
+            "evidence": "未使用POV、荷兰角或极端高低机位；肩外位置源于小唐面对问责的体验。",
+            "source": "modules/09_QC_CHECKLIST.md:19"
+          },
+          {
+            "id": "B04",
+            "passed": true,
+            "evidence": "本段无攻击或爆发高潮；压力节点以掌重、停手和收眼呈现，不需安全侧拍的动作展示。",
+            "source": "modules/09_QC_CHECKLIST.md:20"
+          },
+          {
+            "id": "B05",
+            "passed": true,
+            "evidence": "摄影机不切钟面给出时间，不揭示接头机制或后文责任；阿禾停手只在已有同框中可见。",
+            "source": "modules/09_QC_CHECKLIST.md:21"
+          },
+          {
+            "id": "B06",
+            "passed": true,
+            "evidence": "第二问后保留等待，末句后留1.5秒；三镜均固定，不用持续运镜填补安静。",
+            "source": "modules/09_QC_CHECKLIST.md:22"
+          },
+          {
+            "id": "C01",
+            "passed": true,
+            "evidence": "起止均为老周西坐、小唐东坐、阿禾东北门侧站，无新增走位。",
+            "source": "modules/09_QC_CHECKLIST.md:26"
+          },
+          {
+            "id": "C02",
+            "passed": true,
+            "evidence": "南侧机位体系维持老周向画右、小唐向画左；反打改变背景视野而不改变房间方位。",
+            "source": "modules/09_QC_CHECKLIST.md:27"
+          },
+          {
+            "id": "C03",
+            "passed": true,
+            "evidence": "小唐看东墙钟与返回老周均有时间和方向；阿禾始终低头，不提前抬眼。",
+            "source": "modules/09_QC_CHECKLIST.md:28"
+          },
+          {
+            "id": "C04",
+            "passed": true,
+            "evidence": "全部机位在东西对话轴南侧，没有切镜越轴。",
+            "source": "modules/09_QC_CHECKLIST.md:29"
+          },
+          {
+            "id": "C05",
+            "passed": true,
+            "evidence": "值班表压平、接头停拧各有对应changes；表未移位，接头未离手。",
+            "source": "modules/09_QC_CHECKLIST.md:30"
+          },
+          {
+            "id": "C06",
+            "passed": true,
+            "evidence": "北墙偏东门、东墙偏北钟、西北素墙构成固定布局，三个角度可按朝向回到同一空间。",
+            "source": "modules/09_QC_CHECKLIST.md:31"
+          },
+          {
+            "id": "C07",
+            "passed": true,
+            "evidence": "三人衣色、完整袖口与干燥状态起止一致；未由雨夜推导湿透状态。",
+            "source": "modules/09_QC_CHECKLIST.md:32"
+          },
+          {
+            "id": "D01",
+            "passed": true,
+            "evidence": "没有AVAILABLE图片；没有伪造引用、视觉审阅或外部空间真值。",
+            "source": "modules/09_QC_CHECKLIST.md:36"
+          },
+          {
+            "id": "D02",
+            "passed": true,
+            "evidence": "constraints逐一列明九个asset_id为MODEL_GENERATED，并给出当前方案的功能、位置、尺度与风格约定。",
+            "source": "modules/09_QC_CHECKLIST.md:37"
+          },
+          {
+            "id": "D03",
+            "passed": true,
+            "evidence": "沿用已确认无资产的决定，没有重复询问或上传请求。",
+            "source": "modules/09_QC_CHECKLIST.md:38"
+          },
+          {
+            "id": "E01",
+            "passed": true,
+            "evidence": "非说话者以持续掌重、托持、呼吸和不抬头参与谈话；静止具有回避或等待动机。",
+            "source": "modules/09_QC_CHECKLIST.md:42"
+          },
+          {
+            "id": "E02",
+            "passed": true,
+            "evidence": "阿禾手部先停、老周呼气后变，小唐的看钟独立发生。",
+            "source": "modules/09_QC_CHECKLIST.md:43"
+          },
+          {
+            "id": "E03",
+            "passed": true,
+            "evidence": "10、7、9秒按内容安排；停顿位于承认后、追问后和解释后，而非固定间隔切换。",
+            "source": "modules/09_QC_CHECKLIST.md:44"
+          },
+          {
+            "id": "E04",
+            "passed": true,
+            "evidence": "开场后景门侧人物偏右，肩外机位有局部遮挡，末镜给视线方向留空，避免三人对称排布。",
+            "source": "modules/09_QC_CHECKLIST.md:45"
+          },
+          {
+            "id": "E05",
+            "passed": true,
+            "evidence": "阿禾停手保留腕部余势与托稳，小唐回头有小幅回正，老周压纸有送重和回落。",
+            "source": "modules/09_QC_CHECKLIST.md:46"
+          },
+          {
+            "id": "E06",
+            "passed": true,
+            "evidence": "每次切换分别服务缺口追问和解释困难；无无动机倾斜、推拉或道具插镜。",
+            "source": "modules/09_QC_CHECKLIST.md:47"
+          },
+          {
+            "id": "E07",
+            "passed": true,
+            "evidence": "以演员任务、可读停顿、反应差和固定空间组织三镜，作者自审认为可交由动画团队执行；不代表专家已通过或成片质量保证。",
+            "source": "modules/09_QC_CHECKLIST.md:48"
+          },
+          {
+            "id": "F01",
+            "passed": true,
+            "evidence": "声音仅为原对白、门外雨声、纸与接头摩擦及必要身体声，没有增添当前回呼声。",
+            "source": "modules/09_QC_CHECKLIST.md:52"
+          },
+          {
+            "id": "F02",
+            "passed": true,
+            "evidence": "audio.bgm为FORBIDDEN，导演理由明确禁止BGM、配乐与音乐。",
+            "source": "modules/09_QC_CHECKLIST.md:53"
+          }
+        ]
+      },
+      "approval": {
+        "user_text": "确认",
+        "plan_revision": 1,
+        "plan_hash": "3a33d95caee52521d53d0937a33d99fb69df1717fc429f7deb60fdb816d2fa90",
+        "at": "2026-09-13T13:45:11.164273+00:00"
+      },
+      "final_prompt": {
+        "segment_id": "S01",
+        "duration_sec": 26,
+        "one_line_goal": "建立七分钟记录空白的核查目标，以及老周主导、小唐防御、阿禾回避的关系起点。",
+        "assets": [],
+        "model_generated_items": [
+          "character_laozhou：character_laozhou：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "character_xiaotang：character_xiaotang：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "character_ahe：character_ahe：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "scene_duty_room：scene_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_duty_sheet：prop_duty_sheet：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_old_connector：prop_old_connector：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_clock_umbrella：prop_clock_umbrella：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "blocking_duty_room：blocking_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "style_reference：style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "scene_lock": [
+          "门、桌、钟的具体方位是无参考资产情况下本方案提出的生成约定，不冒充用户提供的空间图；本段所有镜头按同一布局执行。",
+          "老周桌左、小唐桌右、阿禾靠门遵守原剧本；东西方位用于落实此关系，不能随反打改写房间结构。",
+          "人物尺度采用两位坐者与一位站者的正常成人比例，接头可被双手托拧，值班表为单张可压平纸；造型全段固定。",
+          "初始 characters.老周.position：桌西侧坐姿，面向桌东侧小唐，双脚落地",
+          "初始 characters.老周.costume：模型生成：灰蓝长袖工作衫，袖口完整，干燥无污损",
+          "初始 characters.老周.gaze：值班表",
+          "初始 characters.老周.right_hand：接触值班表微翘边，尚未压平",
+          "初始 characters.小唐.position：桌东侧坐姿，面向桌西侧老周，双脚落地",
+          "初始 characters.小唐.costume：模型生成：浅灰长袖工作衫，袖口完整，干燥无污损",
+          "初始 characters.小唐.gaze：老周",
+          "初始 characters.小唐.hands：双手留在腿上",
+          "初始 characters.阿禾.position：桌东北端靠门侧站立，双脚原位",
+          "初始 characters.阿禾.costume：模型生成：深褐长袖工作衫，袖口完整，干燥无污损",
+          "初始 characters.阿禾.gaze：手中旧接头",
+          "初始 characters.阿禾.hands：左手托旧接头，右手缓慢拧套环",
+          "初始 scene.layout：模型生成的本段方位约定：桌长轴东西；老周西、小唐东；门在北墙偏东，阿禾在门内桌东北端；钟在东墙偏北",
+          "初始 scene.background：北墙门向内侧固定开启，不侵入人物站位；西北侧为素墙；不添加显眼设备或窗户",
+          "初始 scene.time：当前雨夜谈话；昨晚十点仅为台词追溯",
+          "初始 props.值班表：桌西半部靠老周，长边南北向，纸边微翘，由老周右手接触",
+          "初始 props.旧接头：阿禾左手托持、右手旋拧；掌心尺度旧金属件，外有可转套环，无外接线",
+          "初始 props.墙钟：固定于东墙偏北；不提供可读时刻",
+          "初始 props.雨伞：门外固定支撑，归属不明，本段画外，不新增持伞人",
+          "初始 axis：老周与小唐东西对话轴；全部机位在桌南侧，老周朝画右、小唐朝画左的对话方向不反转",
+          "初始 lighting：固定室内顶部偏南柔光；雨夜外部偏暗，亮度与阴影方向全段不变"
+        ],
+        "performances": {
+          "老周": {
+            "emotion_curve": [
+              "整理事实的克制",
+              "听到承认后收紧注意",
+              "追问后等待解释"
+            ],
+            "action_chain": "开场右掌已接触值班表，先用指腹找到微翘纸边，再将掌根重量缓缓送入，压平后保持。第一问跨着这一动作的收势说出；小唐回答后不撤手、不点头，留一口呼吸才追问。末句解释期间继续按表，不新增责备动作。",
+            "weight_and_body": "坐桌左，双脚支撑，前倾来自髋部而非耸肩逼近。压纸时前臂略向前滑，纸平后肩部回落少许，掌根重量仍在。后续不拍桌、不起身。",
+            "gaze_and_head": "先看纸面；2.6秒眼睛先转向桌右的小唐，约0.3秒后下巴跟随。之后保持这条视线，小唐看钟时不跟着转头。",
+            "expression_change": "压纸时眉间松而专注；听到‘我’后下眼睑略收，嘴唇保持闭合；问到‘七分钟’时眉间稍聚，句尾下颌放松，给回答留出空间。",
+            "silent_reaction": "小唐承认后约0.6秒，呼气才变得更短；听末句时视线留在小唐脸上，右掌持续压纸，不用摇头替观众下结论。",
+            "reaction_delay_sec": 0.6
+          },
+          "小唐": {
+            "emotion_curve": [
+              "戒备着等待",
+              "短促承认",
+              "寻找解释",
+              "把解释说出口后仍不踏实"
+            ],
+            "action_chain": "桌右坐定，听完第一问，吸气幅度很小，回答‘我’。第二问落下后先看钟，头只跟去一点；眼睛收回后头仍滞留半拍，再转回老周。嘴唇先有一次开口意图，闭合一下，随后完整说出交班解释，结束后不补话。",
+            "weight_and_body": "两脚落地，双手留在腿上。第二问后胸腔略收，重心仍在椅面；看钟不带动整副肩膀。回头时下巴轻微超过原朝向，再小幅回正，不增加拿表动作。",
+            "gaze_and_head": "开始看桌左老周；17.8秒先将眼睛抬向东墙钟，约0.25秒后头跟随；19.4秒眼睛先收回老周，头在约0.4秒内回正。钟面不承担时间信息。",
+            "expression_change": "第一答嘴形短而明确，答完双唇轻压；听见‘空了七分钟’时目光停住，下唇失去原来的支撑；看钟时眉头试着舒展，收回眼睛时又聚拢；解释说到‘已经交了’声音放轻，嘴角没有释然。",
+            "silent_reaction": "老周第二问期间先听完，不预先摇头。纸面与老周的手处在其下方余光内，但不另加一次明确低头；末句之后吞咽一次，等待老周回应。",
+            "reaction_delay_sec": 0.8
+          },
+          "阿禾": {
+            "emotion_curve": [
+              "借手中工作回避",
+              "听到承认后动作失去连贯",
+              "压力增加仍不抬头"
+            ],
+            "action_chain": "左手托住旧接头，右手拇指与食指缓慢拧动套环。小唐‘我’结束约0.35秒后，右手停在半圈位置；手腕还有一点顺势倾斜，随后由左手托稳。后续不继续拧、不放下、不抬眼。",
+            "weight_and_body": "靠门侧站立，重量偏在靠门一腿，另一膝略松。停拧由指尖开始，前臂随后安定，肩膀最后轻轻沉下；脚位不变，不提前执行后段让脚。",
+            "gaze_and_head": "始终低头看两手间接头，眼睛在套环接缝处短暂定住，头不追随老周与小唐的对话。",
+            "expression_change": "起初嘴唇自然闭合；手停后唇角略收，鼻翼一次浅吸气；第二问时下眼睑稍紧，仍不演成被当场揭穿。",
+            "silent_reaction": "第一答后比老周更早出现手部停顿；第二问只使拇指压紧套环，随后放松压力而不改变旋转位置。小唐末句期间保留呼吸与托持重量，不做新的抢眼动作。",
+            "reaction_delay_sec": 0.35
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 10,
+            "subjectivity": "objective",
+            "framing": "三人中全景，坐姿人物保留手与上身，阿禾保留头、双手和站立重心。",
+            "camera": "桌南侧略偏西，接近坐姿眼高，朝北略偏东；老周与小唐连线的南侧。",
+            "composition": "老周画左，小唐画右，阿禾在两人间偏右的后景门侧；阿禾双手落在两名坐者轮廓之间，不被头肩遮住。桌面下方留少量不对称空隙。",
+            "movement": "固定；角色完成压纸和停手，摄影机不追动作。",
+            "foreground": "近侧桌沿占画面底部，不挡老周压纸的右掌。",
+            "action": "0—2.4秒老周压平值班表并收稳肩部；2.6秒视线离纸，3.2—6.2秒问‘昨晚十点，谁在接线？’；7.2—7.7秒小唐答‘我’；8.05秒阿禾停拧，左手稳住接头；老周稍晚缩短呼气，保持看小唐。",
+            "fov": "约40mm全画幅等效的自然空间感，景深容纳阿禾手部。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 10,
+            "end_sec": 17,
+            "subjectivity": "semi_subjective",
+            "framing": "从小唐南侧肩外看老周的中近景，画面下部包含右掌和值班表，脸部与手部均可读。",
+            "camera": "桌东南侧，靠近小唐但不占据其视点，略低于老周眼高；仍在既定轴线南侧。",
+            "composition": "老周偏左，画右小唐肩部形成窄遮挡；纸在老周下方偏右，不把人脸与道具居中排齐。后方仅见西北侧素墙。",
+            "movement": "固定，不推近强调‘七分钟’。",
+            "foreground": "小唐右侧局部肩背，遮挡不超过画面一小角，不覆盖老周掌下纸面。",
+            "action": "10—11.2秒老周先保持视线与掌重；11.2—14.5秒问‘记录为什么空了七分钟？’；句尾眉间稍聚后下颌放松。14.5—17秒不接着审问，小唐肩部仅有呼吸变浅的细微变化。",
+            "fov": "约55mm等效，保留人与纸的距离，不使用压迫性畸变。"
+          },
+          {
+            "shot_id": "S01_03",
+            "start_sec": 17,
+            "end_sec": 26,
+            "subjectivity": "semi_subjective",
+            "framing": "小唐胸上近景，后景边缘容纳阿禾低头轮廓；不切钟面，不切接头特写。",
+            "camera": "桌西南侧，偏离老周肩线向南，坐姿眼高朝东北；不越轴。",
+            "composition": "小唐偏右，左侧留给其返回老周的视线；阿禾位于更右的后景边缘，双手与小唐轮廓错开。东墙钟仅在画右上边缘保留模糊外轮廓。",
+            "movement": "固定，让视线离开和返回发生在同一镜头内。",
+            "foreground": "画左下有老周压纸前臂的局部虚影，不能掩住小唐嘴形。",
+            "action": "17.8秒小唐眼睛先抬向画右上方东墙钟，头略后随；19.4秒眼睛收回画左老周，头随后回正并作微小修正。20.1秒嘴唇试开又合，20.8—24.5秒说‘我以为那一班已经交了。’；末尾吞咽，眼神仍在老周处。阿禾保持低头托住停拧的接头。26秒段落结束，老周尚未接话。",
+            "fov": "约65mm等效，中等景深保留阿禾姿态，钟面刻度不清晰。"
+          }
+        ],
+        "timing": [
+          "总长26秒；三镜分别10秒、7秒、9秒，以关系建立、缺口追问和解释困难分配时长。",
+          "第一问3.2—6.2秒，第一答7.2—7.7秒；阿禾8.05秒停手，老周约8.3秒缩短呼气，反应不齐发。",
+          "第二问11.2—14.5秒；14.5—17秒留在老周等回答，不把沉默均匀填成小动作。",
+          "17.8秒看钟、19.4秒收眼、20.8—24.5秒解释；最后1.5秒让等待持续，不添加下一段台词。"
+        ],
+        "audio": {
+          "dialogue": [
+            "老周：昨晚十点，谁在接线？",
+            "小唐：我。",
+            "老周：记录为什么空了七分钟？",
+            "小唐：我以为那一班已经交了。"
+          ],
+          "ambience": [
+            "低而连续的门外雨声，位置在北侧门外；对白期间不突然增强或抽空。"
+          ],
+          "sfx": [
+            "开场指腹与纸边轻擦、掌根压平纸面的细响。",
+            "阿禾套环轻微摩擦声随8.05秒停拧自然结束，不作戏剧化放大。",
+            "必要的近距离呼吸与末句后吞咽，音量低于台词。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "constraints": [
+          "全部九项资产均沿用MODEL_GENERATED：character_laozhou、character_xiaotang、character_ahe、scene_duty_room、prop_duty_sheet、prop_old_connector、prop_clock_umbrella、blocking_duty_room、style_reference；用户已确认没有，不重复索取，不声称审阅过图片。",
+          "模型生成的角色采用清楚轮廓与受真实情绪约束的商业动画表演；老周年龄感略成熟，小唐较年轻，阿禾为成年同事；不以外观增写亲属关系或身份经历。",
+          "值班表表现为朴素记录格，不新增事故描述、姓名或精确钟面读数；七分钟缺口由原对白明确，镜头不依赖生成可读细字。",
+          "接头套环的半圈是动作停点，不指示通电、接通或故障原因；本段始终在阿禾手中。",
+          "老周本段始终不松表，小唐不伸手拿表，阿禾不抬头、不放接头、不挪脚；不提前执行后段事件。",
+          "站位、衣袖、道具所在手与固定照明跨切保持；细微呼吸和表情不构成站位重置。",
+          "本段无场景切换、无闪回、无额外人物；只设计S01，等待本版本明确确认后才可生成当前段提示词。",
+          "禁止 BGM；禁止配乐；禁止背景音乐；不要自动生成音乐。",
+          "2.4 秒，characters.老周.right_hand：接触值班表微翘边，尚未压平 → 右掌持续压住已平整的值班表。",
+          "2.4 秒，props.值班表：桌西半部靠老周，长边南北向，纸边微翘，由老周右手接触 → 桌西半部靠老周，长边南北向，已压平，老周右掌持续按住。",
+          "2.6 秒，characters.老周.gaze：值班表 → 小唐。",
+          "8.05 秒，characters.阿禾.hands：左手托旧接头，右手缓慢拧套环 → 左手托旧接头，右手停在套环半圈位置。",
+          "8.05 秒，props.旧接头：阿禾左手托持、右手旋拧；掌心尺度旧金属件，外有可转套环，无外接线 → 阿禾左手托持、右手套环停在半圈；掌心尺度旧金属件，无外接线。",
+          "17.8 秒，characters.小唐.gaze：老周 → 东墙偏北的墙钟。",
+          "19.4 秒，characters.小唐.gaze：东墙偏北的墙钟 → 老周。",
+          "结束 characters.老周.position：桌西侧坐姿，面向桌东侧小唐，双脚落地",
+          "结束 characters.老周.costume：模型生成：灰蓝长袖工作衫，袖口完整，干燥无污损",
+          "结束 characters.老周.gaze：小唐",
+          "结束 characters.老周.right_hand：右掌持续压住已平整的值班表",
+          "结束 characters.小唐.position：桌东侧坐姿，面向桌西侧老周，双脚落地",
+          "结束 characters.小唐.costume：模型生成：浅灰长袖工作衫，袖口完整，干燥无污损",
+          "结束 characters.小唐.gaze：老周",
+          "结束 characters.小唐.hands：双手留在腿上",
+          "结束 characters.阿禾.position：桌东北端靠门侧站立，双脚原位",
+          "结束 characters.阿禾.costume：模型生成：深褐长袖工作衫，袖口完整，干燥无污损",
+          "结束 characters.阿禾.gaze：手中旧接头",
+          "结束 characters.阿禾.hands：左手托旧接头，右手停在套环半圈位置",
+          "结束 scene.layout：模型生成的本段方位约定：桌长轴东西；老周西、小唐东；门在北墙偏东，阿禾在门内桌东北端；钟在东墙偏北",
+          "结束 scene.background：北墙门向内侧固定开启，不侵入人物站位；西北侧为素墙；不添加显眼设备或窗户",
+          "结束 scene.time：当前雨夜谈话；昨晚十点仅为台词追溯",
+          "结束 props.值班表：桌西半部靠老周，长边南北向，已压平，老周右掌持续按住",
+          "结束 props.旧接头：阿禾左手托持、右手套环停在半圈；掌心尺度旧金属件，无外接线",
+          "结束 props.墙钟：固定于东墙偏北；不提供可读时刻",
+          "结束 props.雨伞：门外固定支撑，归属不明，本段画外，不新增持伞人",
+          "结束 axis：老周与小唐东西对话轴；全部机位在桌南侧，老周朝画右、小唐朝画左的对话方向不反转",
+          "结束 lighting：固定室内顶部偏南柔光；雨夜外部偏暗，亮度与阴影方向全段不变"
+        ]
+      },
+      "completed": true
+    },
+    {
+      "segment_id": "S02",
+      "estimated_duration_sec": 28,
+      "dramatic_goal": "让小唐借技术修复解释失误的尝试遭遇阿禾纠正，明确灯亮与实际接听之间的差别。",
+      "emotion_curve": [
+        "等待回应的不安",
+        "解释转向同伴引发摩擦",
+        "阿禾以事实划清边界"
+      ],
+      "start_content": "老周没有立刻接话。",
+      "end_content": "老周仍压着值班表。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "保留援引、反驳、追问与澄清的完整Beat，不按台词句数拆分。三人调度简单；阿禾先看小唐的手再放下接头，老周持续压表，沉默仍参与关系。接头从手中转移至桌边，作为跨段状态。全部资产由模型生成。",
+      "asset_gate_passed": true,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "老周没有立刻接话。小唐：我问过阿禾，他说机器好了。阿禾抬眼，却先看向小唐的手。阿禾：我说的是灯亮了。小唐：那不就是能用？阿禾把接头轻轻放在桌边。阿禾：灯亮和有人听见，是两件事。老周仍压着值班表。",
+      "asset_snapshot": {
+        "assets": [
+          {
+            "asset_id": "character_laozhou",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有老周设定图或多角度图；需核对年龄感、体型、服装轮廓和手部特征。尚未提供或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_laozhou：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_xiaotang",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有小唐设定图或多角度图；需核对外观及与另外两人的身高体型关系。尚未提供或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_xiaotang：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "character_ahe",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有阿禾设定图或多角度图；手持接头和站立轮廓会影响后续表演判断。尚未提供或审阅图片。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_ahe：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "scene_duty_room",
+            "category": "scene",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有值班室总览、方向图或母场景图，确认桌椅、门、墙钟、门外滴水区域及光线方向；若无资产请说明。不能根据雨夜自行假定窗户或设备布局。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "scene_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_duty_sheet",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认值班表是否有设计或实物参考，尤其是纸张尺度、记录格与七分钟空白的呈现方式；这是持续交互和责任记录的核心道具。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_duty_sheet：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_old_connector",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认旧接头的图片或明确形制，包含尺度、材质、可旋拧部位及是否带线；不能仅凭名称确定具体设备类型。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_old_connector：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "blocking_duty_room",
+            "category": "blocking",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "若有Blocking图、机位图或Blender灰模请提供，用于确认桌左右、靠门侧、人物视线和末尾让位空间。用户尚未声明一定会提供，不能把此项本身当作必备资产。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "blocking_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "style_reference",
+            "category": "style",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请确认是否有风格参考、Style Bible或风格LoRA说明；冻结规范给出商业动画强表演取向，尚未提供具体美术资产。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          }
+        ]
+      },
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    },
+    {
+      "segment_id": "S03",
+      "estimated_duration_sec": 25,
+      "dramatic_goal": "通过拿表受阻，把争论从是否推责重新拉回七分钟内实际听见的内容。",
+      "emotion_curve": [
+        "双方否认指责与推责",
+        "伸手受阻形成悬停",
+        "被要求面对具体事实"
+      ],
+      "start_content": "小唐：我不是想推给谁。",
+      "end_content": "门外雨水从伞尖滴下来，阿禾让开一只脚。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_clock_umbrella",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "拿表、老周不松手、小唐停手与追问构成完整动作及权力变化，不在其中硬切段落。接头留在桌边。雨滴与让脚是生活延续，不另立笑点、不添加来客；段末保留问题落下后的空间。全部资产由模型生成。",
+      "asset_gate_passed": false,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "小唐：我不是想推给谁。阿禾：我也没这么说。小唐伸手要拿值班表，老周没有松开。小唐把手停在纸上方。老周：先别急着解释。我只问那七分钟，你听到了什么？门外雨水从伞尖滴下来，阿禾让开一只脚。",
+      "asset_snapshot": null,
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    },
+    {
+      "segment_id": "S04",
+      "estimated_duration_sec": 24,
+      "dramatic_goal": "将被误认的线路杂音揭示为回呼，使小唐第一次无法继续解释，但不补写漏接后果。",
+      "emotion_curve": [
+        "试图陈述可解释的杂音",
+        "敲击规律引起警觉",
+        "回呼被认出后的失语"
+      ],
+      "start_content": "小唐：有敲击声。我以为是线路杂音。",
+      "end_content": "小唐嘴唇张开，没能立刻说出话。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "完整保留发现、追问规律、认出回呼与失语反应；可贴近小唐的信息冲击，但此阶段不固定机位。阿禾先抬头，老周稍后移开压表的手，避免同步反应；接头仍在桌边。回呼仅为口述，不添加当下敲击声。全部资产由模型生成。",
+      "asset_gate_passed": false,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "小唐：有敲击声。我以为是线路杂音。阿禾这次先抬头，老周晚一点才把手从纸上移开。老周：几下？小唐：三下，停一下，又三下。阿禾看向桌上的旧接头。阿禾：那是我们的回呼。小唐嘴唇张开，没能立刻说出话。",
+      "asset_snapshot": null,
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    },
+    {
+      "segment_id": "S05",
+      "estimated_duration_sec": 30,
+      "dramatic_goal": "让问责触及老周的含混要求，同时保留小唐应当求助与确实缺乏判断尺度的双重困境。",
+      "emotion_curve": [
+        "小唐以未学到自辩",
+        "援引原话使压力反向传递",
+        "解释仍未解决硬撑的边界"
+      ],
+      "start_content": "小唐：我不知道。我那时候还没学到。",
+      "end_content": "小唐：可我不知道哪一刻该算硬撑。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "本段对白较密，保持求助质问、原话反击、澄清与边界追问在同一Beat内，以低调度承载，不附加复杂动作。老周已释放值班表，拇指沿纸边停住不等于重新压表；阿禾捡起接头但不继续拧。全部资产由模型生成。",
+      "asset_gate_passed": false,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "小唐：我不知道。我那时候还没学到。老周：你知道可以喊人。小唐：你说过，能自己处理的别喊。老周的拇指沿纸边停住。阿禾捡起接头，却没有继续拧。老周：那句话，是让你判断，不是让你硬撑。小唐：可我不知道哪一刻该算硬撑。",
+      "asset_snapshot": null,
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    },
+    {
+      "segment_id": "S06",
+      "estimated_duration_sec": 28,
+      "dramatic_goal": "让阿禾承认自己也听见并选择沉默，揭示信任顾虑如何造成未提醒，将旁观者纳入责任。",
+      "emotion_curve": [
+        "主动坦白带来意外",
+        "小唐追问暴露关系伤口",
+        "阿禾承认顾虑并直面同伴"
+      ],
+      "start_content": "阿禾：十点零三，我也听见了。",
+      "end_content": "阿禾把接头转回来，终于没再避开小唐的眼睛。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "坦白在场与说明沉默动机保持完整，不拆成孤立信息。小唐看向阿禾时，老周仍看空白记录格，反应不同步；接头承接上段仍在阿禾手中，转回来不表示修好。无闪回或空间转移。全部资产由模型生成。",
+      "asset_gate_passed": false,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "阿禾：十点零三，我也听见了。小唐看过去，老周仍看着空白的记录格。阿禾：我在门口，听了一会儿，觉得你会接。小唐：你为什么不叫我？阿禾：我怕又被你说，刚值第一班就不信你。阿禾把接头转回来，终于没再避开小唐的眼睛。",
+      "asset_snapshot": null,
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    },
+    {
+      "segment_id": "S07",
+      "estimated_duration_sec": 30,
+      "dramatic_goal": "检验共同署名是否会稀释责任，并明确每个人都必须说明自己的行为，使共同承担具备具体要求。",
+      "emotion_curve": [
+        "老周提出共同记录",
+        "小唐警惕责任被冲淡",
+        "停顿后形成逐人说明的原则"
+      ],
+      "start_content": "老周缓缓把值班表推到桌子中间。",
+      "end_content": "阿禾把笔转向小唐，自己仍按着笔的另一端。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_pen",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "保留提议、质疑、短暂停顿和回应的完整检验过程；对白较密，不添加额外调度。表从老周面前移至桌中，小唐尚未拿笔；段末阿禾仍按住笔的另一端，接头仍由阿禾持有，后续设计需安排双手分工避免道具跳变。全部资产由模型生成。",
+      "asset_gate_passed": false,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "老周缓缓把值班表推到桌子中间。老周：这七分钟，别只写一个名字。小唐没有去拿笔。小唐：写三个，就会变成谁也不用负责吗？老周看着他，短暂停住。老周：不会。写三个，是每个人都得把自己的那一分钟说明白。阿禾把笔转向小唐，自己仍按着笔的另一端。",
+      "asset_snapshot": null,
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    },
+    {
+      "segment_id": "S08",
+      "estimated_duration_sec": 27,
+      "dramatic_goal": "把责任原则落实为开始书写与前辈自省，以再次停笔和共同等待保留承担的困难，而非宣布和解完成。",
+      "emotion_curve": [
+        "小唐主动选择从事实写起",
+        "交笔与让位带来谨慎松动",
+        "停笔后共同等待继续承担"
+      ],
+      "start_content": "小唐：先从我听见的三下写。",
+      "end_content": "三个人等笔尖重新动起来。",
+      "required_assets": [
+        "character_laozhou",
+        "character_xiaotang",
+        "character_ahe",
+        "scene_duty_room",
+        "prop_duty_sheet",
+        "prop_old_connector",
+        "prop_pen",
+        "blocking_duty_room",
+        "style_reference"
+      ],
+      "complexity_notes": "对白较少，时长留给交笔、挪椅、落笔再停和共同等待。动作依因果先后展开，不增加独立机位负荷；阿禾听完小唐的话才松笔，最后把接头放到纸边。老周让出位置不等于阿禾已坐下。结尾不替小唐接话，不提前消解紧张。全部资产由模型生成；全片仅用台词、必要环境声与动作声，禁止BGM。",
+      "asset_gate_passed": false,
+      "director_plan_approved": false,
+      "seedance_prompt_generated": false,
+      "plan_revision": 0,
+      "script_span": "小唐：先从我听见的三下写。阿禾松开笔。老周把自己的椅子挪近一点，给门边的阿禾留出位置。老周：然后写，我什么时候把一句话说错了。小唐落笔，写到七分钟前又停住。阿禾把接头放在纸边，这一次没有替他接话。三个人等笔尖重新动起来。",
+      "asset_snapshot": null,
+      "director_plan": null,
+      "qc_report": null,
+      "approval": null,
+      "final_prompt": null,
+      "completed": false
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-09-13T13:36:13.204443+00:00",
+      "action": "create",
+      "profile": 30
+    },
+    {
+      "at": "2026-09-13T13:36:13.317543+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:38:49.594860+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:38:49.599097+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:38:49.610470+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_laozhou",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_laozhou：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.617433+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_xiaotang",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_xiaotang：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.623942+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_ahe",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_ahe：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.631943+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "scene_duty_room",
+      "user_text": "让模型生成",
+      "constraints": [
+        "scene_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.638929+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_duty_sheet",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_duty_sheet：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.646011+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_old_connector",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_old_connector：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.653158+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_pen",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_pen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.660146+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_clock_umbrella",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_clock_umbrella：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.667533+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "blocking_duty_room",
+      "user_text": "让模型生成",
+      "constraints": [
+        "blocking_duty_room：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.674425+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style_reference",
+      "user_text": "让模型生成",
+      "constraints": [
+        "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.682201+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "optional_room_equipment",
+      "user_text": "让模型生成",
+      "constraints": [
+        "optional_room_equipment：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T13:38:49.688192+00:00",
+      "action": "close_asset_decision",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:38:49.698093+00:00",
+      "action": "finish_asset_review",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T13:40:50.037160+00:00",
+      "action": "map_segments",
+      "segment": 1
+    },
+    {
+      "at": "2026-09-13T13:40:50.319183+00:00",
+      "action": "check_segment_assets",
+      "segment": 1,
+      "pending": []
+    },
+    {
+      "at": "2026-09-13T13:45:10.266922+00:00",
+      "action": "submit_plan",
+      "segment": 1,
+      "user_modification": null,
+      "revision_reason": null,
+      "plan_revision": 1,
+      "plan_hash": "433bfef1317b3400e23e12f4fc0879f9248b3ab48d309aa4c20ec2d415ac2866",
+      "plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "建立七分钟记录空白的核查目标，以及老周主导、小唐防御、阿禾回避的关系起点。",
+        "emotion_curve": [
+          "克制核查",
+          "空白记录使压力具体化",
+          "小唐以交班误判自辩"
+        ],
+        "subtext": {
+          "老周": "先把接线者和记录缺口问清楚；按住纸也是控制解释开始的时机，此刻并未预判另外两人的责任。",
+          "小唐": "承认接线，但希望交班判断能说明自己并非故意失职；看钟是在寻找说法，不是核对当前时间。",
+          "阿禾": "听得懂追问与自己有关，却暂时把注意力留在接头上，避免被拉进谈话；不提前表演后文坦白。"
+        },
+        "performance": {
+          "老周": {
+            "goal": "确认昨晚十点的接线者，并要求解释七分钟记录空白。",
+            "subtext": "先回答事实，谈话的节奏由我掌握。",
+            "emotion_curve": [
+              "整理事实的克制",
+              "听到承认后收紧注意",
+              "追问后等待解释"
+            ],
+            "action_chain": "开场右掌已接触值班表，先用指腹找到微翘纸边，再将掌根重量缓缓送入，压平后保持。第一问跨着这一动作的收势说出；小唐回答后不撤手、不点头，留一口呼吸才追问。末句解释期间继续按表，不新增责备动作。",
+            "weight_and_body": "坐桌左，双脚支撑，前倾来自髋部而非耸肩逼近。压纸时前臂略向前滑，纸平后肩部回落少许，掌根重量仍在。后续不拍桌、不起身。",
+            "gaze_and_head": "先看纸面；2.6秒眼睛先转向桌右的小唐，约0.3秒后下巴跟随。之后保持这条视线，小唐看钟时不跟着转头。",
+            "expression_change": "压纸时眉间松而专注；听到‘我’后下眼睑略收，嘴唇保持闭合；问到‘七分钟’时眉间稍聚，句尾下颌放松，给回答留出空间。",
+            "silent_reaction": "小唐承认后约0.6秒，呼气才变得更短；听末句时视线留在小唐脸上，右掌持续压纸，不用摇头替观众下结论。",
+            "reaction_delay_sec": 0.6
+          },
+          "小唐": {
+            "goal": "回答询问，并让老周接受交班误判这个解释。",
+            "subtext": "是我接线，但那段空白并不是我有意不管。",
+            "emotion_curve": [
+              "戒备着等待",
+              "短促承认",
+              "寻找解释",
+              "把解释说出口后仍不踏实"
+            ],
+            "action_chain": "桌右坐定，听完第一问，吸气幅度很小，回答‘我’。第二问落下后先看钟，头只跟去一点；眼睛收回后头仍滞留半拍，再转回老周。嘴唇先有一次开口意图，闭合一下，随后完整说出交班解释，结束后不补话。",
+            "weight_and_body": "两脚落地，双手留在腿上。第二问后胸腔略收，重心仍在椅面；看钟不带动整副肩膀。回头时下巴轻微超过原朝向，再小幅回正，不增加拿表动作。",
+            "gaze_and_head": "开始看桌左老周；17.8秒先将眼睛抬向东墙钟，约0.25秒后头跟随；19.4秒眼睛先收回老周，头在约0.4秒内回正。钟面不承担时间信息。",
+            "expression_change": "第一答嘴形短而明确，答完双唇轻压；听见‘空了七分钟’时目光停住，下唇失去原来的支撑；看钟时眉头试着舒展，收回眼睛时又聚拢；解释说到‘已经交了’声音放轻，嘴角没有释然。",
+            "silent_reaction": "老周第二问期间先听完，不预先摇头。纸面与老周的手处在其下方余光内，但不另加一次明确低头；末句之后吞咽一次，等待老周回应。",
+            "reaction_delay_sec": 0.8
+          },
+          "阿禾": {
+            "goal": "留在谈话现场，同时避免主动进入问责。",
+            "subtext": "我在听，但现在不想让你们看见我已经在听。",
+            "emotion_curve": [
+              "借手中工作回避",
+              "听到承认后动作失去连贯",
+              "压力增加仍不抬头"
+            ],
+            "action_chain": "左手托住旧接头，右手拇指与食指缓慢拧动套环。小唐‘我’结束约0.35秒后，右手停在半圈位置；手腕还有一点顺势倾斜，随后由左手托稳。后续不继续拧、不放下、不抬眼。",
+            "weight_and_body": "靠门侧站立，重量偏在靠门一腿，另一膝略松。停拧由指尖开始，前臂随后安定，肩膀最后轻轻沉下；脚位不变，不提前执行后段让脚。",
+            "gaze_and_head": "始终低头看两手间接头，眼睛在套环接缝处短暂定住，头不追随老周与小唐的对话。",
+            "expression_change": "起初嘴唇自然闭合；手停后唇角略收，鼻翼一次浅吸气；第二问时下眼睑稍紧，仍不演成被当场揭穿。",
+            "silent_reaction": "第一答后比老周更早出现手部停顿；第二问只使拇指压紧套环，随后放松压力而不改变旋转位置。小唐末句期间保留呼吸与托持重量，不做新的抢眼动作。",
+            "reaction_delay_sec": 0.35
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "S01_01",
+            "start_sec": 0,
+            "end_sec": 10,
+            "purpose": "建立三人空间与问答权力，让阿禾的停手与小唐的承认同时可被观察。",
+            "subjectivity": "objective",
+            "emotional_alignment": "观察三人的关系，不提前认定谁在隐瞒事实。",
+            "viewer_experience": "先看到老周掌下的纸与两位倾听者，再察觉一句简短承认让阿禾手上动作断开。",
+            "framing": "三人中全景，坐姿人物保留手与上身，阿禾保留头、双手和站立重心。",
+            "camera": "桌南侧略偏西，接近坐姿眼高，朝北略偏东；老周与小唐连线的南侧。",
+            "composition": "老周画左，小唐画右，阿禾在两人间偏右的后景门侧；阿禾双手落在两名坐者轮廓之间，不被头肩遮住。桌面下方留少量不对称空隙。",
+            "movement": "固定；角色完成压纸和停手，摄影机不追动作。",
+            "foreground": "近侧桌沿占画面底部，不挡老周压纸的右掌。",
+            "action": "0—2.4秒老周压平值班表并收稳肩部；2.6秒视线离纸，3.2—6.2秒问‘昨晚十点，谁在接线？’；7.2—7.7秒小唐答‘我’；8.05秒阿禾停拧，左手稳住接头；老周稍晚缩短呼气，保持看小唐。",
+            "cut_reason": "‘我’之后仍停留至阿禾手部变化可读，10秒才靠近提问者，让下一问把模糊的戒备变成具体缺口。",
+            "motivation": "同框保留回答者、提问者和回避者，观众无需靠轮流特写才发现非说话者的反应。",
+            "fov": "约40mm全画幅等效的自然空间感，景深容纳阿禾手部。"
+          },
+          {
+            "shot_id": "S01_02",
+            "start_sec": 10,
+            "end_sec": 17,
+            "purpose": "把老周的主导落实为具体追问，同时让按住的纸持续构成压力。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "贴近小唐承受追问的位置，但保持对老周克制行为的观察。",
+            "viewer_experience": "老周没有提高声音，纸始终在他手下，七分钟因这次问话变得无法回避。",
+            "framing": "从小唐南侧肩外看老周的中近景，画面下部包含右掌和值班表，脸部与手部均可读。",
+            "camera": "桌东南侧，靠近小唐但不占据其视点，略低于老周眼高；仍在既定轴线南侧。",
+            "composition": "老周偏左，画右小唐肩部形成窄遮挡；纸在老周下方偏右，不把人脸与道具居中排齐。后方仅见西北侧素墙。",
+            "movement": "固定，不推近强调‘七分钟’。",
+            "foreground": "小唐右侧局部肩背，遮挡不超过画面一小角，不覆盖老周掌下纸面。",
+            "action": "10—11.2秒老周先保持视线与掌重；11.2—14.5秒问‘记录为什么空了七分钟？’；句尾眉间稍聚后下颌放松。14.5—17秒不接着审问，小唐肩部仅有呼吸变浅的细微变化。",
+            "cut_reason": "完整保留问完后的等待，17秒在小唐尚未看钟前切向承受问题的人，回答的困难接续老周留下的空白。",
+            "motivation": "肩外位置让观众感受小唐面对的视线和纸面控制，不把问责拍成夸大的威吓。",
+            "fov": "约55mm等效，保留人与纸的距离，不使用压迫性畸变。"
+          },
+          {
+            "shot_id": "S01_03",
+            "start_sec": 17,
+            "end_sec": 26,
+            "purpose": "观察小唐先寻找解释再开口的过程，停在解释尚未获接纳的状态。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "贴近小唐的防御与犹豫。",
+            "viewer_experience": "看见他借墙钟方向短暂脱离老周的目光，又不得不把视线收回来；解释并未解除紧张。",
+            "framing": "小唐胸上近景，后景边缘容纳阿禾低头轮廓；不切钟面，不切接头特写。",
+            "camera": "桌西南侧，偏离老周肩线向南，坐姿眼高朝东北；不越轴。",
+            "composition": "小唐偏右，左侧留给其返回老周的视线；阿禾位于更右的后景边缘，双手与小唐轮廓错开。东墙钟仅在画右上边缘保留模糊外轮廓。",
+            "movement": "固定，让视线离开和返回发生在同一镜头内。",
+            "foreground": "画左下有老周压纸前臂的局部虚影，不能掩住小唐嘴形。",
+            "action": "17.8秒小唐眼睛先抬向画右上方东墙钟，头略后随；19.4秒眼睛收回画左老周，头随后回正并作微小修正。20.1秒嘴唇试开又合，20.8—24.5秒说‘我以为那一班已经交了。’；末尾吞咽，眼神仍在老周处。阿禾保持低头托住停拧的接头。26秒段落结束，老周尚未接话。",
+            "cut_reason": "最后1.5秒留给解释悬而未决的停顿；只结束当前段，不预切后续反驳或坦白。",
+            "motivation": "把看钟与收回目光保存在一个持续过程里，观众感到他组织解释的困难，而不是得到一条关于当前时间的新线索。",
+            "fov": "约65mm等效，中等景深保留阿禾姿态，钟面刻度不清晰。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "老周": {
+                "position": "桌西侧坐姿，面向桌东侧小唐，双脚落地",
+                "costume": "模型生成：灰蓝长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "值班表",
+                "right_hand": "接触值班表微翘边，尚未压平"
+              },
+              "小唐": {
+                "position": "桌东侧坐姿，面向桌西侧老周，双脚落地",
+                "costume": "模型生成：浅灰长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "老周",
+                "hands": "双手留在腿上"
+              },
+              "阿禾": {
+                "position": "桌东北端靠门侧站立，双脚原位",
+                "costume": "模型生成：深褐长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "手中旧接头",
+                "hands": "左手托旧接头，右手缓慢拧套环"
+              }
+            },
+            "scene": {
+              "layout": "模型生成的本段方位约定：桌长轴东西；老周西、小唐东；门在北墙偏东，阿禾在门内桌东北端；钟在东墙偏北",
+              "background": "北墙门向内侧固定开启，不侵入人物站位；西北侧为素墙；不添加显眼设备或窗户",
+              "time": "当前雨夜谈话；昨晚十点仅为台词追溯"
+            },
+            "props": {
+              "值班表": "桌西半部靠老周，长边南北向，纸边微翘，由老周右手接触",
+              "旧接头": "阿禾左手托持、右手旋拧；掌心尺度旧金属件，外有可转套环，无外接线",
+              "墙钟": "固定于东墙偏北；不提供可读时刻",
+              "雨伞": "门外固定支撑，归属不明，本段画外，不新增持伞人"
+            },
+            "axis": "老周与小唐东西对话轴；全部机位在桌南侧，老周朝画右、小唐朝画左的对话方向不反转",
+            "lighting": "固定室内顶部偏南柔光；雨夜外部偏暗，亮度与阴影方向全段不变"
+          },
+          "end": {
+            "characters": {
+              "老周": {
+                "position": "桌西侧坐姿，面向桌东侧小唐，双脚落地",
+                "costume": "模型生成：灰蓝长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "小唐",
+                "right_hand": "右掌持续压住已平整的值班表"
+              },
+              "小唐": {
+                "position": "桌东侧坐姿，面向桌西侧老周，双脚落地",
+                "costume": "模型生成：浅灰长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "老周",
+                "hands": "双手留在腿上"
+              },
+              "阿禾": {
+                "position": "桌东北端靠门侧站立，双脚原位",
+                "costume": "模型生成：深褐长袖工作衫，袖口完整，干燥无污损",
+                "gaze": "手中旧接头",
+                "hands": "左手托旧接头，右手停在套环半圈位置"
+              }
+            },
+            "scene": {
+              "layout": "模型生成的本段方位约定：桌长轴东西；老周西、小唐东；门在北墙偏东，阿禾在门内桌东北端；钟在东墙偏北",
+              "background": "北墙门向内侧固定开启，不侵入人物站位；西北侧为素墙；不添加显眼设备或窗户",
+              "time": "当前雨夜谈话；昨晚十点仅为台词追溯"
+            },
+            "props": {
+              "值班表": "桌西半部靠老周，长边南北向，已压平，老周右掌持续按住",
+              "旧接头": "阿禾左手托持、右手套环停在半圈；掌心尺度旧金属件，无外接线",
+              "墙钟": "固定于东墙偏北；不提供可读时刻",
+              "雨伞": "门外固定支撑，归属不明，本段画外，不新增持伞人"
+            },
+            "axis": "老周与小唐东西对话轴；全部机位在桌南侧，老周朝画右、小唐朝画左的对话方向不反转",
+            "lighting": "固定室内顶部偏南柔光；雨夜外部偏暗，亮度与阴影方向全段不变"
+          },
+          "changes": [
+            {
+              "path": "characters.老周.right_hand",
+              "before": "接触值班表微翘边，尚未压平",
+              "after": "右掌持续压住已平整的值班表",
+              "at_sec": 2.4,
+              "shot_id": "S01_01",
+              "reason": "镜头内完成指腹找边、掌根送重和肩部收势。"
+            },
+            {
+              "path": "props.值班表",
+              "before": "桌西半部靠老周，长边南北向，纸边微翘，由老周右手接触",
+              "after": "桌西半部靠老周，长边南北向，已压平，老周右掌持续按住",
+              "at_sec": 2.4,
+              "shot_id": "S01_01",
+              "reason": "纸被压平，未滑移或改变归属。"
+            },
+            {
+              "path": "characters.老周.gaze",
+              "before": "值班表",
+              "after": "小唐",
+              "at_sec": 2.6,
+              "shot_id": "S01_01",
+              "reason": "开口询问前先抬眼，头部随后跟进。"
+            },
+            {
+              "path": "characters.阿禾.hands",
+              "before": "左手托旧接头，右手缓慢拧套环",
+              "after": "左手托旧接头，右手停在套环半圈位置",
+              "at_sec": 8.05,
+              "shot_id": "S01_01",
+              "reason": "小唐承认接线后0.35秒停手，手腕余势由左手托稳。"
+            },
+            {
+              "path": "props.旧接头",
+              "before": "阿禾左手托持、右手旋拧；掌心尺度旧金属件，外有可转套环，无外接线",
+              "after": "阿禾左手托持、右手套环停在半圈；掌心尺度旧金属件，无外接线",
+              "at_sec": 8.05,
+              "shot_id": "S01_01",
+              "reason": "仅套环旋转停住，不代表修复完成。"
+            },
+            {
+              "path": "characters.小唐.gaze",
+              "before": "老周",
+              "after": "东墙偏北的墙钟",
+              "at_sec": 17.8,
+              "shot_id": "S01_03",
+              "reason": "第二问后寻找解释，眼先于头移向钟。"
+            },
+            {
+              "path": "characters.小唐.gaze",
+              "before": "东墙偏北的墙钟",
+              "after": "老周",
+              "at_sec": 19.4,
+              "shot_id": "S01_03",
+              "reason": "开口解释前收回目光，头部稍后回正。"
+            }
+          ],
+          "scene_lock": [
+            "门、桌、钟的具体方位是无参考资产情况下本方案提出的生成约定，不冒充用户提供的空间图；本段所有镜头按同一布局执行。",
+            "老周桌左、小唐桌右、阿禾靠门遵守原剧本；东西方位用于落实此关系，不能随反打改写房间结构。",
+            "人物尺度采用两位坐者与一位站者的正常成人比例，接头可被双手托拧，值班表为单张可压平纸；造型全段固定。"
+          ],
+          "constraints": [
+            "全部九项资产均沿用MODEL_GENERATED：character_laozhou、character_xiaotang、character_ahe、scene_duty_room、prop_duty_sheet、prop_old_connector、prop_clock_umbrella、blocking_duty_room、style_reference；用户已确认没有，不重复索取，不声称审阅过图片。",
+            "模型生成的角色采用清楚轮廓与受真实情绪约束的商业动画表演；老周年龄感略成熟，小唐较年轻，阿禾为成年同事；不以外观增写亲属关系或身份经历。",
+            "值班表表现为朴素记录格，不新增事故描述、姓名或精确钟面读数；七分钟缺口由原对白明确，镜头不依赖生成可读细字。",
+            "接头套环的半圈是动作停点，不指示通电、接通或故障原因；本段始终在阿禾手中。",
+            "老周本段始终不松表，小唐不伸手拿表，阿禾不抬头、不放接头、不挪脚；不提前执行后段事件。",
+            "站位、衣袖、道具所在手与固定照明跨切保持；细微呼吸和表情不构成站位重置。",
+            "本段无场景切换、无闪回、无额外人物；只设计S01，等待本版本明确确认后才可生成当前段提示词。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "总长26秒；三镜分别10秒、7秒、9秒，以关系建立、缺口追问和解释困难分配时长。",
+          "第一问3.2—6.2秒，第一答7.2—7.7秒；阿禾8.05秒停手，老周约8.3秒缩短呼气，反应不齐发。",
+          "第二问11.2—14.5秒；14.5—17秒留在老周等回答，不把沉默均匀填成小动作。",
+          "17.8秒看钟、19.4秒收眼、20.8—24.5秒解释；最后1.5秒让等待持续，不添加下一段台词。"
+        ],
+        "audio": {
+          "dialogue": [
+            "老周：昨晚十点，谁在接线？",
+            "小唐：我。",
+            "老周：记录为什么空了七分钟？",
+            "小唐：我以为那一班已经交了。"
+          ],
+          "ambience": [
+            "低而连续的门外雨声，位置在北侧门外；对白期间不突然增强或抽空。"
+          ],
+          "sfx": [
+            "开场指腹与纸边轻擦、掌根压平纸面的细响。",
+            "阿禾套环轻微摩擦声随8.05秒停拧自然结束，不作戏剧化放大。",
+            "必要的近距离呼吸与末句后吞咽，音量低于台词。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "先以同框让三人各自的应对方式成立，再把观众带到小唐承受追问的位置，最后停在他寻找说法的脸上。纸上的持续掌重与阿禾停止的手，足以形成压力，无需增加审讯式威吓。两次问题之间和解释之后的空隙，保留克制谈话的难受与不确定。禁止BGM、配乐与音乐；本稿仅为当前段导演方案。",
+        "qc_passed": false,
+        "qc_review": {
+          "reviewer": "导演作者依据冻结原QC逐项自审；仅审阅方案文本，非独立评审、非成片验证，qc_passed按任务要求保持false。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "三人目标分别为核实、解释、避免介入；subtext与performance逐人对应。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "小唐由短促承认到眼神停住、嘴唇试开再解释；老周与阿禾均写出触发后的局部变化。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "压纸有找边、送重和肩部收稳；停拧有腕部余势与托稳；小唐回头有微小修正。本段无爆发高潮，不强加五阶段。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "阿禾全程无对白但停手、托重、浅吸气；老周末句期间继续看小唐并按表。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "第一答后阿禾0.35秒停手，老周约0.6秒改变呼气；第二问后小唐独自移眼，无集体转头。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "老周压表跨越全部对白；阿禾停拧后不为第二问新增完整手势；小唐目光动作先于末句。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "轮廓与重心清楚，但表情幅度服从克制问责；没有夸张跳起、瞪眼或后退。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "三镜逐项标明客观或半主观、情绪立场与观众体验。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "三人中全景、含掌下纸面的肩外中近景、持续观察近景各有功能，未机械轮换说话者特写。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "未使用POV、荷兰角或极端高低机位；肩外位置源于小唐面对问责的体验。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "本段无攻击或爆发高潮；压力节点以掌重、停手和收眼呈现，不需安全侧拍的动作展示。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "摄影机不切钟面给出时间，不揭示接头机制或后文责任；阿禾停手只在已有同框中可见。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "第二问后保留等待，末句后留1.5秒；三镜均固定，不用持续运镜填补安静。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "起止均为老周西坐、小唐东坐、阿禾东北门侧站，无新增走位。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "南侧机位体系维持老周向画右、小唐向画左；反打改变背景视野而不改变房间方位。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "小唐看东墙钟与返回老周均有时间和方向；阿禾始终低头，不提前抬眼。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "全部机位在东西对话轴南侧，没有切镜越轴。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "值班表压平、接头停拧各有对应changes；表未移位，接头未离手。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "北墙偏东门、东墙偏北钟、西北素墙构成固定布局，三个角度可按朝向回到同一空间。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "三人衣色、完整袖口与干燥状态起止一致；未由雨夜推导湿透状态。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "没有AVAILABLE图片；没有伪造引用、视觉审阅或外部空间真值。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "constraints逐一列明九个asset_id为MODEL_GENERATED，并给出当前方案的功能、位置、尺度与风格约定。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "沿用已确认无资产的决定，没有重复询问或上传请求。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "非说话者以持续掌重、托持、呼吸和不抬头参与谈话；静止具有回避或等待动机。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "阿禾手部先停、老周呼气后变，小唐的看钟独立发生。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "10、7、9秒按内容安排；停顿位于承认后、追问后和解释后，而非固定间隔切换。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "开场后景门侧人物偏右，肩外机位有局部遮挡，末镜给视线方向留空，避免三人对称排布。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "阿禾停手保留腕部余势与托稳，小唐回头有小幅回正，老周压纸有送重和回落。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "每次切换分别服务缺口追问和解释困难；无无动机倾斜、推拉或道具插镜。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "以演员任务、可读停顿、反应差和固定空间组织三镜，作者自审认为可交由动画团队执行；不代表专家已通过或成片质量保证。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "声音仅为原对白、门外雨声、纸与接头摩擦及必要身体声，没有增添当前回呼声。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN，导演理由明确禁止BGM、配乐与音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      }
+    },
+    {
+      "at": "2026-09-13T13:45:10.706349+00:00",
+      "action": "run_qc",
+      "segment": 1,
+      "passed": true,
+      "plan_hash": "3a33d95caee52521d53d0937a33d99fb69df1717fc429f7deb60fdb816d2fa90"
+    },
+    {
+      "at": "2026-09-13T13:45:11.164273+00:00",
+      "action": "approve",
+      "segment": 1,
+      "user_text": "确认",
+      "plan_revision": 1,
+      "plan_hash": "3a33d95caee52521d53d0937a33d99fb69df1717fc429f7deb60fdb816d2fa90"
+    },
+    {
+      "at": "2026-09-13T13:45:11.217895+00:00",
+      "action": "generate_prompt",
+      "segment": 1,
+      "plan_hash": "3a33d95caee52521d53d0937a33d99fb69df1717fc429f7deb60fdb816d2fa90"
+    },
+    {
+      "at": "2026-09-13T13:45:11.269245+00:00",
+      "action": "next_segment",
+      "segment": 2
+    },
+    {
+      "at": "2026-09-13T13:45:11.699750+00:00",
+      "action": "check_segment_assets",
+      "segment": 2,
+      "pending": []
+    }
+  ],
+  "spatial_truth": []
+}

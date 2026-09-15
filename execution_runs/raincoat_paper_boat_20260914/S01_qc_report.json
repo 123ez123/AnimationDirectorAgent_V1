@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "plan_hash": "406eaddb3779815e4decc684d45a0779d5b0b87955428be08a2aa1c561a13f28",
+  "reviewer": "导演自检：依据冻结 v1.0-engineered 的原 32 项 QC；非外部独立艺术评分。",
+  "items": [
+    {
+      "id": "HARD",
+      "passed": true,
+      "evidence": "Schema、资产、时长、时间轴、动机、连续性、声音硬校验通过"
+    },
+    {
+      "id": "A01",
+      "passed": true,
+      "evidence": "小熊要藏纸船、怕被看见；小兔要看见却不逼问。两人的目标和未说出口的关系都写入 subtext 与 action_chain。",
+      "source": "modules/09_QC_CHECKLIST.md:7"
+    },
+    {
+      "id": "A02",
+      "passed": true,
+      "evidence": "小熊从压低眉眼到水滴停顿、勉强提嘴角再压回；小兔从观察到理解后放开眉间，没有用单一情绪标签。",
+      "source": "modules/09_QC_CHECKLIST.md:8"
+    },
+    {
+      "id": "A03",
+      "passed": true,
+      "evidence": "小熊有弓背预备、送船、手腕停顿、后脚补稳与肩膀微落；小兔有原本要迈步、膝盖回收、雨衣下摆 settle 的分层动作。",
+      "source": "modules/09_QC_CHECKLIST.md:9"
+    },
+    {
+      "id": "A04",
+      "passed": true,
+      "evidence": "小兔全段无台词仍完成看船、看滴水、看小熊、收住半步的连续表演；小熊在开口前也有指爪保护湿边的细动作。",
+      "source": "modules/09_QC_CHECKLIST.md:10"
+    },
+    {
+      "id": "A05",
+      "passed": true,
+      "evidence": "水滴后，小熊约 0.35 秒先僵住，小兔约 0.6 秒后才压回半步；不是两人同拍同步反应。",
+      "source": "modules/09_QC_CHECKLIST.md:11"
+    },
+    {
+      "id": "A06",
+      "passed": true,
+      "evidence": "唯一台词落在已经发生的水滴和回避目光之间；没有为这句台词另配手势或转身。",
+      "source": "modules/09_QC_CHECKLIST.md:12"
+    },
+    {
+      "id": "A07",
+      "passed": true,
+      "evidence": "动作幅度受楼道私密和小熊怕被看见的情绪限制，没有夸张摔倒、猛塞书包或大幅表情。",
+      "source": "modules/09_QC_CHECKLIST.md:13"
+    },
+    {
+      "id": "B01",
+      "passed": true,
+      "evidence": "C1 是门口小兔的半主观观察，C2 客观保留沉默，C3 偏向小熊的肩侧有限视角；每镜均说明摄影机站位与观众体验。",
+      "source": "modules/09_QC_CHECKLIST.md:17"
+    },
+    {
+      "id": "B02",
+      "passed": true,
+      "evidence": "三镜分别为偏侧中景、台阶局部近景、脏肩中近景；没有连续平视居中或标准正反打。",
+      "source": "modules/09_QC_CHECKLIST.md:18"
+    },
+    {
+      "id": "B03",
+      "passed": true,
+      "evidence": "没有使用 POV、荷兰角或极端机位；C2 的低机位只是台阶高度局部观察，并明确不使用俯拍或夸张角度。",
+      "source": "modules/09_QC_CHECKLIST.md:19"
+    },
+    {
+      "id": "B04",
+      "passed": true,
+      "evidence": "本段无动作高潮；关键停顿由纸船、水滴、手腕和台阶局部近景承接，而不是被安全侧全景稀释。",
+      "source": "modules/09_QC_CHECKLIST.md:20"
+    },
+    {
+      "id": "B05",
+      "passed": true,
+      "evidence": "门框、肩线、台阶遮挡和局部镜头令观众先看到动作再确认滴水，避免同时全知两人内心。",
+      "source": "modules/09_QC_CHECKLIST.md:21"
+    },
+    {
+      "id": "B06",
+      "passed": true,
+      "evidence": "C2 完全静止并在 C3 台词后留 0.45 秒安静，不用持续运镜填满短片。",
+      "source": "modules/09_QC_CHECKLIST.md:22"
+    },
+    {
+      "id": "C01",
+      "passed": true,
+      "evidence": "连续性快照锁定小熊在窗边上一级台阶、小兔在门内侧；变化只记录视线与姿势，不交换站位。",
+      "source": "modules/09_QC_CHECKLIST.md:26"
+    },
+    {
+      "id": "C02",
+      "passed": true,
+      "evidence": "scene_lock 固定小熊画面左、门口/小兔画面右，摄影机一直在门内侧，不越对话轴。",
+      "source": "modules/09_QC_CHECKLIST.md:27"
+    },
+    {
+      "id": "C03",
+      "passed": true,
+      "evidence": "小熊由纸船瞟向门口再回纸船；小兔由纸船移到小熊侧脸，时间点和终态均有记录。",
+      "source": "modules/09_QC_CHECKLIST.md:28"
+    },
+    {
+      "id": "C04",
+      "passed": true,
+      "evidence": "所有镜头明确位于门内侧，C1 与 C3 同轴、C2 仍在同侧；未越过小熊—小兔连线。",
+      "source": "modules/09_QC_CHECKLIST.md:29"
+    },
+    {
+      "id": "C05",
+      "passed": true,
+      "evidence": "湿纸船起止均在小熊双爪中、保持滴水；书包全段开口朝上且未装入纸船。",
+      "source": "modules/09_QC_CHECKLIST.md:30"
+    },
+    {
+      "id": "C06",
+      "passed": true,
+      "evidence": "窗、门和连续台阶在起止快照及 scene_lock 中反复固定，并作为构图锚点。",
+      "source": "modules/09_QC_CHECKLIST.md:31"
+    },
+    {
+      "id": "C07",
+      "passed": true,
+      "evidence": "小熊服装与小兔雨衣均标为本段不变；湿纸船持续湿透，雨衣前移明确只发生在 S02。",
+      "source": "modules/09_QC_CHECKLIST.md:32"
+    },
+    {
+      "id": "D01",
+      "passed": true,
+      "evidence": "没有 AVAILABLE 资产，因此没有虚构图片引用；计划明确没有已审阅的外部图像可供严格参考。",
+      "source": "modules/09_QC_CHECKLIST.md:36"
+    },
+    {
+      "id": "D02",
+      "passed": true,
+      "evidence": "运行输入将小熊、小兔、楼道窗边、湿纸船、书包与小兔雨衣逐项登记为用户确认缺失后的 MODEL_GENERATED。",
+      "source": "modules/09_QC_CHECKLIST.md:37"
+    },
+    {
+      "id": "D03",
+      "passed": true,
+      "evidence": "资产已由用户在本次委托中一次确认“无外部资产、全部 MODEL_GENERATED”；方案不提出任何补图或重复索取。",
+      "source": "modules/09_QC_CHECKLIST.md:38"
+    },
+    {
+      "id": "E01",
+      "passed": true,
+      "evidence": "两名角色都有独立动作链和不同反应延迟；小兔不说话时仍通过视线、重心和收步推进关系。",
+      "source": "modules/09_QC_CHECKLIST.md:42"
+    },
+    {
+      "id": "E02",
+      "passed": true,
+      "evidence": "小熊先于小兔停住，且两人反应方向不同：小熊护住纸船，小兔收回接近。",
+      "source": "modules/09_QC_CHECKLIST.md:43"
+    },
+    {
+      "id": "E03",
+      "passed": true,
+      "evidence": "时长按动作链分配为 2.6、2.1、2.8 秒；C2 静止而 C1/C3 有限定动作，不采用平均切镜节拍。",
+      "source": "modules/09_QC_CHECKLIST.md:44"
+    },
+    {
+      "id": "E04",
+      "passed": true,
+      "evidence": "门框、肩线、窗缝、台阶斜线形成偏置构图；纸船不被置于中心海报位。",
+      "source": "modules/09_QC_CHECKLIST.md:45"
+    },
+    {
+      "id": "E05",
+      "passed": true,
+      "evidence": "小熊的送船动作被水滴打断并回收，肩膀只微松；小兔的半步被压回，均保留惯性与修正。",
+      "source": "modules/09_QC_CHECKLIST.md:46"
+    },
+    {
+      "id": "E06",
+      "passed": true,
+      "evidence": "仅使用门框遮挡、肩侧和道具局部来控制信息；每项都服务于不拆穿的关系，没有为展示技巧而加镜头。",
+      "source": "modules/09_QC_CHECKLIST.md:47"
+    },
+    {
+      "id": "E07",
+      "passed": true,
+      "evidence": "方案以角色的遮掩、倾听者的延迟反应、可回放连续性和安静停顿组织，而非镜头数量或模型炫技清单。",
+      "source": "modules/09_QC_CHECKLIST.md:48"
+    },
+    {
+      "id": "F01",
+      "passed": true,
+      "evidence": "audio 只有角色台词、楼道穿堂风、水滴、纸边、书包和雨衣的必要声音。",
+      "source": "modules/09_QC_CHECKLIST.md:52"
+    },
+    {
+      "id": "F02",
+      "passed": true,
+      "evidence": "audio.bgm 固定为 FORBIDDEN，连续性 constraints 也同时明确禁止 BGM、配乐和背景音乐。",
+      "source": "modules/09_QC_CHECKLIST.md:53"
+    }
+  ]
+}

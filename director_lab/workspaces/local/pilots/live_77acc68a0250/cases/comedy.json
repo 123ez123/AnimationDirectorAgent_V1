@@ -1,0 +1,26 @@
+{
+  "case": {
+    "case_id": "comedy",
+    "title": "杯子别响",
+    "script": "咖啡馆打烊。阿豆是圆身浣熊店员，小芽是瘦长兔子店员。小芽站在柜台右端核对账本。阿豆在左端想展示自己能安静收杯，他先用眼神量好一叠茶杯，抬起手，屏住呼吸。阿豆：听，没声音。最上面的杯子轻碰一声，阿豆的笑停在半边脸上。他用下巴接住滑下的杯，小芽先抬耳朵，晚一点才转眼。阿豆保持胜利的笑，膝盖却越弯越低。小芽把托盘推到他下面。阿豆终于放下杯子，轻轻吐气，托盘上那把小勺落下一声。他和小芽都不立刻说话，小芽只把账本向自己胸前收了一点。\n",
+    "profile": 15,
+    "category": "Pixar/DreamWorks 式轻喜剧表演",
+    "origin": "FROZEN_INPUT",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  "input_hash": "85767049cd1613407e73d7e17337c88a80658afaaed066c30ac884a042ae2240",
+  "judge_policy_hash": "86150a92ddd964e92252103648ccbb09a0f464339602583564e8e6b42e2ce9e7",
+  "executor_identity": "28666fad3c62ace5e4e15ac1df915bb51db2e5ff27b35d479e1ff8c296465bec",
+  "status": "ERROR",
+  "metrics": null,
+  "reviews": {},
+  "workflow_mode": "SYNTHETIC_BENCHMARK_ONLY",
+  "error": "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 22, in <module>\n    elif action=='map':r.map_segments(request['mapping']);r.check_segment_assets()\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 164, in map_segments\n    doc['segments'] = make_segments(mapping, doc['state']['max_duration_sec'], registry, doc['script'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/segment_manager.py\", line 26, in make_segments\n    raise ValueError('段落起止内容必须来自原始剧本，不得凭空增加剧情')\nValueError: 段落起止内容必须来自原始剧本，不得凭空增加剧情\n",
+  "hard_report": {
+    "passed": false,
+    "errors": [
+      "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 22, in <module>\n    elif action=='map':r.map_segments(request['mapping']);r.check_segment_assets()\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 164, in map_segments\n    doc['segments'] = make_segments(mapping, doc['state']['max_duration_sec'], registry, doc['script'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/local/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/segment_manager.py\", line 26, in make_segments\n    raise ValueError('段落起止内容必须来自原始剧本，不得凭空增加剧情')\nValueError: 段落起止内容必须来自原始剧本，不得凭空增加剧情\n"
+    ]
+  }
+}

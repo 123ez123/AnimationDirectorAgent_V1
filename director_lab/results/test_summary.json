@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-09-13T06:21:23.232109+00:00",
+  "mechanism_tests_only": true,
+  "total_test_count": 265,
+  "all_passed": true,
+  "groups": {
+    "engineered_regression": {
+      "test_count": 107,
+      "sha256": "56edfb53bd936fdec72b08474c193316da5b3ff683f56a609747f39f74e8be14",
+      "log_file": "director_lab/results/engineered_regression.txt"
+    },
+    "phase15_regression": {
+      "test_count": 50,
+      "sha256": "4ed690b740625ceca0fb534a3429786738d6b2d1935f6175c7bd658e89dce787",
+      "log_file": "director_lab/results/phase15_regression.txt"
+    },
+    "new_loop_mechanisms": {
+      "test_count": 108,
+      "sha256": "b5c8629d4d286c0502441ccd7a3ea184985064a14b95ff84fc0952044cc8f2a2",
+      "log_file": "director_lab/results/new_loop_mechanisms.txt"
+    }
+  },
+  "real_release_rounds": 0,
+  "human_golden_reviews": 0,
+  "release_candidate": false
+}

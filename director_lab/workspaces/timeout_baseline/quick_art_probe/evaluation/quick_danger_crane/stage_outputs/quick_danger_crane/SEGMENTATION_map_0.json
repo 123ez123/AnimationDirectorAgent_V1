@@ -1,0 +1,27 @@
+{
+  "mapping": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 15,
+      "dramatic_goal": "保留日常穿行、察觉异常、确认威胁、横车钻出到擦边停住的完整避险Beat，突出危险识别的短暂延迟及受限空间中的临场应变。",
+      "emotion_curve": [
+        "日常行进",
+        "链条声触发警觉，行进惯性尚未完全停止",
+        "抬头确认吊钩，危险迫近",
+        "横车占住退路一角，低身寻找出路",
+        "钻出脱险，吊钩擦车停住，紧张暂止"
+      ],
+      "start_content": "【码头仓库】小狐狸推着空推车穿过货架，",
+      "end_content": "吊钩擦着推车边停住。",
+      "required_assets": [
+        "character_fox",
+        "scene_dock_warehouse",
+        "prop_empty_cart",
+        "prop_hook_chain",
+        "blocking_warehouse_escape",
+        "style_reference"
+      ],
+      "complexity_notes": "单角色、单场景，主要负荷为横车—低身钻出—吊钩擦边停止的连续交互；按15秒配置保持同段，不在避险动作链中硬切。日常穿行简洁建立，不扩写后续反应。需保持影子可见与角色先听声的感知区别，并统一吊钩摆动路径、推车横置位置、局部退路和车把下净空；尾巴随身体通过，不穿模。存在抬头确认威胁的主观视角机会，暂不确定机位。所列资产均已确认由模型生成，无需重复索取。"
+    }
+  ]
+}

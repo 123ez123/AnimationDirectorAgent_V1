@@ -1,0 +1,50 @@
+{
+  "mapping": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 12,
+      "dramatic_goal": "建立桥头人物与远端巨龟的危险关系，完成绳索预兆到巨爪遮天的揭示，让阿岚先察觉、阿启仍未察觉的信息差成立。",
+      "emotion_curve": [
+        "巨龟尚未注意人类，危险潜伏",
+        "绳索绷紧，阿岚警觉并寻找来源",
+        "巨爪遮天，阿岚惊惧到呼吸卡住，阿启仍关注脚下"
+      ],
+      "start_content": "峡谷吊桥。",
+      "end_content": "巨爪遮住天空，阿岚的呼吸卡住。",
+      "required_assets": [
+        "character_alan",
+        "character_aqi",
+        "creature_stoneback_turtle",
+        "scene_canyon_bridge_ledge",
+        "prop_suspension_bridge",
+        "blocking_canyon_escape",
+        "style_reference"
+      ],
+      "complexity_notes": "三角色但主要是注意力变化与巨爪压迫，动作负荷较低；存在沿绳索发现危险的主观体验机会，不在此确定机位。保留眼睛先行、头部随后及阿启未同步察觉的时间差。全部资产已确认由模型生成，无需重复索取；桥端接触点与尺度留待当前段导演设计落实，不虚构已审阅图片。"
+    },
+    {
+      "segment_id": "S02",
+      "estimated_duration_sec": 20,
+      "dramatic_goal": "完成发令、抓袖撤退、桥板折裂和石台止稳的完整逃生动作链，再以巨龟迟来的察觉与两人未消的余悸收束，保持危险源于无意踩压。",
+      "emotion_curve": [
+        "阿岚将惊惧转为急迫命令",
+        "桥端受压，两人带着反应差撤离",
+        "桥板折裂，危险达到峰值",
+        "跨上石台并止稳，身体仍有惯性",
+        "巨龟停步，两人喘息但尚不敢移开目光"
+      ],
+      "start_content": "阿岚：退回去！",
+      "end_content": "两人喘息，目光没有立刻离开巨爪。",
+      "required_assets": [
+        "character_alan",
+        "character_aqi",
+        "creature_stoneback_turtle",
+        "scene_canyon_bridge_ledge",
+        "prop_suspension_bridge",
+        "blocking_canyon_escape",
+        "style_reference"
+      ],
+      "complexity_notes": "承接S01巨爪遮天、阿岚呼吸卡住及阿启注意脚下的状态。包含双人牵引、重心回收和桥体破坏，负荷集中于同一撤离路径，保持动作链完整，不另增独立调度或机位需求。固定抓阿启左袖、向左后方石台退、桥板在面前折裂及上台后的惯性小步；撑岩手与松手时点待导演设计明确。巨龟察觉并停住下一步，不擅自抬走受力前爪。预留止稳与喘息的停顿；全部资产为MODEL_GENERATED，声音仅需台词、必要动作音与环境声，禁止BGM。"
+    }
+  ]
+}

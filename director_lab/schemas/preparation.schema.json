@@ -1,0 +1,317 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "understanding": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "understanding",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "story_goal_and_conflict": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "relationships_and_subtext": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "emotion_curve": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "beats": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "camera_opportunities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        },
+        "continuity_risks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "summary",
+        "story_goal_and_conflict",
+        "relationships_and_subtext",
+        "emotion_curve",
+        "beats",
+        "camera_opportunities",
+        "continuity_risks"
+      ]
+    },
+    "assets": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "asset_manifest",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "asset_id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "category": {
+                "enum": [
+                  "character",
+                  "scene",
+                  "prop",
+                  "creature",
+                  "vehicle",
+                  "blocking",
+                  "style",
+                  "special_state",
+                  "other"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "AVAILABLE",
+                  "MODEL_GENERATED",
+                  "UNKNOWN",
+                  "OPTIONAL"
+                ]
+              },
+              "path_or_ref": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "user_confirmed_missing": {
+                "type": "boolean"
+              },
+              "visual_review": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "visual_identity": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "\\S"
+                        }
+                      },
+                      "spatial_clues": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "\\S"
+                        }
+                      },
+                      "performance_clues": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "\\S"
+                        }
+                      },
+                      "continuity_anchors": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "\\S"
+                        }
+                      },
+                      "uncertainties": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "\\S"
+                        }
+                      },
+                      "reviewer": {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      "inspected_paths": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "\\S"
+                        },
+                        "minItems": 1
+                      }
+                    },
+                    "required": [
+                      "visual_identity",
+                      "spatial_clues",
+                      "performance_clues",
+                      "continuity_anchors",
+                      "uncertainties",
+                      "reviewer",
+                      "inspected_paths"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "image_paths": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "generation_constraints": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "critical": {
+                "type": "boolean"
+              },
+              "image_hashes": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              }
+            },
+            "required": [
+              "asset_id",
+              "category",
+              "status",
+              "user_confirmed_missing",
+              "image_paths",
+              "generation_constraints",
+              "critical",
+              "image_hashes"
+            ],
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "MODEL_GENERATED"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "user_confirmed_missing": {
+                      "const": true
+                    },
+                    "generation_constraints": {
+                      "minItems": 1
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "AVAILABLE"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "image_paths": {
+                      "minItems": 1
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "user_confirmed_missing": {
+                      "const": true
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "MODEL_GENERATED",
+                        "AVAILABLE"
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "assets"
+      ]
+    }
+  },
+  "required": [
+    "understanding",
+    "assets"
+  ]
+}

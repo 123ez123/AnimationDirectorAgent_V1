@@ -1,0 +1,6 @@
+WARNING: proceeding, even though we could not create PATH aliases: Refusing to create helper binaries under temporary dir "/private/var/folders/w9/blw6pskd25sgk341kqyy_1cm0000gn/T/director-role-cw2iec80" (codex_home: AbsolutePathBuf("/private/var/folders/w9/blw6pskd25sgk341kqyy_1cm0000gn/T/director-role-cw2iec80/codex-home"))
+Reading additional input from stdin...
+2026-09-14T13:42:24.614128Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-09-14T13:42:24.614127Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-09-14T13:42:29.616956Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit
+2026-09-14T13:43:22.138110Z ERROR codex_models_manager::manager: failed to refresh available models: timeout waiting for child process to exit

@@ -1,0 +1,108 @@
+{
+  "assets": [
+    {
+      "asset_id": "阿岚",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "阿启",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "石背龟",
+      "category": "creature",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "峡谷吊桥",
+      "category": "scene",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "Blocking",
+      "category": "blocking",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "style",
+      "category": "style",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "桥绳",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "桥板",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    }
+  ]
+}

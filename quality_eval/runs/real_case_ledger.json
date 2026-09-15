@@ -1,0 +1,205 @@
+{
+  "snapshot_time": "2026-09-13T05:18:39.606046+00:00",
+  "case_origin": "ORIGINAL_CANDIDATES",
+  "real_human_approvals": 0,
+  "completed_current_human_reviews": 0,
+  "cases_with_completed_current_video_review": 0,
+  "cases": [
+    {
+      "case_id": "comedy",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "danger",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "dialogue",
+      "primary_action": "阅读导演方案并明确确认，或提出修改",
+      "pending_asset_ids": [],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "WAIT_USER_APPROVAL",
+      "current_segment": 1,
+      "segment_count": 8,
+      "segments": [
+        {
+          "segment_id": "S01",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": true,
+            "director_plan": true,
+            "anti_ai_qc": true,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        },
+        {
+          "segment_id": "S02",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": false,
+            "director_plan": false,
+            "anti_ai_qc": false,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        },
+        {
+          "segment_id": "S03",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": false,
+            "director_plan": false,
+            "anti_ai_qc": false,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        },
+        {
+          "segment_id": "S04",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": false,
+            "director_plan": false,
+            "anti_ai_qc": false,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        },
+        {
+          "segment_id": "S05",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": false,
+            "director_plan": false,
+            "anti_ai_qc": false,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        },
+        {
+          "segment_id": "S06",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": false,
+            "director_plan": false,
+            "anti_ai_qc": false,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        },
+        {
+          "segment_id": "S07",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": false,
+            "director_plan": false,
+            "anti_ai_qc": false,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        },
+        {
+          "segment_id": "S08",
+          "stages": {
+            "script_understanding": true,
+            "project_asset_review": true,
+            "beat_map": true,
+            "segment_asset_check": false,
+            "director_plan": false,
+            "anti_ai_qc": false,
+            "user_approval": false,
+            "seedance_prompt": false
+          },
+          "workflow_complete": false
+        }
+      ],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "emotion",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    },
+    {
+      "case_id": "quiet",
+      "primary_action": "登记已有资产或明确确认没有，然后关闭项目资产决策",
+      "pending_asset_ids": [],
+      "run_origin": "REAL_CANDIDATE",
+      "state": "PROJECT_ASSET_DECISION",
+      "current_segment": null,
+      "segment_count": 0,
+      "segments": [],
+      "case_workflow_complete": false,
+      "current_human_review_count": 0,
+      "completed_current_human_review_count": 0,
+      "human_quality_verdict": "UNREVIEWED",
+      "real_video_evaluated": false,
+      "claim": "工作流完成与导演质量通过分别记录；未有人评/画面，不宣称能力稳定。"
+    }
+  ],
+  "completed_case_count": 0,
+  "traditional_animation_quality_claim": "UNPROVEN",
+  "note": "当前段评测计数不代表长文戏全部段落已评完，也不自动声明五类导演能力稳定。"
+}

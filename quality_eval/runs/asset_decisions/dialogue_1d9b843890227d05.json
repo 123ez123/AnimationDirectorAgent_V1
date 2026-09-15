@@ -1,0 +1,19 @@
+{
+  "case_id": "dialogue",
+  "asset_ids": [
+    "老周",
+    "小唐",
+    "阿禾",
+    "值班室",
+    "Blocking",
+    "style",
+    "值班表",
+    "旧接头",
+    "笔"
+  ],
+  "user_text": "让模型生成",
+  "source_ref": "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/quality_eval/runs/asset_decisions/human_batch_phase15_20260913.json",
+  "origin": "HUMAN",
+  "at": "2026-09-13T05:15:27.174473+00:00",
+  "scope": "ASSETS_ONLY"
+}

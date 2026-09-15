@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mapping"
+  ],
+  "properties": {
+    "mapping": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "segment_id",
+          "estimated_duration_sec",
+          "dramatic_goal",
+          "emotion_curve",
+          "start_content",
+          "end_content",
+          "required_assets",
+          "complexity_notes"
+        ],
+        "properties": {
+          "segment_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "estimated_duration_sec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "dramatic_goal": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "emotion_curve": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 2
+          },
+          "start_content": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "end_content": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "required_assets": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "complexity_notes": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  }
+}

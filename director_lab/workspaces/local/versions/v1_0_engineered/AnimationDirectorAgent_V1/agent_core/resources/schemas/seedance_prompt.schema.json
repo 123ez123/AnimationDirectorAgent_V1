@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "seedance_prompt.schema.json",
+  "title": "seedance_prompt",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "segment_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "duration_sec": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "one_line_goal": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "model_generated_items": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "scene_lock": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 1
+    },
+    "performances": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "emotion_curve": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 2
+          },
+          "action_chain": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "weight_and_body": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "gaze_and_head": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "expression_change": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "silent_reaction": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "reaction_delay_sec": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "emotion_curve",
+          "action_chain",
+          "weight_and_body",
+          "gaze_and_head",
+          "expression_change",
+          "silent_reaction",
+          "reaction_delay_sec"
+        ]
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "shot_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "start_sec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end_sec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "subjectivity": {
+            "enum": [
+              "objective",
+              "subjective",
+              "semi_subjective"
+            ]
+          },
+          "framing": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "camera": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "composition": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "movement": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "foreground": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "fov": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "shot_id",
+          "start_sec",
+          "end_sec",
+          "subjectivity",
+          "framing",
+          "camera",
+          "composition",
+          "movement",
+          "foreground",
+          "action"
+        ]
+      },
+      "minItems": 1
+    },
+    "timing": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 1
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "dialogue": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "ambience": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "sfx": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "bgm": {
+          "const": "FORBIDDEN"
+        }
+      },
+      "required": [
+        "dialogue",
+        "ambience",
+        "sfx",
+        "bgm"
+      ]
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "segment_id",
+    "duration_sec",
+    "one_line_goal",
+    "assets",
+    "model_generated_items",
+    "scene_lock",
+    "performances",
+    "shots",
+    "timing",
+    "audio",
+    "constraints"
+  ]
+}

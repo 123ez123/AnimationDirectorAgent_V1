@@ -1,0 +1,121 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.2,
+    "expression_subtext": 4.3,
+    "cinematography": 4.4,
+    "timing": 3.7,
+    "human_feel": 4.1,
+    "continuity": 3.8
+  },
+  "ai_smell": 1,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小狐狸/action_chain",
+        "/segments/0/director_plan/performance/小狐狸/weight_and_body",
+        "/segments/0/director_plan/shots/2/action"
+      ],
+      "reason": "唯一段落的推行、听声、确认、横车、侧入、钻出和撑稳均有目标驱动；沉髋带车、分手松把、尾巴随髋通过及补脚收势使重量和动作层次可执行，镜头也保留了完整动作。扣分在于横车后已有西侧开放入口，却再侧入车内空区钻出，其紧迫必要性还不够直观，容易显得绕行。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小狐狸/gaze_and_head",
+        "/segments/0/director_plan/performance/小狐狸/expression_change",
+        "/segments/0/director_plan/subtext/小狐狸"
+      ],
+      "reason": "听声停眼、抬眼后抬头、确认威胁后看退路再找低位净空，将信息接收与临场补救连接起来；结尾保持短呼吸而不庆祝，支持惊险尚未消退的潜台词。扣分在于确认吊钩时的眉眼、下颌变化主要写在表演字段，肩后镜实际更容易读到肩颈僵住，面部细节的可见性有限。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/composition",
+        "/segments/0/director_plan/shots/2/composition",
+        "/segments/0/director_plan/shots/2/movement"
+      ],
+      "reason": "先让观众看到影子而角色仍依据声音反应，随后肩侧确认实体，最后以连续全景核对转车与逃生，信息揭示有明确层次；钻行时固定机位有助于辨认通路。扣分在于末镜同时承载低位钻行、纵深吊钩与东北侧接触点，文字虽要求无遮挡，但尚未充分证明三者在该低机位都能清晰分离。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/timing/1",
+        "/segments/0/director_plan/timing/3",
+        "/segments/0/director_plan/timing/4",
+        "/segments/0/director_plan/shots/2/action"
+      ],
+      "reason": "链响后0.2秒响应和半步余势使察觉延迟具体可读，钻出后另留补脚和余响时间，15秒时轴没有重叠冲突。扣分在于确认威胁后横车耗时3.6秒、钻行又占2.8秒，而吊钩持续缓慢接近，压力增长偏平；自然摆程端点还被维持到段末，削弱危险物的真实时间感。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小狐狸/silent_reaction",
+        "/segments/0/director_plan/performance/小狐狸/action_chain",
+        "/segments/0/director_plan/shots/2/action"
+      ],
+      "reason": "身体仍赶路、手还控车而眼睛寻找出口、脱险后只追看并短呼吸，形成一致的行为逻辑，没有随机微动作或无故待机。AI Smell为1：局部机械感来自吊钩为配合角色动作而长时间减速，并在自然端点持续冻结；该问题尚未主导角色表演，但降低险情的生活可信度。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/continuity/start/props",
+        "/segments/0/director_plan/shots/2/action",
+        "/segments/0/director_plan/continuity/end/props",
+        "/segments/0/director_plan/continuity/scene_lock/2",
+        "/segments/0/director_plan/continuity/scene_lock/3"
+      ],
+      "reason": "联合核对全段后，车由东向北、狐狸由西侧转至南侧、松把后钻出及尾巴最后离开均有连续动作来源；车把净空与角色低身尺寸相容，资产设计也明确属于文字方案。扣分在于吊钩从摆动到自然端点后保持停住的状态缺乏成立机制：有张力的悬挂物在摆程端点通常仅瞬时速度为零，轻擦车边且不钩挂不能自行说明持续停止。"
+    }
+  ],
+  "failures": [
+    {
+      "type": "continuity_error",
+      "cause_code": "state_or_axis_not_carried_between_actions",
+      "modules": [
+        "modules/06_CONTINUITY_BLOCKING.md"
+      ],
+      "refs": [
+        "/segments/0/director_plan/shots/2/action",
+        "/segments/0/director_plan/continuity/changes/13",
+        "/segments/0/director_plan/continuity/end/props/hook"
+      ],
+      "cause": "把自然摆程端点的瞬时零速度直接延续为13.5至15秒保持停住，同时仅规定轻触、链条有张力，缺少从摆动转为持续静止的力学依据。该局部道具状态问题影响重量可信度，但未改变避险动作、逃生方向和擦车结果，因此不判为关键剧情或空间破坏。"
+    }
+  ],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/shots/2/action"
+      ],
+      "reason": "保留日常推空车、影子掠过、先听声再抬头、横车占退路一角、钻车把逃生及吊钩擦车停住的原剧情顺序；未新增人物、台词、伤势或事故原因。停止机制的可信度属于执行缺陷，不构成原剧情事实改写。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/shots/2/movement"
+      ],
+      "reason": "首镜交代车、人和可用地面，肩后上仰对应角色确认威胁，末镜在钻行时固定以保留动作因果；摄影变化均服务观众信息或身体处境。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/cut_reason",
+        "/segments/0/director_plan/shots/2/cut_reason"
+      ],
+      "reason": "切点分别由抬头观察、视线回落和完整避险链结束触发；高潮保留长镜而未为增加技巧拆镜，没有以机位或微动作数量代替戏剧设计。"
+    }
+  ]
+}

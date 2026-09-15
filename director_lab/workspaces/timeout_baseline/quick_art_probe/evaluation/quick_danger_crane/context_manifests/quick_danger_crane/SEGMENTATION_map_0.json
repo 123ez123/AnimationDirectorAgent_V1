@@ -1,0 +1,44 @@
+{
+  "stage": "SEGMENTATION",
+  "key": "SEGMENTATION:map:0",
+  "files": {
+    "AGENT.md": {
+      "bytes": 8667,
+      "sha256": "390c7326bfa869e1991d7921a26fb4fc323457cb5cd3ec3f18ec9901c29158ad"
+    },
+    "modules/01_SCRIPT_ANALYSIS.md": {
+      "bytes": 948,
+      "sha256": "84218571c91c1a0e79b6e47570e97ec39ce0b9cf1a70e5964a6e2ac9ff376835"
+    },
+    "modules/02_ASSET_GATE.md": {
+      "bytes": 2141,
+      "sha256": "c1a900407c5b438606c62a7e3ae90522dd36d87f97de3c9c3906eaaaf47063e0"
+    },
+    "modules/03_SEGMENTATION.md": {
+      "bytes": 1046,
+      "sha256": "9f2a8f61597388d08369494a07fcf5b143dc47bdf2e2fff70b6763cdc5c12c03"
+    },
+    "modules/06_CONTINUITY_BLOCKING.md": {
+      "bytes": 1221,
+      "sha256": "58bce98fa09e31b9cf03b365ef0c47802ff50b01d23b7d7142b604c9c0bd0bb0"
+    },
+    "modules/10_INTERACTION_PROTOCOL.md": {
+      "bytes": 1117,
+      "sha256": "e89473e76fe398a8a17c3b2513d0fa0ec9ddf879e5273bbad246b37a11e60c87"
+    },
+    "config/defaults.json": {
+      "bytes": 659,
+      "sha256": "0d8771311e837a825c12dafb27e575e11ff3acd8dfe417308158daa16f4dae36"
+    }
+  },
+  "payload_keys": [
+    "asset_manifest",
+    "profile",
+    "script",
+    "task",
+    "understanding"
+  ],
+  "script_bytes": 312,
+  "judge_materials_present": false,
+  "framework_or_history_results_present": false
+}

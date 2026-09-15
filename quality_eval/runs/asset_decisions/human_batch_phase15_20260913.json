@@ -1,0 +1,17 @@
+{
+  "origin": "HUMAN",
+  "source_ref": "当前用户消息：Phase 1.5 机制验证通过，进入真实导演质量验证",
+  "user_text_verbatim": "本轮五个原创测试案例的资产决策统一为：确认无外部资产，由模型自行生成。",
+  "case_ids": [
+    "dialogue",
+    "comedy",
+    "emotion",
+    "danger",
+    "quiet"
+  ],
+  "scope": "ASSETS_ONLY",
+  "normalized_gate_text": "让模型生成",
+  "normalization_reason": "既有 confirm_missing 接口只接受固定确认词；保留用户原话，将明确模型生成授权映射到其既有词，不更改核心接口。",
+  "director_approval": false,
+  "at": "2026-09-13T05:15:27.015640+00:00"
+}

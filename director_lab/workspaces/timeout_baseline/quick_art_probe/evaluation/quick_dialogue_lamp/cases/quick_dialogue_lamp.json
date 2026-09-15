@@ -1,0 +1,535 @@
+{
+  "case": {
+    "case_id": "quick_dialogue_lamp",
+    "title": "台灯别关",
+    "script": "【深夜办公室】小鹿抬手要关台灯。小浣熊把一张画稿轻轻压住，说：\"再亮十秒。\"小鹿的手停在开关上，没有看他；她先瞥见画稿边缘被风掀起，才把手收回来，低声说：\"就十秒。\"",
+    "profile": 15,
+    "category": "多角色长对话文戏",
+    "origin": "QUICK_ART_PROBE",
+    "assets_policy": "NO_EXTERNAL_ASSETS_SYNTHETIC",
+    "human_gold_status": "UNREVIEWED"
+  },
+  "input_hash": "05eadf215b7babb3faf1520b9837b6688edac0ca32ae097a1db5e0811fbd000e",
+  "judge_policy_hash": "b8901b2890d16cc2d6ed6edfa2a24ec8d7fd001e75c1ef47e32eba6cd0b88345",
+  "executor_identity": "28666fad3c62ace5e4e15ac1df915bb51db2e5ff27b35d479e1ff8c296465bec",
+  "status": "INFRA_FAIL",
+  "outcome": "MODEL_ERROR",
+  "metrics": null,
+  "reviews": {
+    "cinematography_judge": {
+      "verdict": "PASS",
+      "scores": {
+        "performance": 4.4,
+        "expression_subtext": 4.6,
+        "cinematography": 4.3,
+        "timing": 4.3,
+        "human_feel": 4.5,
+        "continuity": 4.4
+      },
+      "ai_smell": 0,
+      "evidence": [
+        {
+          "dimension": "performance",
+          "refs": [
+            "/segments/0/director_plan/performance/小鹿/action_chain",
+            "/segments/0/director_plan/performance/小鹿/weight_and_body",
+            "/segments/0/director_plan/performance/小浣熊/action_chain"
+          ],
+          "reason": "抬手、停手、眼睛先移、肘带撤手构成可执行的决定过程；压纸后持续接触及回应后的延迟卸力，使等待者始终参与事件。扣分在于小鹿2秒已距按钮约一厘米却继续接近，直到3秒之后听到请求才停，剩余行程与减速安排不够清楚。"
+        },
+        {
+          "dimension": "expression_subtext",
+          "refs": [
+            "/segments/0/director_plan/performance/小鹿/gaze_and_head",
+            "/segments/0/director_plan/performance/小鹿/expression_change",
+            "/segments/0/director_plan/performance/小浣熊/expression_change"
+          ],
+          "reason": "不回看请求者、先看纸边再松开眉间，使让步与关系边界同时可读；请求者句末保留等待，听完才放松，避免把同意提前表演出来。尚未到最高档：眉间松开与下颌卸力主要表达释然，限定意味较依赖台词和持续避开对视。"
+        },
+        {
+          "dimension": "cinematography",
+          "refs": [
+            "/segments/0/director_plan/shots/0/composition",
+            "/segments/0/director_plan/shots/0/action",
+            "/segments/0/director_plan/shots/0/cut_reason",
+            "/segments/0/director_plan/shots/1/framing",
+            "/segments/0/director_plan/shots/1/foreground"
+          ],
+          "reason": "第一镜将开关、悬手、压纸手和自由纸角放在共同空间，观众能直接理解决定权与挽留；纸边出现后先让小鹿注意，再切近她的选择，摄影立场变化有因果。第二镜保留请求者局部反应，避免对白正反打。扣分在于双人中近景内约一厘米的纸角变化，以及近景同时容纳脸、开关、纸角和另一角色肩脸的尺度关系仍需构图验证；视角数值本身不能保证细节可读。"
+        },
+        {
+          "dimension": "timing",
+          "refs": [
+            "/segments/0/director_plan/shots/0/action",
+            "/segments/0/director_plan/shots/1/action",
+            "/segments/0/director_plan/timing/1"
+          ],
+          "reason": "请求后留出悬停压力，纸边、注意、撤手、回应严格先后；纸角回落与撤手交叠，回应后半拍卸力提供释放，两镜切点不随说话者轮换。扣分在于4.4至8秒主要依靠呼吸维持悬置，对这个极小请求而言停顿偏重；结合前段缓慢接近按钮，存在让关灯动作显得刻意延宕的风险。"
+        },
+        {
+          "dimension": "human_feel",
+          "refs": [
+            "/segments/0/director_plan/performance/小鹿/silent_reaction",
+            "/segments/0/director_plan/performance/小浣熊/silent_reaction",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "小鹿听见但暂不答应，小浣熊等待且不追视、不抢先庆祝，两人的静止均承载目标；微动作由信息接收触发，没有可指认的随机抖动、同步反应或模板切镜，AI Smell评0。扣分主要是悬停和确认阶段被拉得较长，生活中的即时犹豫略带展示感，但未破坏关系可信度。"
+        },
+        {
+          "dimension": "continuity",
+          "refs": [
+            "/segments/0/director_plan/shots/0/camera",
+            "/segments/0/director_plan/shots/1/camera",
+            "/segments/0/director_plan/continuity/start/props",
+            "/segments/0/director_plan/continuity/end/props",
+            "/segments/0/director_plan/continuity/changes/4",
+            "/segments/0/director_plan/continuity/changes/6",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "全篇仅此一段，两机位均在人物轴线南侧，左右关系延续；纸角掀起与回落有对应时点，压纸手不换位，起止灯光与纸张整体位置一致，未增加关灯结果。扣分在于切近后的脸、手与桌面垂直关系缺少更具体的空间尺度，撤手回腰是否完整留在画内也未明确；主要状态仍可追踪。"
+        }
+      ],
+      "failures": [],
+      "hard_checks": {
+        "story_integrity": "PASS",
+        "motivated_camera": "PASS",
+        "no_technique_quotas": "PASS"
+      },
+      "hard_evidence": [
+        {
+          "check": "story_integrity",
+          "refs": [
+            "/script",
+            "/segments/0/director_plan/shots/0/action",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "保留准备关灯、轻压画稿及原句请求、停手不对视、纸边触发、撤手后原句回应的顺序；段末灯仍亮着，没有添加倒计时、关灯或画稿故事。"
+        },
+        {
+          "check": "motivated_camera",
+          "refs": [
+            "/segments/0/director_plan/shots/0/composition",
+            "/segments/0/director_plan/shots/0/cut_reason",
+            "/segments/0/director_plan/shots/1/composition"
+          ],
+          "reason": "共同画面先呈现开关控制权与请求者的等待，在小鹿已经注意纸边后切近，将观众关注推进至她的决定；右缘保留请求者肩部，使回应的关系后果仍可见。"
+        },
+        {
+          "check": "no_technique_quotas",
+          "refs": [
+            "/segments/0/director_plan/shots/0/movement",
+            "/segments/0/director_plan/shots/1/movement",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "两镜固定观察，撤手后保留开关旁的空隙，不追手或为对白增加切镜；镜头数量与变化由注意和决定驱动，未以技巧配额替代戏剧设计。以上判断限于方案文本，未据此推定成片生成成功。"
+        }
+      ]
+    },
+    "human_feel_judge": {
+      "verdict": "PASS",
+      "scores": {
+        "performance": 4.5,
+        "expression_subtext": 4.7,
+        "cinematography": 4.4,
+        "timing": 4.2,
+        "human_feel": 4.6,
+        "continuity": 4.5
+      },
+      "ai_smell": 0,
+      "evidence": [
+        {
+          "dimension": "performance",
+          "refs": [
+            "/segments/0/director_plan/performance/小鹿/action_chain",
+            "/segments/0/director_plan/performance/小鹿/weight_and_body",
+            "/segments/0/director_plan/performance/小浣熊/action_chain"
+          ],
+          "reason": "S01中关灯动作被请求打断，手腕承接余势、肘部稳定，撤手又由肘带回；小浣熊先接触纸再开口，等待时持续压纸，动作服务各自目标。扣分在于小鹿2秒已距按钮约一厘米，却继续接近至3秒后才停，剩余行程与速度交代不足，可能削弱原本明确的关灯意图。"
+        },
+        {
+          "dimension": "expression_subtext",
+          "refs": [
+            "/segments/0/director_plan/performance/小鹿/gaze_and_head",
+            "/segments/0/director_plan/performance/小鹿/expression_change",
+            "/segments/0/director_plan/performance/小浣熊/expression_change"
+          ],
+          "reason": "小鹿听见请求却不回看，以唇线收紧维持未答应的边界，纸边触发眼神与下颌放松后才回应；小浣熊保留等待表情，听完才舒展，关照与克制有非语言依据。略扣分是眉间松开、下颌卸力与限定语气之间仍较依赖执行分寸，文本未进一步区分让步与完全释然的面部强度。"
+        },
+        {
+          "dimension": "cinematography",
+          "refs": [
+            "/segments/0/director_plan/shots/0/framing",
+            "/segments/0/director_plan/shots/0/action",
+            "/segments/0/director_plan/shots/0/cut_reason",
+            "/segments/0/director_plan/shots/1/composition"
+          ],
+          "reason": "首镜共同呈现开关、两只手与纸边，使决定权和请求可同时读取；待小鹿注意纸边才切近，信息揭示跟随人物接收过程，右缘仍留下请求者的反应。扣分在于双人头肩与完整桌面信息同框时，一厘米纸角变化是否足够醒目缺少尺度验证；第二镜同时容纳脸、开关、纸角及右缘反应也有构图执行压力。"
+        },
+        {
+          "dimension": "timing",
+          "refs": [
+            "/segments/0/director_plan/timing",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "请求与停手交叠，纸边变化、移眼、撤手、限定回应依次发生，回应结束后小浣熊才卸力；切点不按说话人交替，十五秒能承载完整因果。扣分主要是4.4—8秒悬停之后，又安排确认、撤手和开口前停顿，多个留白累积偏长，可能使很小的让步显得郑重；但尚未破坏剧情成立。"
+        },
+        {
+          "dimension": "human_feel",
+          "refs": [
+            "/segments/0/director_plan/performance/小鹿/silent_reaction",
+            "/segments/0/director_plan/performance/小浣熊/silent_reaction",
+            "/segments/0/director_plan/performance/小浣熊/action_chain"
+          ],
+          "reason": "非说话者持续经历事件：小鹿以悬停和避开的目光保留决定，小浣熊持续感知压纸接触，不追视、不追加拍纸，也不在撤手时提前庆祝。两人的延迟分别来自听见请求和确认答复，没有统一慢半拍或随机微动作模式，AI Smell为0。略扣分在于长时间悬置主要依靠呼吸维持，等待的持续压力在文本中较单一。全文仅此一段，关系从请求到有限让步保持一致；判断限于文本方案。"
+        },
+        {
+          "dimension": "continuity",
+          "refs": [
+            "/segments/0/director_plan/continuity/start",
+            "/segments/0/director_plan/continuity/changes",
+            "/segments/0/director_plan/continuity/end",
+            "/segments/0/director_plan/shots/0/action",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "起始未接触画稿，经2.4秒右手压住右后区域，到结束仍保持接触；自由左前角先掀起再回落，小鹿先移眼再撤手，灯光始终未关闭。两镜同侧且固定左右关系，起止状态可追踪，无跨段状态可供额外验证。扣分是状态表把开关上方约一厘米作为撤手前状态，而动作链还写有继续接近，最终悬停高度存在轻微记录歧义，不构成关键状态跳变。"
+        }
+      ],
+      "failures": [],
+      "hard_checks": {
+        "story_integrity": "PASS",
+        "motivated_camera": "PASS",
+        "no_technique_quotas": "PASS"
+      },
+      "hard_evidence": [
+        {
+          "check": "story_integrity",
+          "refs": [
+            "/script",
+            "/segments/0/director_plan/shots/0/action",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "实际动作保留准备关灯、轻压画稿并请求、停手不看对方、先见纸边再撤手及低声限定十秒的顺序，两句台词未改；结束时灯仍亮着，没有续写倒计时或关灯结果。"
+        },
+        {
+          "check": "motivated_camera",
+          "refs": [
+            "/segments/0/director_plan/shots/0/composition",
+            "/segments/0/director_plan/shots/0/cut_reason",
+            "/segments/0/director_plan/shots/1/action"
+          ],
+          "reason": "两只手分处开关与画稿两端，使请求和决定权处于同一空间；在小鹿开始注意纸边后靠近，呈现她从观察到选择的过程，末尾仍能看到请求者延迟卸力，摄影变化具有具体戏剧依据。"
+        },
+        {
+          "check": "no_technique_quotas",
+          "refs": [
+            "/segments/0/director_plan/shots/0/movement",
+            "/segments/0/director_plan/shots/1/movement",
+            "/segments/0/director_plan/performance/小鹿/silent_reaction",
+            "/segments/0/director_plan/performance/小浣熊/action_chain"
+          ],
+          "reason": "两镜均固定，不追随每次细小动作；悬停期间不连续添加手势，纸边掀起也不追加拍平动作。实际安排允许静止承担等待，没有用镜头运动、微动作数量或技巧轮换填充段落。"
+        }
+      ]
+    }
+  },
+  "workflow_mode": "SYNTHETIC_BENCHMARK_ONLY",
+  "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据",
+  "failed_stage": "PERFORMANCE_JUDGE",
+  "hard_report": {
+    "passed": false,
+    "errors": [
+      "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+    ]
+  },
+  "elapsed_this_invocation_sec": 772.2613558331504,
+  "stage_timings": {
+    "SCRIPT_ANALYSIS": {
+      "duration_sec": 90.63358437502757,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "SCRIPT_ANALYSIS",
+          "key": "SCRIPT_ANALYSIS:create",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:32:41.339788+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.28823004104197025,
+          "finished_at": "2026-09-14T13:32:41.630211+00:00"
+        },
+        {
+          "stage": "SCRIPT_ANALYSIS",
+          "key": "SCRIPT_ANALYSIS:prepare",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:32:41.633445+00:00",
+          "timeout_sec": 180,
+          "status": "COMPLETE",
+          "duration_sec": 90.3453543339856,
+          "finished_at": "2026-09-14T13:34:11.979353+00:00"
+        }
+      ]
+    },
+    "ASSET_GATE": {
+      "duration_sec": 1.164661583956331,
+      "attempts": 3,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:project",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:34:11.982334+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.38600325025618076,
+          "finished_at": "2026-09-14T13:34:12.369095+00:00"
+        },
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:S01",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:35:33.050170+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.2677734587341547,
+          "finished_at": "2026-09-14T13:35:33.318451+00:00"
+        },
+        {
+          "stage": "ASSET_GATE",
+          "key": "ASSET_GATE:advance:S01",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:39:28.141492+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.5108848749659956,
+          "finished_at": "2026-09-14T13:39:28.652910+00:00"
+        }
+      ]
+    },
+    "SEGMENTATION": {
+      "duration_sec": 80.67636312404647,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "SEGMENTATION",
+          "key": "SEGMENTATION:map:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:34:12.370647+00:00",
+          "timeout_sec": 240,
+          "status": "COMPLETE",
+          "duration_sec": 80.32349816616625,
+          "finished_at": "2026-09-14T13:35:32.694209+00:00"
+        },
+        {
+          "stage": "SEGMENTATION",
+          "key": "SEGMENTATION:validate:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:35:32.695416+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.35286495788022876,
+          "finished_at": "2026-09-14T13:35:33.049277+00:00"
+        }
+      ]
+    },
+    "DIRECTOR_PLAN": {
+      "duration_sec": 234.39114600000903,
+      "attempts": 2,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:35:33.328951+00:00",
+          "timeout_sec": 720,
+          "status": "COMPLETE",
+          "duration_sec": 234.00847020884976,
+          "finished_at": "2026-09-14T13:39:27.336972+00:00"
+        },
+        {
+          "stage": "DIRECTOR_PLAN",
+          "key": "DIRECTOR_PLAN:submit:S01:0",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:39:27.337745+00:00",
+          "timeout_sec": 30,
+          "status": "COMPLETE",
+          "duration_sec": 0.3826757911592722,
+          "finished_at": "2026-09-14T13:39:27.721476+00:00"
+        }
+      ]
+    },
+    "QC": {
+      "duration_sec": 0.41692258324474096,
+      "attempts": 1,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "QC",
+          "key": "QC:S01:1",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:39:27.722769+00:00",
+          "timeout_sec": 60,
+          "status": "COMPLETE",
+          "duration_sec": 0.41692258324474096,
+          "finished_at": "2026-09-14T13:39:28.140169+00:00"
+        }
+      ]
+    },
+    "PERFORMANCE_JUDGE": {
+      "duration_sec": 364.9216668335721,
+      "attempts": 3,
+      "retry_count": 2,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "PERFORMANCE_JUDGE",
+          "key": "PERFORMANCE_JUDGE:review",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:39:28.657676+00:00",
+          "timeout_sec": 360,
+          "status": "ERROR",
+          "duration_sec": 129.67040716670454,
+          "finished_at": "2026-09-14T13:41:38.325677+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+        },
+        {
+          "stage": "PERFORMANCE_JUDGE",
+          "key": "PERFORMANCE_JUDGE:review",
+          "attempt": 2,
+          "retry_index": 1,
+          "started_at": "2026-09-14T13:41:38.326478+00:00",
+          "timeout_sec": 360,
+          "status": "ERROR",
+          "duration_sec": 109.10601908294484,
+          "finished_at": "2026-09-14T13:43:27.432669+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+        },
+        {
+          "stage": "PERFORMANCE_JUDGE",
+          "key": "PERFORMANCE_JUDGE:review",
+          "attempt": 3,
+          "retry_index": 2,
+          "started_at": "2026-09-14T13:43:27.433841+00:00",
+          "timeout_sec": 360,
+          "status": "ERROR",
+          "duration_sec": 126.14524058392271,
+          "finished_at": "2026-09-14T13:45:33.579404+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+        }
+      ]
+    },
+    "CINEMATOGRAPHY_JUDGE": {
+      "duration_sec": 241.90820270823315,
+      "attempts": 2,
+      "retry_count": 1,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "CINEMATOGRAPHY_JUDGE",
+          "key": "CINEMATOGRAPHY_JUDGE:review",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:39:28.657086+00:00",
+          "timeout_sec": 360,
+          "status": "ERROR",
+          "duration_sec": 126.2354758749716,
+          "finished_at": "2026-09-14T13:41:34.890072+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+        },
+        {
+          "stage": "CINEMATOGRAPHY_JUDGE",
+          "key": "CINEMATOGRAPHY_JUDGE:review",
+          "attempt": 2,
+          "retry_index": 1,
+          "started_at": "2026-09-14T13:41:34.890628+00:00",
+          "timeout_sec": 360,
+          "status": "COMPLETE",
+          "duration_sec": 115.67272683326155,
+          "finished_at": "2026-09-14T13:43:30.563014+00:00"
+        }
+      ]
+    },
+    "HUMAN_FEEL_JUDGE": {
+      "duration_sec": 240.45196958305314,
+      "attempts": 2,
+      "retry_count": 1,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": [
+        {
+          "stage": "HUMAN_FEEL_JUDGE",
+          "key": "HUMAN_FEEL_JUDGE:review",
+          "attempt": 1,
+          "retry_index": 0,
+          "started_at": "2026-09-14T13:39:28.658243+00:00",
+          "timeout_sec": 360,
+          "status": "ERROR",
+          "duration_sec": 124.16873712511733,
+          "finished_at": "2026-09-14T13:41:32.824518+00:00",
+          "error_kind": "MODEL_ERROR",
+          "error": "模型响应不满足原输出合同：硬规则必须引用实际方案内容，不能引用身份/时长元数据"
+        },
+        {
+          "stage": "HUMAN_FEEL_JUDGE",
+          "key": "HUMAN_FEEL_JUDGE:review",
+          "attempt": 2,
+          "retry_index": 1,
+          "started_at": "2026-09-14T13:41:32.825483+00:00",
+          "timeout_sec": 360,
+          "status": "COMPLETE",
+          "duration_sec": 116.28323245793581,
+          "finished_at": "2026-09-14T13:43:29.108539+00:00"
+        }
+      ]
+    },
+    "AGGREGATION": {
+      "duration_sec": 0,
+      "attempts": 0,
+      "retry_count": 0,
+      "checkpoint_reused": false,
+      "historical_duration_unknown": false,
+      "events": []
+    }
+  },
+  "retry_counts": {
+    "HUMAN_FEEL_JUDGE:review": 1,
+    "CINEMATOGRAPHY_JUDGE:review": 1,
+    "PERFORMANCE_JUDGE:review": 2
+  },
+  "infra_failure_counts": {
+    "HUMAN_FEEL_JUDGE:review": 1,
+    "CINEMATOGRAPHY_JUDGE:review": 1,
+    "PERFORMANCE_JUDGE:review": 3
+  },
+  "director_self_correction_counts": {}
+}

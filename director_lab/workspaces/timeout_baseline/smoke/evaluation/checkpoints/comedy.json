@@ -1,0 +1,141 @@
+{
+  "format_version": 2,
+  "binding": {
+    "case_hash": "85767049cd1613407e73d7e17337c88a80658afaaed066c30ac884a042ae2240",
+    "snapshot_hash": "a37a4ed9f5d2adde1b2da4ada5ae1134c0470a095a963510cc6f50814f6280de",
+    "judge_policy_hash": "b8901b2890d16cc2d6ed6edfa2a24ec8d7fd001e75c1ef47e32eba6cd0b88345",
+    "executor_identity": "28666fad3c62ace5e4e15ac1df915bb51db2e5ff27b35d479e1ff8c296465bec",
+    "director_instruction_hash": "58e867acd7eacf2eb99cb5a979f356f8a8a3de1f3b8bf208112f253a29bdbf53"
+  },
+  "events": [
+    {
+      "stage": "SCRIPT_ANALYSIS",
+      "key": "SCRIPT_ANALYSIS:prepared",
+      "status": "REUSED_CHECKPOINT",
+      "duration_sec": 0.0,
+      "historical_duration_unknown": true,
+      "at": "2026-09-13T06:56:38.959812+00:00"
+    },
+    {
+      "stage": "ASSET_GATE",
+      "key": "ASSET_GATE:project",
+      "status": "REUSED_CHECKPOINT",
+      "duration_sec": 0.0,
+      "historical_duration_unknown": true,
+      "at": "2026-09-13T06:56:38.961221+00:00"
+    },
+    {
+      "stage": "SEGMENTATION",
+      "key": "SEGMENTATION:mapped",
+      "status": "REUSED_CHECKPOINT",
+      "duration_sec": 0.0,
+      "historical_duration_unknown": true,
+      "at": "2026-09-13T06:56:38.961563+00:00"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:S01:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T06:56:38.963246+00:00",
+      "timeout_sec": 720,
+      "status": "COMPLETE",
+      "duration_sec": 189.77439429191872,
+      "finished_at": "2026-09-13T06:59:48.732324+00:00"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:submit:S01:0",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T06:59:48.732993+00:00",
+      "timeout_sec": 720,
+      "status": "ERROR",
+      "duration_sec": 0.2867437500972301,
+      "finished_at": "2026-09-13T06:59:49.020628+00:00",
+      "error_kind": "HARNESS_ERROR",
+      "error": "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 30, in <module>\n    if seg['director_plan']!=request['plan'] or seg['qc_report'] is not None:r.submit_plan(request['plan'],revision_reason=request.get('reason'))\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 207, in submit_plan\n    validate_plan(plan, segment, doc['state']['max_duration_sec'], AssetRegistry(doc['assets']), self._previous(doc), doc['spatial_truth'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/qc.py\", line 22, in validate_plan\n    raise ValueError('导演方案不能静默改变段落的戏剧目的或情绪曲线')\nValueError: 导演方案不能静默改变段落的戏剧目的或情绪曲线\n"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:S01:1",
+      "attempt": 1,
+      "retry_index": 0,
+      "started_at": "2026-09-13T06:59:49.024281+00:00",
+      "timeout_sec": 720,
+      "status": "ERROR",
+      "duration_sec": 16.7202298338525,
+      "finished_at": "2026-09-13T07:00:05.744425+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "隔离角色进程失败（exit=1, category=cli_failure）；没有评分"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:S01:1",
+      "attempt": 2,
+      "retry_index": 1,
+      "started_at": "2026-09-13T07:00:05.745728+00:00",
+      "timeout_sec": 720,
+      "status": "ERROR",
+      "duration_sec": 18.53460762510076,
+      "finished_at": "2026-09-13T07:00:24.280727+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "隔离角色进程失败（exit=1, category=cli_failure）；没有评分"
+    },
+    {
+      "stage": "DIRECTOR_PLAN",
+      "key": "DIRECTOR_PLAN:S01:1",
+      "attempt": 3,
+      "retry_index": 2,
+      "started_at": "2026-09-13T07:00:24.281871+00:00",
+      "timeout_sec": 720,
+      "status": "ERROR",
+      "duration_sec": 16.182131707901135,
+      "finished_at": "2026-09-13T07:00:40.464322+00:00",
+      "error_kind": "MODEL_ERROR",
+      "error": "隔离角色进程失败（exit=1, category=cli_failure）；没有评分"
+    }
+  ],
+  "outputs": {
+    "DIRECTOR_PLAN:S01:0": {
+      "file": "stage_outputs/comedy/DIRECTOR_PLAN_S01_0.json",
+      "sha256": "14b89e95fa2338a1aea5da09e8cd96e62f4c294fa64c3dbfcc3c4bd7295422ac"
+    }
+  },
+  "attempts": {
+    "DIRECTOR_PLAN:S01:0": 1,
+    "DIRECTOR_PLAN:submit:S01:0": 1,
+    "DIRECTOR_PLAN:S01:1": 3
+  },
+  "infra_failures": {
+    "DIRECTOR_PLAN:S01:1": 3
+  },
+  "last_failures": {
+    "DIRECTOR_PLAN:S01:1": "MODEL_ERROR"
+  },
+  "quality_revisions": {
+    "S01": 1
+  },
+  "execution_policy": {
+    "schema_version": 1,
+    "stage_timeouts_sec": {
+      "SCRIPT_ANALYSIS": 180,
+      "ASSET_GATE": 30,
+      "SEGMENTATION": 240,
+      "DIRECTOR_PLAN": 720,
+      "QC": 60,
+      "PERFORMANCE_JUDGE": 360,
+      "CINEMATOGRAPHY_JUDGE": 360,
+      "HUMAN_FEEL_JUDGE": 360,
+      "AGGREGATION": 30,
+      "SCREENWRITING": 180
+    },
+    "infra_retries_max": 2,
+    "baseline_case_workers": 3,
+    "skill_engineer_enabled": false,
+    "note": "仅执行层预算。首次调用加最多2次基础设施重试；跨resume累计，不得重置。导演/Judge规范和艺术阈值不改。"
+  },
+  "own_errors": {
+    "S01": "冻结运行时拒绝：Traceback (most recent call last):\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py\", line 30, in <module>\n    if seg['director_plan']!=request['plan'] or seg['qc_report'] is not None:r.submit_plan(request['plan'],revision_reason=request.get('reason'))\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py\", line 207, in submit_plan\n    validate_plan(plan, segment, doc['state']['max_duration_sec'], AssetRegistry(doc['assets']), self._previous(doc), doc['spatial_truth'])\n  File \"/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/qc.py\", line 22, in validate_plan\n    raise ValueError('导演方案不能静默改变段落的戏剧目的或情绪曲线')\nValueError: 导演方案不能静默改变段落的戏剧目的或情绪曲线\n"
+  }
+}

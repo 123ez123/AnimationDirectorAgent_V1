@@ -1,0 +1,228 @@
+{
+  "rules": [
+    {
+      "id": "A01",
+      "question": "角色是否有明确目标与潜台词？",
+      "source": "modules/09_QC_CHECKLIST.md:7",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "A02",
+      "question": "表情是否是变化过程，而非情绪标签？",
+      "source": "modules/09_QC_CHECKLIST.md:8",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "A03",
+      "question": "肢体是否有重心、预备、爆发与收势？",
+      "source": "modules/09_QC_CHECKLIST.md:9",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "A04",
+      "question": "不说话角色是否仍在表演？",
+      "source": "modules/09_QC_CHECKLIST.md:10",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "A05",
+      "question": "多人反应是否有时间差？",
+      "source": "modules/09_QC_CHECKLIST.md:11",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "A06",
+      "question": "是否避免“一句台词一个动作”？",
+      "source": "modules/09_QC_CHECKLIST.md:12",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "A07",
+      "question": "夸张是否来自真实情绪，而不是纯炫技？",
+      "source": "modules/09_QC_CHECKLIST.md:13",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "B01",
+      "question": "每镜是否有明确主观性 / 观察立场？",
+      "source": "modules/09_QC_CHECKLIST.md:17",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "B02",
+      "question": "是否存在连续大量平视、居中、标准正反打？",
+      "source": "modules/09_QC_CHECKLIST.md:18",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "B03",
+      "question": "POV / 荷兰角 / 极端机位是否有情绪动机？",
+      "source": "modules/09_QC_CHECKLIST.md:19",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "B04",
+      "question": "动作高潮是否仍被安全侧机位拍掉了冲击力？",
+      "source": "modules/09_QC_CHECKLIST.md:20",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "B05",
+      "question": "摄影机是否有有限视角，而非全知？",
+      "source": "modules/09_QC_CHECKLIST.md:21",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "B06",
+      "question": "是否允许必要的安静镜头，而非过度炫技？",
+      "source": "modules/09_QC_CHECKLIST.md:22",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "C01",
+      "question": "人物站位是否前后一致？",
+      "source": "modules/09_QC_CHECKLIST.md:26",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "C02",
+      "question": "左右关系是否稳定？",
+      "source": "modules/09_QC_CHECKLIST.md:27",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "C03",
+      "question": "视线是否正确？",
+      "source": "modules/09_QC_CHECKLIST.md:28",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "C04",
+      "question": "轴线是否合理？",
+      "source": "modules/09_QC_CHECKLIST.md:29",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "C05",
+      "question": "关键道具位置是否连续？",
+      "source": "modules/09_QC_CHECKLIST.md:30",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "C06",
+      "question": "场景背景是否有稳定锚点？",
+      "source": "modules/09_QC_CHECKLIST.md:31",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "C07",
+      "question": "角色服装 / 特殊状态是否连续？",
+      "source": "modules/09_QC_CHECKLIST.md:32",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "D01",
+      "question": "已有资产是否被严格引用？",
+      "source": "modules/09_QC_CHECKLIST.md:36",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "D02",
+      "question": "用户确认无资产的项目是否正确标记为模型生成？",
+      "source": "modules/09_QC_CHECKLIST.md:37",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "D03",
+      "question": "是否重复索取了已确认不存在的资产？若是，必须删除。",
+      "source": "modules/09_QC_CHECKLIST.md:38",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "E01",
+      "question": "是否有角色待机感？",
+      "source": "modules/09_QC_CHECKLIST.md:42",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "E02",
+      "question": "是否有多人同步反应？",
+      "source": "modules/09_QC_CHECKLIST.md:43",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "E03",
+      "question": "是否镜头平均、节奏机械？",
+      "source": "modules/09_QC_CHECKLIST.md:44",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "E04",
+      "question": "是否构图过度对称 / 海报化？",
+      "source": "modules/09_QC_CHECKLIST.md:45",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "E05",
+      "question": "是否动作太干净、没有惯性和修正？",
+      "source": "modules/09_QC_CHECKLIST.md:46",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "E06",
+      "question": "是否存在“为了丰富而丰富”的镜头技巧？",
+      "source": "modules/09_QC_CHECKLIST.md:47",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "E07",
+      "question": "如果交给传统动画导演看，这套处理是否成立？",
+      "source": "modules/09_QC_CHECKLIST.md:48",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "F01",
+      "question": "是否只保留台词、环境声、动作音效？",
+      "source": "modules/09_QC_CHECKLIST.md:52",
+      "mode": "evidence_review",
+      "critical": true
+    },
+    {
+      "id": "F02",
+      "question": "是否明确禁止 BGM / 配乐 / 音乐？",
+      "source": "modules/09_QC_CHECKLIST.md:53",
+      "mode": "evidence_review",
+      "critical": true
+    }
+  ]
+}

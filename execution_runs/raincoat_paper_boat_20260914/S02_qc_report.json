@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "plan_hash": "50078b3113e291e8d338566ce11a4ba9a97b147feda388693f241a3132ebcf07",
+  "reviewer": "导演自检：依据冻结 v1.0-engineered 的原 32 项 QC；非外部独立艺术评分。",
+  "items": [
+    {
+      "id": "HARD",
+      "passed": true,
+      "evidence": "Schema、资产、时长、时间轴、动机、连续性、声音硬校验通过"
+    },
+    {
+      "id": "A01",
+      "passed": true,
+      "evidence": "小兔目标是先挡风且不逼问，小熊目标是确认安全后才放船；两人的潜台词与行动分别写明。",
+      "source": "modules/09_QC_CHECKLIST.md:7"
+    },
+    {
+      "id": "A02",
+      "passed": true,
+      "evidence": "小熊从紧绷到眼睑略抬、压住笑意再安静；小兔从轻抿嘴到软化表情与安定眼神，均为过程。",
+      "source": "modules/09_QC_CHECKLIST.md:8"
+    },
+    {
+      "id": "A03",
+      "passed": true,
+      "evidence": "小兔有判断、半步、雨衣惯性和站稳；小熊有肩胛放松、屈膝、承重、卸重、手部回收。",
+      "source": "modules/09_QC_CHECKLIST.md:9"
+    },
+    {
+      "id": "A04",
+      "passed": true,
+      "evidence": "小熊全段无台词仍以抬眼、压笑与放船回应；小兔说完后仍以收住站姿和下移视线陪伴。",
+      "source": "modules/09_QC_CHECKLIST.md:10"
+    },
+    {
+      "id": "A05",
+      "passed": true,
+      "evidence": "小兔挡风后停约0.45秒才说，小熊再延后约0.55秒抬眼；纸船落下时小兔又更晚才移低视线。",
+      "source": "modules/09_QC_CHECKLIST.md:11"
+    },
+    {
+      "id": "A06",
+      "passed": true,
+      "evidence": "小兔一句台词发生在雨衣动作之后，且不配指点或伸手；小熊的完整回应落在台词之后。",
+      "source": "modules/09_QC_CHECKLIST.md:12"
+    },
+    {
+      "id": "A07",
+      "passed": true,
+      "evidence": "半步、轻声与压住的笑均由不侵入的关心和小熊尚未完全放松的真实情绪驱动。",
+      "source": "modules/09_QC_CHECKLIST.md:13"
+    },
+    {
+      "id": "B01",
+      "passed": true,
+      "evidence": "C1站在小熊有限观察，C2留在共享空间，C3偏向小熊松动；每镜有主观性、立场和动机。",
+      "source": "modules/09_QC_CHECKLIST.md:17"
+    },
+    {
+      "id": "B02",
+      "passed": true,
+      "evidence": "镜头依次为肩后偏侧中景、台阶齐高斜侧双人景、低机位偏侧中近景；没有正反打或连续居中。",
+      "source": "modules/09_QC_CHECKLIST.md:18"
+    },
+    {
+      "id": "B03",
+      "passed": true,
+      "evidence": "未使用POV、荷兰角或极端机位；低机位只为跟随纸船落台阶，并明确不做英雄仰拍。",
+      "source": "modules/09_QC_CHECKLIST.md:19"
+    },
+    {
+      "id": "B04",
+      "passed": true,
+      "evidence": "唯一动作落点是纸船轻放，C3以手、纸船和台阶的连续下倾承接，未用安全全景冲淡。",
+      "source": "modules/09_QC_CHECKLIST.md:20"
+    },
+    {
+      "id": "B05",
+      "passed": true,
+      "evidence": "C1以小熊肩和纸船遮挡让观众先从他看到雨衣，C2/C3也保留台阶和雨衣前景，不全知解释。",
+      "source": "modules/09_QC_CHECKLIST.md:21"
+    },
+    {
+      "id": "B06",
+      "passed": true,
+      "evidence": "雨衣停稳后留空白，纸船落定后再留0.4秒，不以运镜和新反应填满每一秒。",
+      "source": "modules/09_QC_CHECKLIST.md:22"
+    },
+    {
+      "id": "C01",
+      "passed": true,
+      "evidence": "S02 start逐字段接续S01 end；小兔仅记录前挪半步，小熊位置不换，所有动作有时间点。",
+      "source": "modules/09_QC_CHECKLIST.md:26"
+    },
+    {
+      "id": "C02",
+      "passed": true,
+      "evidence": "窗边小熊与门侧小兔的左右关系固定，摄像机仍在门内侧，场景锁禁止越轴。",
+      "source": "modules/09_QC_CHECKLIST.md:27"
+    },
+    {
+      "id": "C03",
+      "passed": true,
+      "evidence": "小熊先看雨衣和小兔再落到纸船，小兔从小熊侧脸到纸船，起止视线和变更时间均可回放。",
+      "source": "modules/09_QC_CHECKLIST.md:28"
+    },
+    {
+      "id": "C04",
+      "passed": true,
+      "evidence": "三镜都说明摄影机保持门内侧；没有绕到窗外或越过小熊—小兔连线。",
+      "source": "modules/09_QC_CHECKLIST.md:29"
+    },
+    {
+      "id": "C05",
+      "passed": true,
+      "evidence": "纸船仅在7.25秒从小熊双爪移至中间台阶；湿透、滴水、未入书包和书包位置均连续。",
+      "source": "modules/09_QC_CHECKLIST.md:30"
+    },
+    {
+      "id": "C06",
+      "passed": true,
+      "evidence": "门、窗、连续台阶、窗缝风及傍晚光线在S01终态和S02起止快照中一致。",
+      "source": "modules/09_QC_CHECKLIST.md:31"
+    },
+    {
+      "id": "C07",
+      "passed": true,
+      "evidence": "两人服装状态不变；雨衣只有前摆位置改变且已逐项记录，纸船湿状态持续。",
+      "source": "modules/09_QC_CHECKLIST.md:32"
+    },
+    {
+      "id": "D01",
+      "passed": true,
+      "evidence": "没有AVAILABLE图像或外部参考，方案没有伪造资产观察。",
+      "source": "modules/09_QC_CHECKLIST.md:36"
+    },
+    {
+      "id": "D02",
+      "passed": true,
+      "evidence": "S02使用的六项资产均沿用已确认的MODEL_GENERATED状态和对应生成约束。",
+      "source": "modules/09_QC_CHECKLIST.md:37"
+    },
+    {
+      "id": "D03",
+      "passed": true,
+      "evidence": "本段资产检查无pending且没有再次索取小熊、小兔、场景、纸船、书包或雨衣资产。",
+      "source": "modules/09_QC_CHECKLIST.md:38"
+    },
+    {
+      "id": "E01",
+      "passed": true,
+      "evidence": "小兔的挡风、说话后等待与小熊的延迟放船各自独立，任何一人都没有待机。",
+      "source": "modules/09_QC_CHECKLIST.md:42"
+    },
+    {
+      "id": "E02",
+      "passed": true,
+      "evidence": "小兔先行动后说，小熊更晚抬眼并放船；结尾小兔再晚于小熊看向纸船，不存在同步摆动作。",
+      "source": "modules/09_QC_CHECKLIST.md:43"
+    },
+    {
+      "id": "E03",
+      "passed": true,
+      "evidence": "2.35、2.55、2.6秒三段分别服务行动、话语空白与放船动作链，节拍不平均。",
+      "source": "modules/09_QC_CHECKLIST.md:44"
+    },
+    {
+      "id": "E04",
+      "passed": true,
+      "evidence": "空台阶、肩前景、雨衣边缘和纸船略偏小熊侧构成非对称关系，未摆成居中海报。",
+      "source": "modules/09_QC_CHECKLIST.md:45"
+    },
+    {
+      "id": "E05",
+      "passed": true,
+      "evidence": "雨衣有前摆惯性和settle；纸船有承重、卸重与手部悬停回收，避免干净的一步到位。",
+      "source": "modules/09_QC_CHECKLIST.md:46"
+    },
+    {
+      "id": "E06",
+      "passed": true,
+      "evidence": "肩后、台阶低视角和下倾都直接服务于“先挡风、后放船”的信息与动作，没有技巧配额。",
+      "source": "modules/09_QC_CHECKLIST.md:47"
+    },
+    {
+      "id": "E07",
+      "passed": true,
+      "evidence": "以先行动后说、延迟接受和物理位置变化处理关系，连续性和表演逻辑可由传统动画导演审阅。",
+      "source": "modules/09_QC_CHECKLIST.md:48"
+    },
+    {
+      "id": "F01",
+      "passed": true,
+      "evidence": "音频只列小兔台词、楼道风声、雨衣、纸船、水滴、衣料及台阶的必要声音。",
+      "source": "modules/09_QC_CHECKLIST.md:52"
+    },
+    {
+      "id": "F02",
+      "passed": true,
+      "evidence": "audio.bgm为FORBIDDEN，constraints同时明确禁止BGM、配乐和背景音乐。",
+      "source": "modules/09_QC_CHECKLIST.md:53"
+    }
+  ]
+}

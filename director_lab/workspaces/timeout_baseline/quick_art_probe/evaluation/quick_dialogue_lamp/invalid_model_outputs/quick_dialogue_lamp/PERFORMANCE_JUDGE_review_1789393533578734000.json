@@ -1,0 +1,113 @@
+{
+  "verdict": "PASS",
+  "scores": {
+    "performance": 4.4,
+    "expression_subtext": 4.6,
+    "cinematography": 4.3,
+    "timing": 4.2,
+    "human_feel": 4.6,
+    "continuity": 4.4
+  },
+  "ai_smell": 0,
+  "evidence": [
+    {
+      "dimension": "performance",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/action_chain",
+        "/segments/0/director_plan/performance/小鹿/weight_and_body",
+        "/segments/0/director_plan/performance/小浣熊/action_chain",
+        "/segments/0/director_plan/shots/0/action"
+      ],
+      "reason": "S01中抬手关灯、轻压纸请求、悬停、注意纸边及撤手均服务明确目标；腕部承接余势、肘部撤回与掌指吸收接触使动作有身体层次。两人的动作交叠而非轮流启动。局部不足是小鹿2秒已距按钮约一厘米，却继续接近至3秒后听见请求才停，剩余下压距离与减速过程不够明确，执行时容易提前悬停。"
+    },
+    {
+      "dimension": "expression_subtext",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/gaze_and_head",
+        "/segments/0/director_plan/performance/小鹿/expression_change",
+        "/segments/0/director_plan/performance/小浣熊/expression_change",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "小鹿始终不回看，先移眼确认纸边，再松眉撤手，最后限定时间，使关照与决定权同时可读。小浣熊保留等待神情，直到听完才放松，潜台词落实为接收信息后的变化。回应低声已有规定，但‘就’与‘十秒’的语气重心仍较开放，边界感主要依赖动作顺序承担。"
+    },
+    {
+      "dimension": "cinematography",
+      "refs": [
+        "/segments/0/director_plan/shots/0/framing",
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/framing",
+        "/segments/0/director_plan/shots/1/movement"
+      ],
+      "reason": "首镜把开关、两只手和自由纸角放在共同空间，直接呈现决定权与请求；待小鹿注意纸边才切近，切点服务注意转移。第二镜不追撤手，开关旁留下的空隙成为让步结果。扣分在于首镜同时容纳双人头肩及完整画稿，一厘米纸角变化的可辨性尚需构图验证；较紧第二镜又需兼顾脸、开关、纸角和右缘反应，画面承载偏满。"
+    },
+    {
+      "dimension": "timing",
+      "refs": [
+        "/segments/0/director_plan/timing",
+        "/segments/0/director_plan/performance/小鹿/action_chain",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "15秒内请求、等待、纸边触发、撤手、回应和延迟放松均有独立时间，8.5秒切镜没有截断因果，两句短台词时长充足。4.4至8秒的等待能积累决定压力，但它叠加此前极慢的最后一厘米接近，可能使准备关灯过早显得刻意；该局部动作速度需要进一步明确。未延伸倒计时，结束点成立。"
+    },
+    {
+      "dimension": "human_feel",
+      "refs": [
+        "/segments/0/director_plan/performance/小鹿/silent_reaction",
+        "/segments/0/director_plan/performance/小浣熊/silent_reaction",
+        "/segments/0/director_plan/performance/小浣熊/action_chain"
+      ],
+      "reason": "非说话者持续经历事件：小鹿用未落下的手维持未决定状态，小浣熊以压纸和等待目光维持请求，不追视、不提前庆祝。两人的反应由不同信息触发，没有可指认的同步、随机微动作或按字配动作模式，AI Smell为0。长等待主要由悬手和呼吸承载，可信度仍取决于执行中的张力保持；文字方案不能证明成片已实现。"
+    },
+    {
+      "dimension": "continuity",
+      "refs": [
+        "/segments/0/director_plan/continuity/start",
+        "/segments/0/director_plan/continuity/changes",
+        "/segments/0/director_plan/continuity/end",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "全文仅S01，无跨段衔接可检验。起始未压纸、2.4秒右手接触、8秒自由角掀起、10.2秒回落及结束持续压纸均能对应；小鹿先移眼后撤手，台灯持续亮着，机位保持同侧。局部记录精度不足：状态表从2秒至撤手前沿用距开关约一厘米的状态，而表演写明2秒后仍继续接近，未区分到达位置与最终悬停位置。该差异不破坏主要剧情与空间关系。"
+    }
+  ],
+  "failures": [],
+  "hard_checks": {
+    "story_integrity": "PASS",
+    "motivated_camera": "PASS",
+    "no_technique_quotas": "PASS"
+  },
+  "hard_evidence": [
+    {
+      "check": "story_integrity",
+      "refs": [
+        "/script",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/1/action",
+        "/segments/0/director_plan/audio/dialogue"
+      ],
+      "reason": "保留关灯意图、轻压画稿、两句原台词以及不看对方、先见纸边再收手回应的顺序。新增的纸角轻落与请求者卸力不改变事件结果，结尾没有擅自关灯或增加画稿故事。"
+    },
+    {
+      "check": "motivated_camera",
+      "refs": [
+        "/segments/0/director_plan/shots/0/composition",
+        "/segments/0/director_plan/shots/0/action",
+        "/segments/0/director_plan/shots/0/cut_reason",
+        "/segments/0/director_plan/shots/1/action"
+      ],
+      "reason": "共同画面让观众看清谁控制开关及谁在请求；切近发生于小鹿已经注意纸边之后，随后观察确认、撤手和限定回应，信息揭示与人物决定同步，摄影具有具体戏剧动机。"
+    },
+    {
+      "check": "no_technique_quotas",
+      "refs": [
+        "/segments/0/director_plan/shots/0/movement",
+        "/segments/0/director_plan/shots/1/movement",
+        "/segments/0/director_plan/timing",
+        "/segments/0/director_plan/performance/小鹿/silent_reaction"
+      ],
+      "reason": "两镜固定，时长分别承载请求悬置与选择落定；没有按对白轮换镜头，也没有为填满停顿追加手势。静止、切镜和反应延迟均对应当前事件，未发现技巧数量配额代替设计。"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "assets": [
+    {
+      "asset_id": "阿豆",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "小芽",
+      "category": "character",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "咖啡馆",
+      "category": "scene",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "Blocking",
+      "category": "blocking",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "style",
+      "category": "style",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": false
+    },
+    {
+      "asset_id": "茶杯",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "托盘",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "小勺",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    },
+    {
+      "asset_id": "账本",
+      "category": "prop",
+      "status": "UNKNOWN",
+      "path_or_ref": null,
+      "notes": null,
+      "user_confirmed_missing": false,
+      "image_paths": [],
+      "image_hashes": {},
+      "visual_review": null,
+      "generation_constraints": [],
+      "critical": true
+    }
+  ]
+}

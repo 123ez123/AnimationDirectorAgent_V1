@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "failure_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "event": {
+      "enum": [
+        "HUMAN_ISSUE_REPORTED",
+        "HUMAN_CHANGE_RECORDED",
+        "REVISION_ATTACHED",
+        "RULE_CANDIDATE_CREATED"
+      ]
+    },
+    "at": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "actor_kind": {
+      "enum": [
+        "HUMAN",
+        "SYNTHETIC_TEST"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "event_id",
+    "failure_id",
+    "event",
+    "at",
+    "actor",
+    "actor_kind",
+    "payload"
+  ]
+}

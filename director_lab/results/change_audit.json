@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-09-13T06:14:26.057594+00:00",
+  "original_engineered_file_count": 92,
+  "all_original_engineered_files_unchanged": true,
+  "original_frozen_archive_sha256": "2029ab1a49c6e3b06484ed4a477dde7f26f39d7708c965d44e41a87a9eb6fbc9",
+  "original_modules_unchanged": 11,
+  "actual_dialogue_state": "WAIT_USER_APPROVAL",
+  "actual_dialogue_current_segment": 1,
+  "actual_dialogue_has_final_prompt": false,
+  "lab_active_version": "v1_0_engineered",
+  "lab_merged_candidate_count": 0
+}

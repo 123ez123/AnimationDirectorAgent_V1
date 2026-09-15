@@ -1,0 +1,311 @@
+{
+  "format_version": 1,
+  "revision": 12,
+  "state": {
+    "project_id": "eval_comedy",
+    "state": "PROJECT_ASSET_DECISION",
+    "current_segment": null,
+    "approved_segments": [],
+    "max_duration_sec": 15,
+    "notes": ""
+  },
+  "script": "咖啡馆打烊。阿豆是圆身浣熊店员，小芽是瘦长兔子店员。小芽站在柜台右端核对账本。阿豆在左端想展示自己能安静收杯，他先用眼神量好一叠茶杯，抬起手，屏住呼吸。阿豆：听，没声音。最上面的杯子轻碰一声，阿豆的笑停在半边脸上。他用下巴接住滑下的杯，小芽先抬耳朵，晚一点才转眼。阿豆保持胜利的笑，膝盖却越弯越低。小芽把托盘推到他下面。阿豆终于放下杯子，轻轻吐气，托盘上那把小勺落下一声。他和小芽都不立刻说话，小芽只把账本向自己胸前收了一点。\n",
+  "understanding": {
+    "summary": "自信展示经小失误变为体面崩塌",
+    "story_goal_and_conflict": [
+      "自信展示经小失误变为体面崩塌",
+      "一个完整 setup → hold → payoff → reaction；夸张来自阿豆的面子，不把所有人做成同步惊讶。"
+    ],
+    "relationships_and_subtext": [
+      "阿豆想表现能干，笑与膝盖弯下暴露相反信息。",
+      "小芽不拆台，用推托盘接住阿豆的体面。"
+    ],
+    "emotion_curve": [
+      "装镇定 → 尴尬收住"
+    ],
+    "beats": [
+      "自信展示经小失误变为体面崩塌"
+    ],
+    "camera_opportunities": [
+      "保持全身轮廓看膝盖与下巴的错位，不用切镜藏笑点。"
+    ],
+    "continuity_risks": [
+      "咖啡馆背景锚点、人物左右、轴线、道具所在手不能漂移。",
+      "后续段只接已完成段结束快照；不得继承未发生的走位。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 15,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "阿豆",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "阿豆：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "小芽",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "小芽：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "咖啡馆",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "咖啡馆：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "Blocking",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "茶杯",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "茶杯：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "托盘",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "托盘：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "小勺",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "小勺：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "账本",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": null,
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "账本：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+        ],
+        "critical": true
+      }
+    ]
+  },
+  "segments": [],
+  "history": [
+    {
+      "at": "2026-09-13T04:47:05.851006+00:00",
+      "action": "create",
+      "profile": 15
+    },
+    {
+      "at": "2026-09-13T04:47:05.957607+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.010723+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T04:47:06.013627+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-13T05:15:27.183807+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "阿豆",
+      "user_text": "让模型生成",
+      "constraints": [
+        "阿豆：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.188834+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "小芽",
+      "user_text": "让模型生成",
+      "constraints": [
+        "小芽：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.193990+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "咖啡馆",
+      "user_text": "让模型生成",
+      "constraints": [
+        "咖啡馆：按原剧本门、桌、通道与当前段空间锁定生成；人类可交互尺度；既定商业动画风格。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.199196+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "Blocking",
+      "user_text": "让模型生成",
+      "constraints": [
+        "本轮无机位图；空间仅按当前方案明确文字与已确认场景约束，不能声称审阅图片。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.204494+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style",
+      "user_text": "让模型生成",
+      "constraints": [
+        "商业动画风格：身份、比例和材质稳定；夸张来自真实情绪，不随机添加设计。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.209852+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "茶杯",
+      "user_text": "让模型生成",
+      "constraints": [
+        "茶杯：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.215298+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "托盘",
+      "user_text": "让模型生成",
+      "constraints": [
+        "托盘：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.221240+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "小勺",
+      "user_text": "让模型生成",
+      "constraints": [
+        "小勺：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    },
+    {
+      "at": "2026-09-13T05:15:27.226874+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "账本",
+      "user_text": "让模型生成",
+      "constraints": [
+        "账本：仅按原剧本身份/功能生成；位置、所在手和尺度在当前段明确；保持既定商业动画风格，不新增角色或随意换装。"
+      ]
+    }
+  ],
+  "spatial_truth": []
+}

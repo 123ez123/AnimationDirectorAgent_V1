@@ -1,0 +1,18 @@
+[
+  {
+    "segment_id": "S01",
+    "estimated_duration_sec": 12,
+    "dramatic_goal": "从平静转为警惕",
+    "emotion_curve": [
+      "平静",
+      "警惕"
+    ],
+    "start_content": "小林在码头听见木箱后异响。",
+    "end_content": "小林后退一步，稳住重心。",
+    "required_assets": [
+      "hero",
+      "dock"
+    ],
+    "complexity_notes": "一个反应 Beat；两镜；无复杂多人调度。"
+  }
+]

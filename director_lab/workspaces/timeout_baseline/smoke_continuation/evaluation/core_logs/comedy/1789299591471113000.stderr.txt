@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py", line 30, in <module>
+    if seg['director_plan']!=request['plan'] or seg['qc_report'] is not None:r.submit_plan(request['plan'],revision_reason=request.get('reason'))
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py", line 207, in submit_plan
+    validate_plan(plan, segment, doc['state']['max_duration_sec'], AssetRegistry(doc['assets']), self._previous(doc), doc['spatial_truth'])
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/qc.py", line 28, in validate_plan
+    validate_continuity(plan, duration, previous_end, spatial_truth)
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/validators.py", line 124, in validate_continuity
+    raise ValueError('连续性变更的起点不匹配或没有实际变化')
+ValueError: 连续性变更的起点不匹配或没有实际变化

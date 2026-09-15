@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-09-13T11:36:13.964698+00:00",
+  "authorization": "用户明确回复继续",
+  "previous_attempt_terminal_status": "INFRA_FAIL",
+  "previous_checkpoint_not_reset": true,
+  "same_script_assets_mapping_reused": true,
+  "observed_current_account_usage_percent": 2,
+  "reason": "额度限制后的明确人工续跑；自动resume本身不会重置失败次数"
+}

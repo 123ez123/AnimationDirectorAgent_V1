@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/frozen_worker.py", line 25, in <module>
+    if store.load(project)['state']['state']=='SEGMENT_SCRIPT':r.map_segments(request['mapping'])
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/runtime.py", line 164, in map_segments
+    doc['segments'] = make_segments(mapping, doc['state']['max_duration_sec'], registry, doc['script'])
+  File "/Users/ez/动画提示词agent/AnimationDirectorAgent_V1/director_lab/workspaces/timeout_baseline/versions/v1_0_engineered/AnimationDirectorAgent_V1/agent_core/segment_manager.py", line 31, in make_segments
+    raise ValueError('段落地图必须按原剧本顺序连续覆盖，不能漏掉、重叠或倒置剧情')
+ValueError: 段落地图必须按原剧本顺序连续覆盖，不能漏掉、重叠或倒置剧情

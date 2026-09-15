@@ -1,0 +1,1536 @@
+{
+  "format_version": 1,
+  "revision": 19,
+  "state": {
+    "project_id": "lab_quick_comedy_jar",
+    "state": "PROJECT_COMPLETE",
+    "current_segment": 1,
+    "approved_segments": [
+      1
+    ],
+    "max_duration_sec": 15,
+    "notes": ""
+  },
+  "script": "【厨房】小熊踮脚把最后一块饼干塞进高处的玻璃罐，罐盖却发出一声脆响。他立刻僵住，先用两只爪子抱住罐子，再慢慢把耳朵压低；确认没人听见后，他刚露出一点得意，罐里的一块饼干滑下来，轻轻碰响。",
+  "understanding": {
+    "summary": "小熊试图悄悄把最后一块饼干放进高处玻璃罐，却被两次细小声响打断自信；笑点来自他竭力控制动静，而罐内饼干偏在他刚放松时再次出声。",
+    "story_goal_and_conflict": [
+      "显性目标是把最后一块饼干塞进高处玻璃罐，并避免引起注意；核心冲突是小熊的谨慎控制与罐盖、饼干不可完全控制的声响之间的对抗。",
+      "剧本未说明他为何藏放饼干、担心谁听见，也未确认有人在场；不补写偷吃、家长追责或被发现的结局。"
+    ],
+    "relationships_and_subtext": [
+      "唯一明确出场者是小熊。他对潜在听者保持戒备，但潜在听者的身份、位置和权力关系均未交代。",
+      "抱紧罐子、压低耳朵表现出他想缩小自身存在感的心理，潜台词是‘别被听见’；刚露出的得意则是‘我成功瞒过去了’。",
+      "‘确认没人听见’体现小熊自身的判断，不等于叙事已证明周围无人；末尾轻响动摇了这份刚建立的安全感。"
+    ],
+    "emotion_curve": [
+      "踮脚放饼干：专注、谨慎，身体够高处的困难带来轻微紧张。",
+      "罐盖脆响：紧张骤升，动作立即冻结。",
+      "双爪抱罐后慢慢压耳：从本能补救转入持续戒备，形成等待与停顿。",
+      "确认无人察觉：警惕松动，得意只刚刚浮现。",
+      "饼干滑落轻响：以更小的声音打断放松，形成喜剧反转；剧本到此结束，不追加反应或追责。"
+    ],
+    "beats": [
+      "建立任务与身体条件：小熊踮脚，将最后一块饼干塞入高处玻璃罐。",
+      "首次意外：罐盖发出脆响，小熊立刻僵住。",
+      "补救与收缩：先双爪抱住罐子，再慢慢压低耳朵。",
+      "短暂误判安全：确认没人听见后，刚露出一点得意。",
+      "末尾反转：罐里一块饼干滑下来，轻轻碰响；不认定它就是最后放入的那块。"
+    ],
+    "camera_opportunities": [
+      "客观观察有助于读清小熊够高处的身体困难，以及抱罐、压耳的先后关系；此处仅标记观察重点，不指定镜头。",
+      "等待是否有人听见时，可考虑贴近小熊感受的有限视角，保留听者是否存在的不确定性，不建立剧本没有交代的旁观者。",
+      "得意初露至第二次轻响之间存在安静停顿与信息延迟的喜剧机会；是否展示饼干滑动，留待资产确认后的设计阶段决定。"
+    ],
+    "continuity_risks": [
+      "高处玻璃罐的支撑面、相对小熊的高度及小熊脚下条件未明确；不得擅自假定有凳子或梯子。",
+      "需保持放入饼干、罐盖响、僵住、双爪抱罐、慢慢压耳的动作顺序；罐盖如何接触发声及最终开合状态尚待明确。",
+      "抱罐不必然代表把罐子搬离原位；罐子是否离开支撑面、双爪接触位置及踮脚状态的延续需要后续统一。",
+      "玻璃罐的透明程度、罐内饼干数量与堆叠关系应支持一次合理滑落，不能使饼干凭空增减或穿透罐壁。",
+      "厨房门窗、出入口与潜在声源方向尚无空间事实，不预设小熊看向某个明确人物或门口。",
+      "两次声音应保持罐盖脆响与饼干轻碰的来源和强弱区别；无台词依据，不添加对白或BGM。"
+    ]
+  },
+  "config": {
+    "agent_name": "AnimationDirectorAgent",
+    "version": "1.0.0",
+    "language": "zh-CN",
+    "video_model": "Seedance",
+    "max_duration_sec": 15,
+    "supported_duration_profiles_sec": [
+      15,
+      30
+    ],
+    "performance_style": "broad_commercial_animation",
+    "performance_reference": "Pixar/DreamWorks-style broad acting with grounded emotional logic",
+    "require_asset_gate": true,
+    "require_segment_asset_check": true,
+    "require_user_approval_before_prompt": true,
+    "forbid_bgm": true,
+    "prefer_dramatic_beat_segmentation": true,
+    "prevent_reasking_confirmed_missing_assets": true,
+    "qc_required_before_plan_delivery": true,
+    "structured_seedance_prompt": true
+  },
+  "assets": {
+    "assets": [
+      {
+        "asset_id": "character_bear",
+        "category": "character",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供已有小熊设定图或多角度图；若没有可直接说明。需确认体型、年龄感、毛色、服装及爪子和耳朵的可表演特征。当前未提供图片，未作视觉审阅。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "character_bear：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "scene_kitchen",
+        "category": "scene",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供已有厨房总览、方向图或场景母图；若没有可直接说明。重点是高处罐子的支撑位置、周围操作空间和小熊能够够到的高度关系。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_glass_jar_and_lid",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供已有玻璃罐及罐盖参考；若没有可直接说明。罐体尺度、透明度、罐口及盖子结构会影响塞饼干、抱罐与脆响的合理性。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_glass_jar_and_lid：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "prop_cookies",
+        "category": "prop",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请提供已有饼干参考；若没有可直接说明。需与罐口尺度和罐内堆叠相容，并支持末尾一块饼干滑落轻碰的剧情。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "prop_cookies：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": true
+      },
+      {
+        "asset_id": "blocking_kitchen",
+        "category": "blocking",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "若已有机位图、Blocking或Blender Clay Render，请一并提供；没有可直接说明。用户尚未声明会提供，此项目前不独立阻塞；若提供，将用于锁定人物、罐子、支撑面及空间轴线。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "style_reference",
+        "category": "style",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "请说明是否已有风格参考、Style Bible或风格LoRA说明；没有可直接说明。商业动画强表演是表演方向，不据此假定已有具体美术资产。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      },
+      {
+        "asset_id": "kitchen_decoration",
+        "category": "other",
+        "status": "MODEL_GENERATED",
+        "path_or_ref": null,
+        "notes": "非剧情性厨房装饰若已有可随场景提供，缺失不阻塞。剧本没有特殊状态、怪物或车辆需求，不额外索取对应资产。",
+        "user_confirmed_missing": true,
+        "image_paths": [],
+        "image_hashes": {},
+        "visual_review": null,
+        "generation_constraints": [
+          "kitchen_decoration：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "critical": false
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segment_id": "S01",
+      "estimated_duration_sec": 15,
+      "dramatic_goal": "保留放饼干、意外出声、僵住补救、误判安全到再次轻响的完整喜剧单元；以第二次声响打断刚浮现的得意，止于原剧本结尾。",
+      "emotion_curve": [
+        "踮脚放饼干：专注谨慎",
+        "罐盖脆响：骤然紧张，立刻僵住",
+        "双爪抱罐后慢慢压耳：补救转为屏息戒备",
+        "确认没人听见：放松，得意刚露",
+        "饼干滑落轻响：刚建立的安全感被打断"
+      ],
+      "start_content": "【厨房】小熊踮脚把最后一块饼干塞进高处的玻璃罐，",
+      "end_content": "罐里的一块饼干滑下来，轻轻碰响。",
+      "required_assets": [
+        "character_bear",
+        "scene_kitchen",
+        "prop_glass_jar_and_lid",
+        "prop_cookies",
+        "blocking_kitchen",
+        "style_reference"
+      ],
+      "complexity_notes": "采用本次15秒配置，一段连续覆盖完整剧本。单角色、单场景、局部动作链，可在15秒内保留慢慢压耳与确认无人察觉的停顿，铺垫和反转不拆开。必须保持僵住、双爪抱罐、慢慢压耳、刚露得意、饼干滑落轻响的先后关系，不追加末尾反应。存在贴近小熊戒备感的有限视角机会，具体机位留待导演设计。所需资产均已确认MODEL_GENERATED，无图片待审阅，不重复索取；支撑面高度、罐盖状态和饼干堆叠在后续设计中统一，不预设凳梯或其他在场者。两次物件声保持来源与强弱区别，无对白、无BGM。",
+      "asset_gate_passed": true,
+      "director_plan_approved": true,
+      "seedance_prompt_generated": true,
+      "plan_revision": 1,
+      "script_span": "【厨房】小熊踮脚把最后一块饼干塞进高处的玻璃罐，罐盖却发出一声脆响。他立刻僵住，先用两只爪子抱住罐子，再慢慢把耳朵压低；确认没人听见后，他刚露出一点得意，罐里的一块饼干滑下来，轻轻碰响。",
+      "asset_snapshot": {
+        "assets": [
+          {
+            "asset_id": "character_bear",
+            "category": "character",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有小熊设定图或多角度图；若没有可直接说明。需确认体型、年龄感、毛色、服装及爪子和耳朵的可表演特征。当前未提供图片，未作视觉审阅。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "character_bear：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "scene_kitchen",
+            "category": "scene",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有厨房总览、方向图或场景母图；若没有可直接说明。重点是高处罐子的支撑位置、周围操作空间和小熊能够够到的高度关系。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_glass_jar_and_lid",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有玻璃罐及罐盖参考；若没有可直接说明。罐体尺度、透明度、罐口及盖子结构会影响塞饼干、抱罐与脆响的合理性。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_glass_jar_and_lid：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "prop_cookies",
+            "category": "prop",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请提供已有饼干参考；若没有可直接说明。需与罐口尺度和罐内堆叠相容，并支持末尾一块饼干滑落轻碰的剧情。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "prop_cookies：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": true
+          },
+          {
+            "asset_id": "blocking_kitchen",
+            "category": "blocking",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "若已有机位图、Blocking或Blender Clay Render，请一并提供；没有可直接说明。用户尚未声明会提供，此项目前不独立阻塞；若提供，将用于锁定人物、罐子、支撑面及空间轴线。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          },
+          {
+            "asset_id": "style_reference",
+            "category": "style",
+            "status": "MODEL_GENERATED",
+            "path_or_ref": null,
+            "notes": "请说明是否已有风格参考、Style Bible或风格LoRA说明；没有可直接说明。商业动画强表演是表演方向，不据此假定已有具体美术资产。",
+            "user_confirmed_missing": true,
+            "image_paths": [],
+            "image_hashes": {},
+            "visual_review": null,
+            "generation_constraints": [
+              "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+            ],
+            "critical": false
+          }
+        ]
+      },
+      "director_plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "保留放饼干、意外出声、僵住补救、误判安全到再次轻响的完整喜剧单元；以第二次声响打断刚浮现的得意，止于原剧本结尾。",
+        "emotion_curve": [
+          "踮脚放饼干：专注谨慎",
+          "罐盖脆响：骤然紧张，立刻僵住",
+          "双爪抱罐后慢慢压耳：补救转为屏息戒备",
+          "确认没人听见：放松，得意刚露",
+          "饼干滑落轻响：刚建立的安全感被打断"
+        ],
+        "subtext": {
+          "小熊": "别出声，别让谁注意到我；沉默让他误以为已经成功。潜在听者不具象化，不补写藏饼干的原因。"
+        },
+        "performance": {
+          "小熊": {
+            "goal": "踮脚把最后一块饼干放进高处玻璃罐，尽量不引起注意。",
+            "subtext": "身体越努力控制，越暴露他害怕被听见；最后那一点得意来自自以为安全。",
+            "emotion_curve": [
+              "抿嘴专注够罐口",
+              "盖响后目光钉住、嘴角绷紧",
+              "抱罐压耳，等待动静",
+              "眼睑稍松，单侧嘴角刚翘起便被轻响打断"
+            ],
+            "action_chain": "开场已踮脚，左爪托起玻璃盖，右爪把饼干沿罐内壁缓缓送下，2.2秒松指。右爪退出，左爪降低罐盖，3.2秒盖沿碰罐口发出脆响。身体立即僵住，盖子已落稳；短暂停住后，双爪从罐口两侧下移，5秒抱住罐身。抱稳后才开始缓慢压耳，8.5秒压低到位。继续静听，12.8秒才放出极轻的一口气，13.5秒得意刚浮现。14.4秒罐内原有的一块斜靠饼干失去摩擦支撑，滑至15秒轻碰罐壁；在声音落点结束，不追加小熊反应。",
+            "weight_and_body": "前脚掌承重，脚跟始终抬起；胸口靠近高台边缘但不倚上台面，膝盖保留微屈。放饼干前肩膀先延伸，右肘随后打开。脆响时主动动作骤停，仅允许毛尖和腹部极小的惯性收束。抱罐时肩肘内收、指腹逐渐贴实，以吸收紧张，罐底始终留在台面。等待时保留微弱呼吸，不安排挪脚或重复手势。",
+            "gaze_and_head": "先盯右爪与罐口的间隙；盖响时眼睛立即停在盖沿，头不抢先转动。双爪抱稳、耳朵压低后，眼睛向画面左侧未展示空间轻移，头只迟半拍偏转少许，再静听；没有回应才把视线收回罐子，不暗示那里存在某个具体人物或门。",
+            "expression_change": "眉间微收、嘴唇抿住开始；脆响使上眼睑迅速提起、嘴角绷直，随后眉梢下压。压耳阶段下颌保持收住，不做第二次瞪眼。沉默持续后眉间逐渐松开，眼睑稍落，单侧嘴角仅刚翘起；末尾轻响时保持这个尚未完成的表情并结束。",
+            "silent_reaction": "全段无台词。小熊用停止呼吸的短暂停顿、压耳及迟来的呼气表现倾听；无人回应只代表他的安全判断，不插入空厨房或旁观者反应。",
+            "reaction_delay_sec": 0.08
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "SH01",
+            "start_sec": 0,
+            "end_sec": 6,
+            "purpose": "建立够高处的困难，完整看清放入、盖响、僵住和双爪抱罐的因果。",
+            "subjectivity": "objective",
+            "emotional_alignment": "贴近小熊小心翼翼的努力，不嘲笑他的身体困难。",
+            "viewer_experience": "先看懂他如何够到罐口，再因突兀的盖响和身体冻结感到紧张。",
+            "framing": "三分之四侧前方全身中远景，包含前脚掌、双爪、完整罐子和台面。",
+            "camera": "位于小熊与罐子连线的厨房开敞侧，镜头高度约小熊胸口，轻微仰看；保持台面上方罐口和手部可读。",
+            "composition": "小熊在左侧，玻璃罐在右上方；台面横线显出高度压力，头顶留出罐盖抬起空间。",
+            "movement": "固定机位，让伸展与骤停产生节奏；不追着每只爪子调整。",
+            "foreground": "画面右下保留少量台面前沿，不遮脚掌、罐底或抱罐接触点。",
+            "action": "0至2.2秒右爪把最后一块饼干轻放进罐，左爪托盖；2.2至3.2秒右爪退离、左爪放盖，盖沿意外脆响。小熊在约0.08秒内僵住，停至3.8秒。随后双爪下移，5秒贴实罐身两侧；罐子未被提起。5.6秒开始缓缓压耳，动作延续到下一镜。",
+            "cut_reason": "6秒双爪已经抱稳，耳朵刚开始压低；切近去读持续戒备，保留同一压耳动作接续。",
+            "motivation": "先让脚下承重和罐子支撑关系清楚，观众才能理解冻结时他处在多么难维持的位置。",
+            "fov": "约45度水平视场，避免夸大爪子与罐口尺度。"
+          },
+          {
+            "shot_id": "SH02",
+            "start_sec": 6,
+            "end_sec": 15,
+            "purpose": "让戒备停顿转为短暂自信，并在同一画面内由第二声打断。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "与小熊一起等待未知回应，只获得他所在位置能接收的信息。",
+            "viewer_experience": "先读耳朵和眼神，再在安静中放松；末尾轻响让观众发现安全感来得太早。",
+            "framing": "同侧三分之四近景，左半是小熊脸与耳朵，右半保留完整罐身、盖子、双爪和一小段台面。",
+            "camera": "沿第一镜观察方向靠近、略升到小熊眼睛附近，保持小熊左、罐子右；不跨人物与罐子的轴线。",
+            "composition": "小熊脸偏左，左侧留少量视线余地；罐内斜靠的饼干在右侧可辨，但不居中强调。",
+            "movement": "全镜静止；不因视线游移摇向画外，不在滑落前推近饼干。",
+            "foreground": "台面前沿轻微切边；玻璃反光只在边缘，不遮挡饼干滑落路径。",
+            "action": "6秒衔接压耳动作，8.5秒压低到位；随后眼睛移向画面左侧未知空间，头稍迟跟随少许。停留静听，12.8秒轻呼气并将眼神收回罐子，13.5秒嘴角刚翘起。罐内一块原有斜靠饼干从14.4秒缓慢滑下，在15秒轻碰同侧罐壁；双爪始终抱罐，罐盖不动，声音落点即结束。",
+            "cut_reason": "末尾不再切镜；第二次轻响完成反转，直接结束本段，不追加被发现或受惊动作。",
+            "motivation": "把等待和微小得意留在同一张脸上，观众不被提前展示滑落特写提醒，轻响才有打断作用。",
+            "fov": "约32度水平视场；脸与罐内饼干均保持足够清晰。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "小熊": {
+                "identity": "浅棕毛幼熊，圆耳、短鼻、宽爪，无服装，无伤污",
+                "position": "台前偏左，面向画面右侧玻璃罐，双脚前掌着地踮起，罐底约与肩齐高",
+                "hands": "左爪托起罐盖，右爪持最后一块饼干在罐口上方",
+                "ears": "自然竖起",
+                "expression": "抿嘴专注，视线落在罐口"
+              }
+            },
+            "scene": {
+              "layout": "厨房高台靠后墙，罐子位于台面前缘内侧一掌宽，台前地面无凳梯",
+              "anchors": "台面下方一条竖直柜缝对齐罐子右侧，后墙为浅色方砖"
+            },
+            "props": {
+              "jar": "透明宽口玻璃罐，高约小熊头高，罐口容一只爪子通过；罐底固定在高台上",
+              "lid": "玻璃盖被左爪托在罐口上方",
+              "cookies": "罐内三块：底部两块平放，第三块斜靠右内壁；右爪另持最后一块，共四块"
+            },
+            "axis": "小熊到罐子的连线为轴，两镜均在厨房开敞侧，小熊画面左、罐子画面右",
+            "lighting": "画外左上方柔和日光，方向与亮度全段恒定"
+          },
+          "end": {
+            "characters": {
+              "小熊": {
+                "identity": "浅棕毛幼熊，圆耳、短鼻、宽爪，无服装，无伤污",
+                "position": "台前偏左，面向画面右侧玻璃罐，双脚前掌着地踮起，罐底约与肩齐高",
+                "hands": "双爪贴实罐身两侧，罐底未离台面",
+                "ears": "缓慢压低后保持",
+                "expression": "视线回罐，眼睑稍松，单侧嘴角刚翘起；未追加轻响后的反应"
+              }
+            },
+            "scene": {
+              "layout": "厨房高台靠后墙，罐子位于台面前缘内侧一掌宽，台前地面无凳梯",
+              "anchors": "台面下方一条竖直柜缝对齐罐子右侧，后墙为浅色方砖"
+            },
+            "props": {
+              "jar": "透明宽口玻璃罐，高约小熊头高，罐口容一只爪子通过；罐底固定在高台上",
+              "lid": "玻璃盖正放罐口，保持闭合",
+              "cookies": "四块均在罐内：底部两块平放，最后放入的一块靠左平稳落置，原斜靠右内壁的一块滑低并轻碰右罐壁"
+            },
+            "axis": "小熊到罐子的连线为轴，两镜均在厨房开敞侧，小熊画面左、罐子画面右",
+            "lighting": "画外左上方柔和日光，方向与亮度全段恒定"
+          },
+          "changes": [
+            {
+              "path": "props.cookies",
+              "before": "罐内三块：底部两块平放，第三块斜靠右内壁；右爪另持最后一块，共四块",
+              "after": "四块均在罐内：底部两块平放，新放入的一块靠左平稳落置，第三块仍斜靠右内壁",
+              "at_sec": 2.2,
+              "shot_id": "SH01",
+              "reason": "右爪沿左内壁送入并松指，不碰动原有右侧饼干。"
+            },
+            {
+              "path": "characters.小熊.hands",
+              "before": "左爪托起罐盖，右爪持最后一块饼干在罐口上方",
+              "after": "左爪托盖，右爪已松开饼干并开始退出罐口",
+              "at_sec": 2.2,
+              "shot_id": "SH01",
+              "reason": "放入完成，右爪先退出以免被盖夹住。"
+            },
+            {
+              "path": "props.lid",
+              "before": "玻璃盖被左爪托在罐口上方",
+              "after": "玻璃盖正放罐口，保持闭合",
+              "at_sec": 3.2,
+              "shot_id": "SH01",
+              "reason": "左爪降低盖子，盖沿碰口产生第一次脆响，随即落稳。"
+            },
+            {
+              "path": "characters.小熊.hands",
+              "before": "左爪托盖，右爪已松开饼干并开始退出罐口",
+              "after": "左爪停在已落稳的盖旁，右爪悬在罐口外侧",
+              "at_sec": 3.2,
+              "shot_id": "SH01",
+              "reason": "盖响触发僵住，手部暂不继续移动。"
+            },
+            {
+              "path": "characters.小熊.expression",
+              "before": "抿嘴专注，视线落在罐口",
+              "after": "眼睛钉住盖沿，上眼睑提起，嘴角绷直",
+              "at_sec": 3.28,
+              "shot_id": "SH01",
+              "reason": "紧接盖响的本能冻结。"
+            },
+            {
+              "path": "characters.小熊.hands",
+              "before": "左爪停在已落稳的盖旁，右爪悬在罐口外侧",
+              "after": "双爪贴实罐身两侧，罐底未离台面",
+              "at_sec": 5,
+              "shot_id": "SH01",
+              "reason": "3.8秒起双爪可见地下移，5秒抱稳；不搬动罐子。"
+            },
+            {
+              "path": "characters.小熊.ears",
+              "before": "自然竖起",
+              "after": "缓慢压低后保持",
+              "at_sec": 8.5,
+              "shot_id": "SH02",
+              "reason": "5.6秒抱稳后才开始压耳，两镜动作衔接，8.5秒到位。"
+            },
+            {
+              "path": "characters.小熊.expression",
+              "before": "眼睛钉住盖沿，上眼睑提起，嘴角绷直",
+              "after": "眉梢压低，眼睛移向画面左侧未知空间，头稍迟轻偏，嘴仍收紧",
+              "at_sec": 9.2,
+              "shot_id": "SH02",
+              "reason": "耳朵压低后转入持续倾听，不展示画外听者。"
+            },
+            {
+              "path": "characters.小熊.expression",
+              "before": "眉梢压低，眼睛移向画面左侧未知空间，头稍迟轻偏，嘴仍收紧",
+              "after": "视线回罐，眼睑稍松，单侧嘴角刚翘起；未追加轻响后的反应",
+              "at_sec": 13.5,
+              "shot_id": "SH02",
+              "reason": "静听没有回应，12.8秒轻呼气后戒备渐松，误判安全。"
+            },
+            {
+              "path": "props.cookies",
+              "before": "四块均在罐内：底部两块平放，新放入的一块靠左平稳落置，第三块仍斜靠右内壁",
+              "after": "四块均在罐内：底部两块平放，最后放入的一块靠左平稳落置，原斜靠右内壁的一块滑低并轻碰右罐壁",
+              "at_sec": 15,
+              "shot_id": "SH02",
+              "reason": "14.4秒起斜靠饼干沿右内壁短距滑低，15秒边缘轻碰罐壁完成第二声；无外力或新增动作。"
+            }
+          ],
+          "scene_lock": [
+            "六项资产均为用户已确认缺失的MODEL_GENERATED；没有图片审阅记录，不声称引用已有图。",
+            "character_bear生成浅棕毛幼熊、圆耳短鼻宽爪、无服装；scene_kitchen与blocking_kitchen依本方案高台、台前地面及同侧轴线生成。",
+            "prop_glass_jar_and_lid生成透明宽口罐和可独立托起的玻璃盖；prop_cookies生成四块可通过罐口的小饼干，始终保持数量与左右堆放关系。",
+            "style_reference由模型生成统一商业动画美术：柔和材质、清楚轮廓、可读的爪部和耳部表演；不伪造LoRA或外部参考。",
+            "台高以小熊踮脚可安全完成放入、盖合及抱罐为尺度；后墙方砖、柜缝、日光保持一致。"
+          ],
+          "constraints": [
+            "不添加凳子、梯子、其他角色或具体潜在听者身份。",
+            "全段保持脚位与踮脚状态；罐底不离台面，不随抱罐动作滑动。",
+            "先放饼干，再盖响僵住，再双爪抱罐，再慢慢压耳；禁止交换先后。",
+            "两镜保持同侧轴线与小熊左、罐子右；切点匹配耳朵压低进度、双爪接触及头部方向。",
+            "罐盖3.2秒闭合后不再移动；第二声只来自原有饼干滑落，不让最后放入的饼干无故再次移动。",
+            "末尾声音完成即止，不增加受惊、转头、追责或被发现的后续情节。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "0—3.2秒：谨慎放入与降低罐盖；3.2秒第一次脆响突然截断动作。",
+          "3.2—5.6秒：立即冻结，留约0.6秒空白后双爪下移抱稳，再短停。",
+          "5.6—9.2秒：压耳跨切点缓慢完成，眼神随后向画外轻移。",
+          "9.2—12.8秒：静听，不用重复小动作填满停顿。",
+          "12.8—14.4秒：轻呼气、目光回罐，得意仅刚浮现。",
+          "14.4—15秒：饼干短距滑落轻碰；两镜分别6秒与9秒，不追加反应尾巴。"
+        ],
+        "audio": {
+          "dialogue": [],
+          "ambience": [
+            "极轻、恒定的厨房室内底噪；没有脚步、画外人声或回应。"
+          ],
+          "sfx": [
+            "3.2秒玻璃盖沿碰罐口，一次清晰短促脆响，余音自然衰减。",
+            "12.8秒小熊极轻的释气声，音量低于两次道具声。",
+            "15秒饼干边缘轻碰玻璃罐壁，干而轻，明显弱于盖响；滑动摩擦保持极低，不提前提示笑点。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "用全身镜头把够高处、盖响和补救连成可信动作，再用持续近景让观众陪小熊误判安全。双爪已经抱稳而耳朵还在慢慢压低，把外部动作停止后的心理紧张留下来；末尾无需追加表演，微笑与轻响相撞即可完成原剧本的喜剧单元。所有外观和空间细节均为已获放行的模型生成设计选择。",
+        "qc_passed": true,
+        "qc_review": {
+          "reviewer": "导演作者依据冻结09清单逐项自审；仅审方案，不代表独立审核、用户确认或实际视频验证。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "小熊目标为无声放入，潜台词为避免注意；没有补写偷吃或具体追责者。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "表情由抿嘴专注到盖响绷紧，再经静听松眉，最后仅单侧嘴角初起。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "前掌承重与肩肘延伸清楚；盖响骤停保留极小惯性，随后双爪内收并贴实收势。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "唯一出镜者全程无对白，以眼神、压耳、呼吸和静听持续表演。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "单角色，无多人同步问题；内部反应分层为眼睛冻结、双爪补救、耳朵后压。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "没有台词，动作依道具声响与安全判断触发；压耳跨镜持续。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "伸展、冻结与压耳均来自够高处和怕被听见的情绪逻辑。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "SH01客观建立身体与道具因果；SH02半主观陪伴小熊等待。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "仅两个不等长镜头，无正反打；全身偏置构图接脸与罐同框近景。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "轻微仰看用于读高台压力；未设置无必要的POV或倾斜镜头。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "盖响与冻结在三分之四全身画面完整呈现，末尾近景同时保留脸和声源。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "不展示画外是否有人，不切滑落预告特写，信息限于小熊所在位置。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "SH02静止9秒，9.2至12.8秒保留真实静听，不追加运镜或手势。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "起止均在台前偏左踮脚，无走位、提罐或瞬移。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "两镜固定小熊左、罐子右；四块饼干左右堆放一致。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "视线从罐口到盖沿，再到画面左侧未知空间，最后回罐；头部稍迟跟随。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "两镜均在小熊与罐子轴线的厨房开敞侧，切近不越轴。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "放入、盖闭、手部转移及末尾滑落均有对应镜头与按时间排列的状态变更。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "高台、浅色方砖及罐右侧柜缝锁定背景，罐底始终有明确支撑。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "小熊浅棕毛、圆耳短鼻、无服装无伤污，起止一致。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "本次没有AVAILABLE资产；未伪造图片引用或视觉审阅。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "scene_lock逐项承接六项MODEL_GENERATED状态并写明造型、尺度、位置和风格约束。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "未重复索取任何已确认缺失资产；资产旧notes中的询问不再执行。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "静止有明确倾听目标，细微呼吸和视线进程使角色持续处于情境中。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "单角色，无多人同步；眼神、头部、双爪与耳朵不同时启动。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "6秒建立与9秒等待不平均分配，脆响急停和长静听形成对比节奏。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "人物偏左、罐子偏右上，台面局部切边用于说明支撑关系，不作海报摆姿。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "盖沿意外碰响、冻结余势及双爪逐渐贴实提供阻力与收势，不把动作做成流畅演示。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "唯一切近由叙事重点从操作转向心理等待驱动，无技巧配额。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "动作链、压耳延迟和声音打断微笑均可转为动画关键姿势与停顿；此为作者判断，不宣称外部专家认可。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "只保留室内底噪、两次必要道具声与极轻呼气，无新增对白或画外情节声。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN；明确禁止BGM、配乐和音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      },
+      "qc_report": {
+        "passed": true,
+        "plan_hash": "dc9ea78479aef8c09f75b4b0dc2dfa243d2a08bb46f009f56c795329fac97aef",
+        "reviewer": "导演作者依据冻结09清单逐项自审；仅审方案，不代表独立审核、用户确认或实际视频验证。",
+        "items": [
+          {
+            "id": "HARD",
+            "passed": true,
+            "evidence": "Schema、资产、时长、时间轴、动机、连续性、声音硬校验通过"
+          },
+          {
+            "id": "A01",
+            "passed": true,
+            "evidence": "小熊目标为无声放入，潜台词为避免注意；没有补写偷吃或具体追责者。",
+            "source": "modules/09_QC_CHECKLIST.md:7"
+          },
+          {
+            "id": "A02",
+            "passed": true,
+            "evidence": "表情由抿嘴专注到盖响绷紧，再经静听松眉，最后仅单侧嘴角初起。",
+            "source": "modules/09_QC_CHECKLIST.md:8"
+          },
+          {
+            "id": "A03",
+            "passed": true,
+            "evidence": "前掌承重与肩肘延伸清楚；盖响骤停保留极小惯性，随后双爪内收并贴实收势。",
+            "source": "modules/09_QC_CHECKLIST.md:9"
+          },
+          {
+            "id": "A04",
+            "passed": true,
+            "evidence": "唯一出镜者全程无对白，以眼神、压耳、呼吸和静听持续表演。",
+            "source": "modules/09_QC_CHECKLIST.md:10"
+          },
+          {
+            "id": "A05",
+            "passed": true,
+            "evidence": "单角色，无多人同步问题；内部反应分层为眼睛冻结、双爪补救、耳朵后压。",
+            "source": "modules/09_QC_CHECKLIST.md:11"
+          },
+          {
+            "id": "A06",
+            "passed": true,
+            "evidence": "没有台词，动作依道具声响与安全判断触发；压耳跨镜持续。",
+            "source": "modules/09_QC_CHECKLIST.md:12"
+          },
+          {
+            "id": "A07",
+            "passed": true,
+            "evidence": "伸展、冻结与压耳均来自够高处和怕被听见的情绪逻辑。",
+            "source": "modules/09_QC_CHECKLIST.md:13"
+          },
+          {
+            "id": "B01",
+            "passed": true,
+            "evidence": "SH01客观建立身体与道具因果；SH02半主观陪伴小熊等待。",
+            "source": "modules/09_QC_CHECKLIST.md:17"
+          },
+          {
+            "id": "B02",
+            "passed": true,
+            "evidence": "仅两个不等长镜头，无正反打；全身偏置构图接脸与罐同框近景。",
+            "source": "modules/09_QC_CHECKLIST.md:18"
+          },
+          {
+            "id": "B03",
+            "passed": true,
+            "evidence": "轻微仰看用于读高台压力；未设置无必要的POV或倾斜镜头。",
+            "source": "modules/09_QC_CHECKLIST.md:19"
+          },
+          {
+            "id": "B04",
+            "passed": true,
+            "evidence": "盖响与冻结在三分之四全身画面完整呈现，末尾近景同时保留脸和声源。",
+            "source": "modules/09_QC_CHECKLIST.md:20"
+          },
+          {
+            "id": "B05",
+            "passed": true,
+            "evidence": "不展示画外是否有人，不切滑落预告特写，信息限于小熊所在位置。",
+            "source": "modules/09_QC_CHECKLIST.md:21"
+          },
+          {
+            "id": "B06",
+            "passed": true,
+            "evidence": "SH02静止9秒，9.2至12.8秒保留真实静听，不追加运镜或手势。",
+            "source": "modules/09_QC_CHECKLIST.md:22"
+          },
+          {
+            "id": "C01",
+            "passed": true,
+            "evidence": "起止均在台前偏左踮脚，无走位、提罐或瞬移。",
+            "source": "modules/09_QC_CHECKLIST.md:26"
+          },
+          {
+            "id": "C02",
+            "passed": true,
+            "evidence": "两镜固定小熊左、罐子右；四块饼干左右堆放一致。",
+            "source": "modules/09_QC_CHECKLIST.md:27"
+          },
+          {
+            "id": "C03",
+            "passed": true,
+            "evidence": "视线从罐口到盖沿，再到画面左侧未知空间，最后回罐；头部稍迟跟随。",
+            "source": "modules/09_QC_CHECKLIST.md:28"
+          },
+          {
+            "id": "C04",
+            "passed": true,
+            "evidence": "两镜均在小熊与罐子轴线的厨房开敞侧，切近不越轴。",
+            "source": "modules/09_QC_CHECKLIST.md:29"
+          },
+          {
+            "id": "C05",
+            "passed": true,
+            "evidence": "放入、盖闭、手部转移及末尾滑落均有对应镜头与按时间排列的状态变更。",
+            "source": "modules/09_QC_CHECKLIST.md:30"
+          },
+          {
+            "id": "C06",
+            "passed": true,
+            "evidence": "高台、浅色方砖及罐右侧柜缝锁定背景，罐底始终有明确支撑。",
+            "source": "modules/09_QC_CHECKLIST.md:31"
+          },
+          {
+            "id": "C07",
+            "passed": true,
+            "evidence": "小熊浅棕毛、圆耳短鼻、无服装无伤污，起止一致。",
+            "source": "modules/09_QC_CHECKLIST.md:32"
+          },
+          {
+            "id": "D01",
+            "passed": true,
+            "evidence": "本次没有AVAILABLE资产；未伪造图片引用或视觉审阅。",
+            "source": "modules/09_QC_CHECKLIST.md:36"
+          },
+          {
+            "id": "D02",
+            "passed": true,
+            "evidence": "scene_lock逐项承接六项MODEL_GENERATED状态并写明造型、尺度、位置和风格约束。",
+            "source": "modules/09_QC_CHECKLIST.md:37"
+          },
+          {
+            "id": "D03",
+            "passed": true,
+            "evidence": "未重复索取任何已确认缺失资产；资产旧notes中的询问不再执行。",
+            "source": "modules/09_QC_CHECKLIST.md:38"
+          },
+          {
+            "id": "E01",
+            "passed": true,
+            "evidence": "静止有明确倾听目标，细微呼吸和视线进程使角色持续处于情境中。",
+            "source": "modules/09_QC_CHECKLIST.md:42"
+          },
+          {
+            "id": "E02",
+            "passed": true,
+            "evidence": "单角色，无多人同步；眼神、头部、双爪与耳朵不同时启动。",
+            "source": "modules/09_QC_CHECKLIST.md:43"
+          },
+          {
+            "id": "E03",
+            "passed": true,
+            "evidence": "6秒建立与9秒等待不平均分配，脆响急停和长静听形成对比节奏。",
+            "source": "modules/09_QC_CHECKLIST.md:44"
+          },
+          {
+            "id": "E04",
+            "passed": true,
+            "evidence": "人物偏左、罐子偏右上，台面局部切边用于说明支撑关系，不作海报摆姿。",
+            "source": "modules/09_QC_CHECKLIST.md:45"
+          },
+          {
+            "id": "E05",
+            "passed": true,
+            "evidence": "盖沿意外碰响、冻结余势及双爪逐渐贴实提供阻力与收势，不把动作做成流畅演示。",
+            "source": "modules/09_QC_CHECKLIST.md:46"
+          },
+          {
+            "id": "E06",
+            "passed": true,
+            "evidence": "唯一切近由叙事重点从操作转向心理等待驱动，无技巧配额。",
+            "source": "modules/09_QC_CHECKLIST.md:47"
+          },
+          {
+            "id": "E07",
+            "passed": true,
+            "evidence": "动作链、压耳延迟和声音打断微笑均可转为动画关键姿势与停顿；此为作者判断，不宣称外部专家认可。",
+            "source": "modules/09_QC_CHECKLIST.md:48"
+          },
+          {
+            "id": "F01",
+            "passed": true,
+            "evidence": "只保留室内底噪、两次必要道具声与极轻呼气，无新增对白或画外情节声。",
+            "source": "modules/09_QC_CHECKLIST.md:52"
+          },
+          {
+            "id": "F02",
+            "passed": true,
+            "evidence": "audio.bgm为FORBIDDEN；明确禁止BGM、配乐和音乐。",
+            "source": "modules/09_QC_CHECKLIST.md:53"
+          }
+        ]
+      },
+      "approval": {
+        "user_text": "确认",
+        "plan_revision": 1,
+        "plan_hash": "dc9ea78479aef8c09f75b4b0dc2dfa243d2a08bb46f009f56c795329fac97aef",
+        "at": "2026-09-14T13:40:04.797594+00:00"
+      },
+      "final_prompt": {
+        "segment_id": "S01",
+        "duration_sec": 15,
+        "one_line_goal": "保留放饼干、意外出声、僵住补救、误判安全到再次轻响的完整喜剧单元；以第二次声响打断刚浮现的得意，止于原剧本结尾。",
+        "assets": [],
+        "model_generated_items": [
+          "character_bear：character_bear：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "scene_kitchen：scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_glass_jar_and_lid：prop_glass_jar_and_lid：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "prop_cookies：prop_cookies：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "blocking_kitchen：blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。",
+          "style_reference：style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+        ],
+        "scene_lock": [
+          "六项资产均为用户已确认缺失的MODEL_GENERATED；没有图片审阅记录，不声称引用已有图。",
+          "character_bear生成浅棕毛幼熊、圆耳短鼻宽爪、无服装；scene_kitchen与blocking_kitchen依本方案高台、台前地面及同侧轴线生成。",
+          "prop_glass_jar_and_lid生成透明宽口罐和可独立托起的玻璃盖；prop_cookies生成四块可通过罐口的小饼干，始终保持数量与左右堆放关系。",
+          "style_reference由模型生成统一商业动画美术：柔和材质、清楚轮廓、可读的爪部和耳部表演；不伪造LoRA或外部参考。",
+          "台高以小熊踮脚可安全完成放入、盖合及抱罐为尺度；后墙方砖、柜缝、日光保持一致。",
+          "初始 characters.小熊.identity：浅棕毛幼熊，圆耳、短鼻、宽爪，无服装，无伤污",
+          "初始 characters.小熊.position：台前偏左，面向画面右侧玻璃罐，双脚前掌着地踮起，罐底约与肩齐高",
+          "初始 characters.小熊.hands：左爪托起罐盖，右爪持最后一块饼干在罐口上方",
+          "初始 characters.小熊.ears：自然竖起",
+          "初始 characters.小熊.expression：抿嘴专注，视线落在罐口",
+          "初始 scene.layout：厨房高台靠后墙，罐子位于台面前缘内侧一掌宽，台前地面无凳梯",
+          "初始 scene.anchors：台面下方一条竖直柜缝对齐罐子右侧，后墙为浅色方砖",
+          "初始 props.jar：透明宽口玻璃罐，高约小熊头高，罐口容一只爪子通过；罐底固定在高台上",
+          "初始 props.lid：玻璃盖被左爪托在罐口上方",
+          "初始 props.cookies：罐内三块：底部两块平放，第三块斜靠右内壁；右爪另持最后一块，共四块",
+          "初始 axis：小熊到罐子的连线为轴，两镜均在厨房开敞侧，小熊画面左、罐子画面右",
+          "初始 lighting：画外左上方柔和日光，方向与亮度全段恒定"
+        ],
+        "performances": {
+          "小熊": {
+            "emotion_curve": [
+              "抿嘴专注够罐口",
+              "盖响后目光钉住、嘴角绷紧",
+              "抱罐压耳，等待动静",
+              "眼睑稍松，单侧嘴角刚翘起便被轻响打断"
+            ],
+            "action_chain": "开场已踮脚，左爪托起玻璃盖，右爪把饼干沿罐内壁缓缓送下，2.2秒松指。右爪退出，左爪降低罐盖，3.2秒盖沿碰罐口发出脆响。身体立即僵住，盖子已落稳；短暂停住后，双爪从罐口两侧下移，5秒抱住罐身。抱稳后才开始缓慢压耳，8.5秒压低到位。继续静听，12.8秒才放出极轻的一口气，13.5秒得意刚浮现。14.4秒罐内原有的一块斜靠饼干失去摩擦支撑，滑至15秒轻碰罐壁；在声音落点结束，不追加小熊反应。",
+            "weight_and_body": "前脚掌承重，脚跟始终抬起；胸口靠近高台边缘但不倚上台面，膝盖保留微屈。放饼干前肩膀先延伸，右肘随后打开。脆响时主动动作骤停，仅允许毛尖和腹部极小的惯性收束。抱罐时肩肘内收、指腹逐渐贴实，以吸收紧张，罐底始终留在台面。等待时保留微弱呼吸，不安排挪脚或重复手势。",
+            "gaze_and_head": "先盯右爪与罐口的间隙；盖响时眼睛立即停在盖沿，头不抢先转动。双爪抱稳、耳朵压低后，眼睛向画面左侧未展示空间轻移，头只迟半拍偏转少许，再静听；没有回应才把视线收回罐子，不暗示那里存在某个具体人物或门。",
+            "expression_change": "眉间微收、嘴唇抿住开始；脆响使上眼睑迅速提起、嘴角绷直，随后眉梢下压。压耳阶段下颌保持收住，不做第二次瞪眼。沉默持续后眉间逐渐松开，眼睑稍落，单侧嘴角仅刚翘起；末尾轻响时保持这个尚未完成的表情并结束。",
+            "silent_reaction": "全段无台词。小熊用停止呼吸的短暂停顿、压耳及迟来的呼气表现倾听；无人回应只代表他的安全判断，不插入空厨房或旁观者反应。",
+            "reaction_delay_sec": 0.08
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "SH01",
+            "start_sec": 0,
+            "end_sec": 6,
+            "subjectivity": "objective",
+            "framing": "三分之四侧前方全身中远景，包含前脚掌、双爪、完整罐子和台面。",
+            "camera": "位于小熊与罐子连线的厨房开敞侧，镜头高度约小熊胸口，轻微仰看；保持台面上方罐口和手部可读。",
+            "composition": "小熊在左侧，玻璃罐在右上方；台面横线显出高度压力，头顶留出罐盖抬起空间。",
+            "movement": "固定机位，让伸展与骤停产生节奏；不追着每只爪子调整。",
+            "foreground": "画面右下保留少量台面前沿，不遮脚掌、罐底或抱罐接触点。",
+            "action": "0至2.2秒右爪把最后一块饼干轻放进罐，左爪托盖；2.2至3.2秒右爪退离、左爪放盖，盖沿意外脆响。小熊在约0.08秒内僵住，停至3.8秒。随后双爪下移，5秒贴实罐身两侧；罐子未被提起。5.6秒开始缓缓压耳，动作延续到下一镜。",
+            "fov": "约45度水平视场，避免夸大爪子与罐口尺度。"
+          },
+          {
+            "shot_id": "SH02",
+            "start_sec": 6,
+            "end_sec": 15,
+            "subjectivity": "semi_subjective",
+            "framing": "同侧三分之四近景，左半是小熊脸与耳朵，右半保留完整罐身、盖子、双爪和一小段台面。",
+            "camera": "沿第一镜观察方向靠近、略升到小熊眼睛附近，保持小熊左、罐子右；不跨人物与罐子的轴线。",
+            "composition": "小熊脸偏左，左侧留少量视线余地；罐内斜靠的饼干在右侧可辨，但不居中强调。",
+            "movement": "全镜静止；不因视线游移摇向画外，不在滑落前推近饼干。",
+            "foreground": "台面前沿轻微切边；玻璃反光只在边缘，不遮挡饼干滑落路径。",
+            "action": "6秒衔接压耳动作，8.5秒压低到位；随后眼睛移向画面左侧未知空间，头稍迟跟随少许。停留静听，12.8秒轻呼气并将眼神收回罐子，13.5秒嘴角刚翘起。罐内一块原有斜靠饼干从14.4秒缓慢滑下，在15秒轻碰同侧罐壁；双爪始终抱罐，罐盖不动，声音落点即结束。",
+            "fov": "约32度水平视场；脸与罐内饼干均保持足够清晰。"
+          }
+        ],
+        "timing": [
+          "0—3.2秒：谨慎放入与降低罐盖；3.2秒第一次脆响突然截断动作。",
+          "3.2—5.6秒：立即冻结，留约0.6秒空白后双爪下移抱稳，再短停。",
+          "5.6—9.2秒：压耳跨切点缓慢完成，眼神随后向画外轻移。",
+          "9.2—12.8秒：静听，不用重复小动作填满停顿。",
+          "12.8—14.4秒：轻呼气、目光回罐，得意仅刚浮现。",
+          "14.4—15秒：饼干短距滑落轻碰；两镜分别6秒与9秒，不追加反应尾巴。"
+        ],
+        "audio": {
+          "dialogue": [],
+          "ambience": [
+            "极轻、恒定的厨房室内底噪；没有脚步、画外人声或回应。"
+          ],
+          "sfx": [
+            "3.2秒玻璃盖沿碰罐口，一次清晰短促脆响，余音自然衰减。",
+            "12.8秒小熊极轻的释气声，音量低于两次道具声。",
+            "15秒饼干边缘轻碰玻璃罐壁，干而轻，明显弱于盖响；滑动摩擦保持极低，不提前提示笑点。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "constraints": [
+          "不添加凳子、梯子、其他角色或具体潜在听者身份。",
+          "全段保持脚位与踮脚状态；罐底不离台面，不随抱罐动作滑动。",
+          "先放饼干，再盖响僵住，再双爪抱罐，再慢慢压耳；禁止交换先后。",
+          "两镜保持同侧轴线与小熊左、罐子右；切点匹配耳朵压低进度、双爪接触及头部方向。",
+          "罐盖3.2秒闭合后不再移动；第二声只来自原有饼干滑落，不让最后放入的饼干无故再次移动。",
+          "末尾声音完成即止，不增加受惊、转头、追责或被发现的后续情节。",
+          "禁止 BGM；禁止配乐；禁止背景音乐；不要自动生成音乐。",
+          "2.2 秒，props.cookies：罐内三块：底部两块平放，第三块斜靠右内壁；右爪另持最后一块，共四块 → 四块均在罐内：底部两块平放，新放入的一块靠左平稳落置，第三块仍斜靠右内壁。",
+          "2.2 秒，characters.小熊.hands：左爪托起罐盖，右爪持最后一块饼干在罐口上方 → 左爪托盖，右爪已松开饼干并开始退出罐口。",
+          "3.2 秒，props.lid：玻璃盖被左爪托在罐口上方 → 玻璃盖正放罐口，保持闭合。",
+          "3.2 秒，characters.小熊.hands：左爪托盖，右爪已松开饼干并开始退出罐口 → 左爪停在已落稳的盖旁，右爪悬在罐口外侧。",
+          "3.28 秒，characters.小熊.expression：抿嘴专注，视线落在罐口 → 眼睛钉住盖沿，上眼睑提起，嘴角绷直。",
+          "5 秒，characters.小熊.hands：左爪停在已落稳的盖旁，右爪悬在罐口外侧 → 双爪贴实罐身两侧，罐底未离台面。",
+          "8.5 秒，characters.小熊.ears：自然竖起 → 缓慢压低后保持。",
+          "9.2 秒，characters.小熊.expression：眼睛钉住盖沿，上眼睑提起，嘴角绷直 → 眉梢压低，眼睛移向画面左侧未知空间，头稍迟轻偏，嘴仍收紧。",
+          "13.5 秒，characters.小熊.expression：眉梢压低，眼睛移向画面左侧未知空间，头稍迟轻偏，嘴仍收紧 → 视线回罐，眼睑稍松，单侧嘴角刚翘起；未追加轻响后的反应。",
+          "15 秒，props.cookies：四块均在罐内：底部两块平放，新放入的一块靠左平稳落置，第三块仍斜靠右内壁 → 四块均在罐内：底部两块平放，最后放入的一块靠左平稳落置，原斜靠右内壁的一块滑低并轻碰右罐壁。",
+          "结束 characters.小熊.identity：浅棕毛幼熊，圆耳、短鼻、宽爪，无服装，无伤污",
+          "结束 characters.小熊.position：台前偏左，面向画面右侧玻璃罐，双脚前掌着地踮起，罐底约与肩齐高",
+          "结束 characters.小熊.hands：双爪贴实罐身两侧，罐底未离台面",
+          "结束 characters.小熊.ears：缓慢压低后保持",
+          "结束 characters.小熊.expression：视线回罐，眼睑稍松，单侧嘴角刚翘起；未追加轻响后的反应",
+          "结束 scene.layout：厨房高台靠后墙，罐子位于台面前缘内侧一掌宽，台前地面无凳梯",
+          "结束 scene.anchors：台面下方一条竖直柜缝对齐罐子右侧，后墙为浅色方砖",
+          "结束 props.jar：透明宽口玻璃罐，高约小熊头高，罐口容一只爪子通过；罐底固定在高台上",
+          "结束 props.lid：玻璃盖正放罐口，保持闭合",
+          "结束 props.cookies：四块均在罐内：底部两块平放，最后放入的一块靠左平稳落置，原斜靠右内壁的一块滑低并轻碰右罐壁",
+          "结束 axis：小熊到罐子的连线为轴，两镜均在厨房开敞侧，小熊画面左、罐子画面右",
+          "结束 lighting：画外左上方柔和日光，方向与亮度全段恒定"
+        ]
+      },
+      "completed": true
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-09-14T13:32:41.495743+00:00",
+      "action": "create",
+      "profile": 15
+    },
+    {
+      "at": "2026-09-14T13:32:41.609399+00:00",
+      "action": "load_script",
+      "segment": null
+    },
+    {
+      "at": "2026-09-14T13:34:04.880001+00:00",
+      "action": "understanding",
+      "segment": null
+    },
+    {
+      "at": "2026-09-14T13:34:04.883523+00:00",
+      "action": "request_assets",
+      "segment": null
+    },
+    {
+      "at": "2026-09-14T13:34:04.891546+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "character_bear",
+      "user_text": "让模型生成",
+      "constraints": [
+        "character_bear：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-14T13:34:04.896116+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "scene_kitchen",
+      "user_text": "让模型生成",
+      "constraints": [
+        "scene_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-14T13:34:04.901262+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_glass_jar_and_lid",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_glass_jar_and_lid：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-14T13:34:04.906213+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "prop_cookies",
+      "user_text": "让模型生成",
+      "constraints": [
+        "prop_cookies：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-14T13:34:04.910978+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "blocking_kitchen",
+      "user_text": "让模型生成",
+      "constraints": [
+        "blocking_kitchen：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-14T13:34:04.916012+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "style_reference",
+      "user_text": "让模型生成",
+      "constraints": [
+        "style_reference：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-14T13:34:04.921283+00:00",
+      "action": "confirm_missing",
+      "segment": null,
+      "asset_id": "kitchen_decoration",
+      "user_text": "让模型生成",
+      "constraints": [
+        "kitchen_decoration：仅按本例原剧情身份/功能、当前方案位置尺度和商业动画风格生成；不伪造外部图片。"
+      ]
+    },
+    {
+      "at": "2026-09-14T13:34:04.925471+00:00",
+      "action": "close_asset_decision",
+      "segment": null
+    },
+    {
+      "at": "2026-09-14T13:34:04.932271+00:00",
+      "action": "finish_asset_review",
+      "segment": null
+    },
+    {
+      "at": "2026-09-14T13:36:15.981106+00:00",
+      "action": "map_segments",
+      "segment": 1
+    },
+    {
+      "at": "2026-09-14T13:36:16.244123+00:00",
+      "action": "check_segment_assets",
+      "segment": 1,
+      "pending": []
+    },
+    {
+      "at": "2026-09-14T13:40:03.963602+00:00",
+      "action": "submit_plan",
+      "segment": 1,
+      "user_modification": null,
+      "revision_reason": null,
+      "plan_revision": 1,
+      "plan_hash": "5193501ea2c7f048015b6b119365ecaec32021f086259f8250f41aa63553202d",
+      "plan": {
+        "segment_id": "S01",
+        "dramatic_goal": "保留放饼干、意外出声、僵住补救、误判安全到再次轻响的完整喜剧单元；以第二次声响打断刚浮现的得意，止于原剧本结尾。",
+        "emotion_curve": [
+          "踮脚放饼干：专注谨慎",
+          "罐盖脆响：骤然紧张，立刻僵住",
+          "双爪抱罐后慢慢压耳：补救转为屏息戒备",
+          "确认没人听见：放松，得意刚露",
+          "饼干滑落轻响：刚建立的安全感被打断"
+        ],
+        "subtext": {
+          "小熊": "别出声，别让谁注意到我；沉默让他误以为已经成功。潜在听者不具象化，不补写藏饼干的原因。"
+        },
+        "performance": {
+          "小熊": {
+            "goal": "踮脚把最后一块饼干放进高处玻璃罐，尽量不引起注意。",
+            "subtext": "身体越努力控制，越暴露他害怕被听见；最后那一点得意来自自以为安全。",
+            "emotion_curve": [
+              "抿嘴专注够罐口",
+              "盖响后目光钉住、嘴角绷紧",
+              "抱罐压耳，等待动静",
+              "眼睑稍松，单侧嘴角刚翘起便被轻响打断"
+            ],
+            "action_chain": "开场已踮脚，左爪托起玻璃盖，右爪把饼干沿罐内壁缓缓送下，2.2秒松指。右爪退出，左爪降低罐盖，3.2秒盖沿碰罐口发出脆响。身体立即僵住，盖子已落稳；短暂停住后，双爪从罐口两侧下移，5秒抱住罐身。抱稳后才开始缓慢压耳，8.5秒压低到位。继续静听，12.8秒才放出极轻的一口气，13.5秒得意刚浮现。14.4秒罐内原有的一块斜靠饼干失去摩擦支撑，滑至15秒轻碰罐壁；在声音落点结束，不追加小熊反应。",
+            "weight_and_body": "前脚掌承重，脚跟始终抬起；胸口靠近高台边缘但不倚上台面，膝盖保留微屈。放饼干前肩膀先延伸，右肘随后打开。脆响时主动动作骤停，仅允许毛尖和腹部极小的惯性收束。抱罐时肩肘内收、指腹逐渐贴实，以吸收紧张，罐底始终留在台面。等待时保留微弱呼吸，不安排挪脚或重复手势。",
+            "gaze_and_head": "先盯右爪与罐口的间隙；盖响时眼睛立即停在盖沿，头不抢先转动。双爪抱稳、耳朵压低后，眼睛向画面左侧未展示空间轻移，头只迟半拍偏转少许，再静听；没有回应才把视线收回罐子，不暗示那里存在某个具体人物或门。",
+            "expression_change": "眉间微收、嘴唇抿住开始；脆响使上眼睑迅速提起、嘴角绷直，随后眉梢下压。压耳阶段下颌保持收住，不做第二次瞪眼。沉默持续后眉间逐渐松开，眼睑稍落，单侧嘴角仅刚翘起；末尾轻响时保持这个尚未完成的表情并结束。",
+            "silent_reaction": "全段无台词。小熊用停止呼吸的短暂停顿、压耳及迟来的呼气表现倾听；无人回应只代表他的安全判断，不插入空厨房或旁观者反应。",
+            "reaction_delay_sec": 0.08
+          }
+        },
+        "shots": [
+          {
+            "shot_id": "SH01",
+            "start_sec": 0,
+            "end_sec": 6,
+            "purpose": "建立够高处的困难，完整看清放入、盖响、僵住和双爪抱罐的因果。",
+            "subjectivity": "objective",
+            "emotional_alignment": "贴近小熊小心翼翼的努力，不嘲笑他的身体困难。",
+            "viewer_experience": "先看懂他如何够到罐口，再因突兀的盖响和身体冻结感到紧张。",
+            "framing": "三分之四侧前方全身中远景，包含前脚掌、双爪、完整罐子和台面。",
+            "camera": "位于小熊与罐子连线的厨房开敞侧，镜头高度约小熊胸口，轻微仰看；保持台面上方罐口和手部可读。",
+            "composition": "小熊在左侧，玻璃罐在右上方；台面横线显出高度压力，头顶留出罐盖抬起空间。",
+            "movement": "固定机位，让伸展与骤停产生节奏；不追着每只爪子调整。",
+            "foreground": "画面右下保留少量台面前沿，不遮脚掌、罐底或抱罐接触点。",
+            "action": "0至2.2秒右爪把最后一块饼干轻放进罐，左爪托盖；2.2至3.2秒右爪退离、左爪放盖，盖沿意外脆响。小熊在约0.08秒内僵住，停至3.8秒。随后双爪下移，5秒贴实罐身两侧；罐子未被提起。5.6秒开始缓缓压耳，动作延续到下一镜。",
+            "cut_reason": "6秒双爪已经抱稳，耳朵刚开始压低；切近去读持续戒备，保留同一压耳动作接续。",
+            "motivation": "先让脚下承重和罐子支撑关系清楚，观众才能理解冻结时他处在多么难维持的位置。",
+            "fov": "约45度水平视场，避免夸大爪子与罐口尺度。"
+          },
+          {
+            "shot_id": "SH02",
+            "start_sec": 6,
+            "end_sec": 15,
+            "purpose": "让戒备停顿转为短暂自信，并在同一画面内由第二声打断。",
+            "subjectivity": "semi_subjective",
+            "emotional_alignment": "与小熊一起等待未知回应，只获得他所在位置能接收的信息。",
+            "viewer_experience": "先读耳朵和眼神，再在安静中放松；末尾轻响让观众发现安全感来得太早。",
+            "framing": "同侧三分之四近景，左半是小熊脸与耳朵，右半保留完整罐身、盖子、双爪和一小段台面。",
+            "camera": "沿第一镜观察方向靠近、略升到小熊眼睛附近，保持小熊左、罐子右；不跨人物与罐子的轴线。",
+            "composition": "小熊脸偏左，左侧留少量视线余地；罐内斜靠的饼干在右侧可辨，但不居中强调。",
+            "movement": "全镜静止；不因视线游移摇向画外，不在滑落前推近饼干。",
+            "foreground": "台面前沿轻微切边；玻璃反光只在边缘，不遮挡饼干滑落路径。",
+            "action": "6秒衔接压耳动作，8.5秒压低到位；随后眼睛移向画面左侧未知空间，头稍迟跟随少许。停留静听，12.8秒轻呼气并将眼神收回罐子，13.5秒嘴角刚翘起。罐内一块原有斜靠饼干从14.4秒缓慢滑下，在15秒轻碰同侧罐壁；双爪始终抱罐，罐盖不动，声音落点即结束。",
+            "cut_reason": "末尾不再切镜；第二次轻响完成反转，直接结束本段，不追加被发现或受惊动作。",
+            "motivation": "把等待和微小得意留在同一张脸上，观众不被提前展示滑落特写提醒，轻响才有打断作用。",
+            "fov": "约32度水平视场；脸与罐内饼干均保持足够清晰。"
+          }
+        ],
+        "continuity": {
+          "start": {
+            "characters": {
+              "小熊": {
+                "identity": "浅棕毛幼熊，圆耳、短鼻、宽爪，无服装，无伤污",
+                "position": "台前偏左，面向画面右侧玻璃罐，双脚前掌着地踮起，罐底约与肩齐高",
+                "hands": "左爪托起罐盖，右爪持最后一块饼干在罐口上方",
+                "ears": "自然竖起",
+                "expression": "抿嘴专注，视线落在罐口"
+              }
+            },
+            "scene": {
+              "layout": "厨房高台靠后墙，罐子位于台面前缘内侧一掌宽，台前地面无凳梯",
+              "anchors": "台面下方一条竖直柜缝对齐罐子右侧，后墙为浅色方砖"
+            },
+            "props": {
+              "jar": "透明宽口玻璃罐，高约小熊头高，罐口容一只爪子通过；罐底固定在高台上",
+              "lid": "玻璃盖被左爪托在罐口上方",
+              "cookies": "罐内三块：底部两块平放，第三块斜靠右内壁；右爪另持最后一块，共四块"
+            },
+            "axis": "小熊到罐子的连线为轴，两镜均在厨房开敞侧，小熊画面左、罐子画面右",
+            "lighting": "画外左上方柔和日光，方向与亮度全段恒定"
+          },
+          "end": {
+            "characters": {
+              "小熊": {
+                "identity": "浅棕毛幼熊，圆耳、短鼻、宽爪，无服装，无伤污",
+                "position": "台前偏左，面向画面右侧玻璃罐，双脚前掌着地踮起，罐底约与肩齐高",
+                "hands": "双爪贴实罐身两侧，罐底未离台面",
+                "ears": "缓慢压低后保持",
+                "expression": "视线回罐，眼睑稍松，单侧嘴角刚翘起；未追加轻响后的反应"
+              }
+            },
+            "scene": {
+              "layout": "厨房高台靠后墙，罐子位于台面前缘内侧一掌宽，台前地面无凳梯",
+              "anchors": "台面下方一条竖直柜缝对齐罐子右侧，后墙为浅色方砖"
+            },
+            "props": {
+              "jar": "透明宽口玻璃罐，高约小熊头高，罐口容一只爪子通过；罐底固定在高台上",
+              "lid": "玻璃盖正放罐口，保持闭合",
+              "cookies": "四块均在罐内：底部两块平放，最后放入的一块靠左平稳落置，原斜靠右内壁的一块滑低并轻碰右罐壁"
+            },
+            "axis": "小熊到罐子的连线为轴，两镜均在厨房开敞侧，小熊画面左、罐子画面右",
+            "lighting": "画外左上方柔和日光，方向与亮度全段恒定"
+          },
+          "changes": [
+            {
+              "path": "props.cookies",
+              "before": "罐内三块：底部两块平放，第三块斜靠右内壁；右爪另持最后一块，共四块",
+              "after": "四块均在罐内：底部两块平放，新放入的一块靠左平稳落置，第三块仍斜靠右内壁",
+              "at_sec": 2.2,
+              "shot_id": "SH01",
+              "reason": "右爪沿左内壁送入并松指，不碰动原有右侧饼干。"
+            },
+            {
+              "path": "characters.小熊.hands",
+              "before": "左爪托起罐盖，右爪持最后一块饼干在罐口上方",
+              "after": "左爪托盖，右爪已松开饼干并开始退出罐口",
+              "at_sec": 2.2,
+              "shot_id": "SH01",
+              "reason": "放入完成，右爪先退出以免被盖夹住。"
+            },
+            {
+              "path": "props.lid",
+              "before": "玻璃盖被左爪托在罐口上方",
+              "after": "玻璃盖正放罐口，保持闭合",
+              "at_sec": 3.2,
+              "shot_id": "SH01",
+              "reason": "左爪降低盖子，盖沿碰口产生第一次脆响，随即落稳。"
+            },
+            {
+              "path": "characters.小熊.hands",
+              "before": "左爪托盖，右爪已松开饼干并开始退出罐口",
+              "after": "左爪停在已落稳的盖旁，右爪悬在罐口外侧",
+              "at_sec": 3.2,
+              "shot_id": "SH01",
+              "reason": "盖响触发僵住，手部暂不继续移动。"
+            },
+            {
+              "path": "characters.小熊.expression",
+              "before": "抿嘴专注，视线落在罐口",
+              "after": "眼睛钉住盖沿，上眼睑提起，嘴角绷直",
+              "at_sec": 3.28,
+              "shot_id": "SH01",
+              "reason": "紧接盖响的本能冻结。"
+            },
+            {
+              "path": "characters.小熊.hands",
+              "before": "左爪停在已落稳的盖旁，右爪悬在罐口外侧",
+              "after": "双爪贴实罐身两侧，罐底未离台面",
+              "at_sec": 5,
+              "shot_id": "SH01",
+              "reason": "3.8秒起双爪可见地下移，5秒抱稳；不搬动罐子。"
+            },
+            {
+              "path": "characters.小熊.ears",
+              "before": "自然竖起",
+              "after": "缓慢压低后保持",
+              "at_sec": 8.5,
+              "shot_id": "SH02",
+              "reason": "5.6秒抱稳后才开始压耳，两镜动作衔接，8.5秒到位。"
+            },
+            {
+              "path": "characters.小熊.expression",
+              "before": "眼睛钉住盖沿，上眼睑提起，嘴角绷直",
+              "after": "眉梢压低，眼睛移向画面左侧未知空间，头稍迟轻偏，嘴仍收紧",
+              "at_sec": 9.2,
+              "shot_id": "SH02",
+              "reason": "耳朵压低后转入持续倾听，不展示画外听者。"
+            },
+            {
+              "path": "characters.小熊.expression",
+              "before": "眉梢压低，眼睛移向画面左侧未知空间，头稍迟轻偏，嘴仍收紧",
+              "after": "视线回罐，眼睑稍松，单侧嘴角刚翘起；未追加轻响后的反应",
+              "at_sec": 13.5,
+              "shot_id": "SH02",
+              "reason": "静听没有回应，12.8秒轻呼气后戒备渐松，误判安全。"
+            },
+            {
+              "path": "props.cookies",
+              "before": "四块均在罐内：底部两块平放，新放入的一块靠左平稳落置，第三块仍斜靠右内壁",
+              "after": "四块均在罐内：底部两块平放，最后放入的一块靠左平稳落置，原斜靠右内壁的一块滑低并轻碰右罐壁",
+              "at_sec": 15,
+              "shot_id": "SH02",
+              "reason": "14.4秒起斜靠饼干沿右内壁短距滑低，15秒边缘轻碰罐壁完成第二声；无外力或新增动作。"
+            }
+          ],
+          "scene_lock": [
+            "六项资产均为用户已确认缺失的MODEL_GENERATED；没有图片审阅记录，不声称引用已有图。",
+            "character_bear生成浅棕毛幼熊、圆耳短鼻宽爪、无服装；scene_kitchen与blocking_kitchen依本方案高台、台前地面及同侧轴线生成。",
+            "prop_glass_jar_and_lid生成透明宽口罐和可独立托起的玻璃盖；prop_cookies生成四块可通过罐口的小饼干，始终保持数量与左右堆放关系。",
+            "style_reference由模型生成统一商业动画美术：柔和材质、清楚轮廓、可读的爪部和耳部表演；不伪造LoRA或外部参考。",
+            "台高以小熊踮脚可安全完成放入、盖合及抱罐为尺度；后墙方砖、柜缝、日光保持一致。"
+          ],
+          "constraints": [
+            "不添加凳子、梯子、其他角色或具体潜在听者身份。",
+            "全段保持脚位与踮脚状态；罐底不离台面，不随抱罐动作滑动。",
+            "先放饼干，再盖响僵住，再双爪抱罐，再慢慢压耳；禁止交换先后。",
+            "两镜保持同侧轴线与小熊左、罐子右；切点匹配耳朵压低进度、双爪接触及头部方向。",
+            "罐盖3.2秒闭合后不再移动；第二声只来自原有饼干滑落，不让最后放入的饼干无故再次移动。",
+            "末尾声音完成即止，不增加受惊、转头、追责或被发现的后续情节。"
+          ],
+          "entry_changes": []
+        },
+        "timing": [
+          "0—3.2秒：谨慎放入与降低罐盖；3.2秒第一次脆响突然截断动作。",
+          "3.2—5.6秒：立即冻结，留约0.6秒空白后双爪下移抱稳，再短停。",
+          "5.6—9.2秒：压耳跨切点缓慢完成，眼神随后向画外轻移。",
+          "9.2—12.8秒：静听，不用重复小动作填满停顿。",
+          "12.8—14.4秒：轻呼气、目光回罐，得意仅刚浮现。",
+          "14.4—15秒：饼干短距滑落轻碰；两镜分别6秒与9秒，不追加反应尾巴。"
+        ],
+        "audio": {
+          "dialogue": [],
+          "ambience": [
+            "极轻、恒定的厨房室内底噪；没有脚步、画外人声或回应。"
+          ],
+          "sfx": [
+            "3.2秒玻璃盖沿碰罐口，一次清晰短促脆响，余音自然衰减。",
+            "12.8秒小熊极轻的释气声，音量低于两次道具声。",
+            "15秒饼干边缘轻碰玻璃罐壁，干而轻，明显弱于盖响；滑动摩擦保持极低，不提前提示笑点。"
+          ],
+          "bgm": "FORBIDDEN"
+        },
+        "director_reason": "用全身镜头把够高处、盖响和补救连成可信动作，再用持续近景让观众陪小熊误判安全。双爪已经抱稳而耳朵还在慢慢压低，把外部动作停止后的心理紧张留下来；末尾无需追加表演，微笑与轻响相撞即可完成原剧本的喜剧单元。所有外观和空间细节均为已获放行的模型生成设计选择。",
+        "qc_passed": false,
+        "qc_review": {
+          "reviewer": "导演作者依据冻结09清单逐项自审；仅审方案，不代表独立审核、用户确认或实际视频验证。",
+          "checks": {
+            "A01": {
+              "passed": true,
+              "evidence": "小熊目标为无声放入，潜台词为避免注意；没有补写偷吃或具体追责者。"
+            },
+            "A02": {
+              "passed": true,
+              "evidence": "表情由抿嘴专注到盖响绷紧，再经静听松眉，最后仅单侧嘴角初起。"
+            },
+            "A03": {
+              "passed": true,
+              "evidence": "前掌承重与肩肘延伸清楚；盖响骤停保留极小惯性，随后双爪内收并贴实收势。"
+            },
+            "A04": {
+              "passed": true,
+              "evidence": "唯一出镜者全程无对白，以眼神、压耳、呼吸和静听持续表演。"
+            },
+            "A05": {
+              "passed": true,
+              "evidence": "单角色，无多人同步问题；内部反应分层为眼睛冻结、双爪补救、耳朵后压。"
+            },
+            "A06": {
+              "passed": true,
+              "evidence": "没有台词，动作依道具声响与安全判断触发；压耳跨镜持续。"
+            },
+            "A07": {
+              "passed": true,
+              "evidence": "伸展、冻结与压耳均来自够高处和怕被听见的情绪逻辑。"
+            },
+            "B01": {
+              "passed": true,
+              "evidence": "SH01客观建立身体与道具因果；SH02半主观陪伴小熊等待。"
+            },
+            "B02": {
+              "passed": true,
+              "evidence": "仅两个不等长镜头，无正反打；全身偏置构图接脸与罐同框近景。"
+            },
+            "B03": {
+              "passed": true,
+              "evidence": "轻微仰看用于读高台压力；未设置无必要的POV或倾斜镜头。"
+            },
+            "B04": {
+              "passed": true,
+              "evidence": "盖响与冻结在三分之四全身画面完整呈现，末尾近景同时保留脸和声源。"
+            },
+            "B05": {
+              "passed": true,
+              "evidence": "不展示画外是否有人，不切滑落预告特写，信息限于小熊所在位置。"
+            },
+            "B06": {
+              "passed": true,
+              "evidence": "SH02静止9秒，9.2至12.8秒保留真实静听，不追加运镜或手势。"
+            },
+            "C01": {
+              "passed": true,
+              "evidence": "起止均在台前偏左踮脚，无走位、提罐或瞬移。"
+            },
+            "C02": {
+              "passed": true,
+              "evidence": "两镜固定小熊左、罐子右；四块饼干左右堆放一致。"
+            },
+            "C03": {
+              "passed": true,
+              "evidence": "视线从罐口到盖沿，再到画面左侧未知空间，最后回罐；头部稍迟跟随。"
+            },
+            "C04": {
+              "passed": true,
+              "evidence": "两镜均在小熊与罐子轴线的厨房开敞侧，切近不越轴。"
+            },
+            "C05": {
+              "passed": true,
+              "evidence": "放入、盖闭、手部转移及末尾滑落均有对应镜头与按时间排列的状态变更。"
+            },
+            "C06": {
+              "passed": true,
+              "evidence": "高台、浅色方砖及罐右侧柜缝锁定背景，罐底始终有明确支撑。"
+            },
+            "C07": {
+              "passed": true,
+              "evidence": "小熊浅棕毛、圆耳短鼻、无服装无伤污，起止一致。"
+            },
+            "D01": {
+              "passed": true,
+              "evidence": "本次没有AVAILABLE资产；未伪造图片引用或视觉审阅。"
+            },
+            "D02": {
+              "passed": true,
+              "evidence": "scene_lock逐项承接六项MODEL_GENERATED状态并写明造型、尺度、位置和风格约束。"
+            },
+            "D03": {
+              "passed": true,
+              "evidence": "未重复索取任何已确认缺失资产；资产旧notes中的询问不再执行。"
+            },
+            "E01": {
+              "passed": true,
+              "evidence": "静止有明确倾听目标，细微呼吸和视线进程使角色持续处于情境中。"
+            },
+            "E02": {
+              "passed": true,
+              "evidence": "单角色，无多人同步；眼神、头部、双爪与耳朵不同时启动。"
+            },
+            "E03": {
+              "passed": true,
+              "evidence": "6秒建立与9秒等待不平均分配，脆响急停和长静听形成对比节奏。"
+            },
+            "E04": {
+              "passed": true,
+              "evidence": "人物偏左、罐子偏右上，台面局部切边用于说明支撑关系，不作海报摆姿。"
+            },
+            "E05": {
+              "passed": true,
+              "evidence": "盖沿意外碰响、冻结余势及双爪逐渐贴实提供阻力与收势，不把动作做成流畅演示。"
+            },
+            "E06": {
+              "passed": true,
+              "evidence": "唯一切近由叙事重点从操作转向心理等待驱动，无技巧配额。"
+            },
+            "E07": {
+              "passed": true,
+              "evidence": "动作链、压耳延迟和声音打断微笑均可转为动画关键姿势与停顿；此为作者判断，不宣称外部专家认可。"
+            },
+            "F01": {
+              "passed": true,
+              "evidence": "只保留室内底噪、两次必要道具声与极轻呼气，无新增对白或画外情节声。"
+            },
+            "F02": {
+              "passed": true,
+              "evidence": "audio.bgm为FORBIDDEN；明确禁止BGM、配乐和音乐。"
+            }
+          }
+        },
+        "user_decisions": []
+      }
+    },
+    {
+      "at": "2026-09-14T13:40:04.373080+00:00",
+      "action": "run_qc",
+      "segment": 1,
+      "passed": true,
+      "plan_hash": "dc9ea78479aef8c09f75b4b0dc2dfa243d2a08bb46f009f56c795329fac97aef"
+    },
+    {
+      "at": "2026-09-14T13:40:04.797594+00:00",
+      "action": "approve",
+      "segment": 1,
+      "user_text": "确认",
+      "plan_revision": 1,
+      "plan_hash": "dc9ea78479aef8c09f75b4b0dc2dfa243d2a08bb46f009f56c795329fac97aef"
+    },
+    {
+      "at": "2026-09-14T13:40:04.834702+00:00",
+      "action": "generate_prompt",
+      "segment": 1,
+      "plan_hash": "dc9ea78479aef8c09f75b4b0dc2dfa243d2a08bb46f009f56c795329fac97aef"
+    },
+    {
+      "at": "2026-09-14T13:40:04.869746+00:00",
+      "action": "next_segment",
+      "segment": 1
+    }
+  ],
+  "spatial_truth": []
+}
